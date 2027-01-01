@@ -1,0 +1,25 @@
+{
+	x: 9.5d,
+	y: -0.5d,
+	dependencies: [
+		"f0756df8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "90776b8f",
+		type: "kill",
+		entity: "aoa3:spinoledon",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "7dd769b7",
+		type: "item",
+		item: "minecraft:leather",
+		count: 3
+	},
+	{
+		uid: "bfeeea7f",
+		type: "xp",
+		xp: 192
+	}]
+}

@@ -1,0 +1,26 @@
+{
+	x: -3.0d,
+	y: 5.0d,
+	dependencies: [
+		"06ce9d49"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fdd8de3d",
+		type: "kill",
+		entity: "aoa3:jumbo",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "59503842",
+		type: "item",
+		item: "aoa3:hardened_confetti_ball",
+		count: 3
+	},
+	{
+		uid: "cf1c5162",
+		type: "item",
+		item: "aoa3:circus_coin",
+		count: 3
+	}]
+}

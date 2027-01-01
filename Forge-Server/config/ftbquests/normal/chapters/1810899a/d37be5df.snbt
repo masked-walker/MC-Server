@@ -1,0 +1,80 @@
+{
+	title: "魔菇王",
+	icon: "aoa3:ornate_king_shroomus_statue",
+	x: 4.0d,
+	y: -10.0d,
+	shape: "octagon",
+	text: [
+		"魔菇王的身体不是一般的“蘑菇”而是“魔菇”。",
+		"谐音梗，扣钱！"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ab919848",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_king_shroomus_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "7074ca48",
+		type: "item",
+		items: [{
+			item: "aoa3:blue_shroom"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "bb832659",
+		type: "item",
+		items: [{
+			item: "aoa3:green_shroom"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "527b22fe",
+		type: "item",
+		items: [{
+			item: "aoa3:orange_shroom"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "1f253209",
+		type: "item",
+		items: [{
+			item: "aoa3:yellow_shroom"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "8448078e",
+		type: "item",
+		items: [{
+			item: "aoa3:shroom_stem"
+		}],
+		count: 4L,
+		consume_items: true
+	},
+	{
+		uid: "296dc640",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "e0c5a020",
+		type: "item",
+		item: "aoa3:ornate_king_shroomus_statue"
+	}]
+}

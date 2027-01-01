@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "inventoryGeneratorID": "Runandor_loot",
+  "items": [
+    {
+      "weight": 1.5121370553970337,
+      "min": 2,
+      "max": 8,
+      "item": {
+        "id": "aoa3:runandor_tokens",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0,
+      "min": 2,
+      "max": 4,
+      "item": {
+        "id": "aoa3:runic_energy",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0,
+      "min": 1,
+      "max": 16,
+      "item": {
+        "id": "aoa3:charged_rune",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0,
+      "min": 1,
+      "max": 16,
+      "item": {
+        "id": "aoa3:unpowered_rune",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.25986868143081665,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "aoa3:runic_upgrade_kit",
+        "damage": 0,
+        "count": 1
+      }
+    }
+  ],
+  "dependencyExpression": ""
+}

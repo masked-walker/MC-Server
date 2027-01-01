@@ -1,0 +1,27 @@
+{
+	title: "我看见了……矿石分布！",
+	icon: "minecraft:iron_ore",
+	x: 1.5d,
+	y: 0.5d,
+	description: "使用JER查看矿石分布。",
+	text: [
+		"因为整合包安装了JER，直接搜索某种原矿的来源时甚至可以看到这种矿物在各个世界的分布情况。",
+		"不过这种矿物所在的“维度”通常使用的是英文ID，希望你能看得懂。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "9fffc6fe",
+		type: "checkmark",
+		title: "点击即可完成"
+	}],
+	rewards: [{
+		uid: "c42b616a",
+		type: "item",
+		item: "aoa3:limonite_ore",
+		count: 3
+	}]
+}

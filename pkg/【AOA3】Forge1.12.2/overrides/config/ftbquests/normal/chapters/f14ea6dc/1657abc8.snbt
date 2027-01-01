@@ -1,0 +1,28 @@
+{
+	title: "这都什么奇怪的建筑？",
+	icon: "minecraft:stonebrick 1 1",
+	x: 0.5d,
+	y: -5.0d,
+	description: "你并不是第一个造访这里的人",
+	text: [
+		"你可能会在世界各处看到一些人为建筑或者结构。",
+		"地表不寻常的石堆，破旧的小屋，凋敝的哨塔，硕大的神庙；地下可能会有不知是谁留下的危险遗迹。",
+		"它们遍布各个维度，所以在其它地方看见一些来自主世界的东西不要感到奇怪，那是他们曾来过的痕迹。",
+		"有些会留下一些遗物，或者价值连城，或者一文不值。不管怎么说，或许还是值得一探究竟的。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "0ef7e9ec",
+		type: "checkmark",
+		title: "先行者的痕迹"
+	}],
+	rewards: [{
+		uid: "79bea03d",
+		type: "item",
+		item: "tconstruct:stone_torch",
+		count: 16
+	}]
+}

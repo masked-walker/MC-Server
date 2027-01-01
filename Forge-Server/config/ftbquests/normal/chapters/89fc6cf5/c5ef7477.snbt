@@ -1,0 +1,113 @@
+{
+	title: "饥者歌其食 Inf.",
+	icon: "minecraft:golden_apple",
+	x: 1.0d,
+	y: 9.0d,
+	shape: "octagon",
+	text: [
+		"仅提供其中一项即可兑换。"
+	],
+	can_repeat: true,
+	dependencies: [
+		"0cadfcec",
+		"014162fc",
+		"94e48bb2"
+	],
+	or_tasks: true,
+	tasks: [{
+		uid: "0be9a8a5",
+		type: "item",
+		items: [{
+			item: "minecraft:wheat"
+		}],
+		count: 256L,
+		consume_items: true
+	},
+	{
+		uid: "b103ef86",
+		type: "item",
+		items: [{
+			item: "minecraft:carrot"
+		}],
+		count: 256L,
+		consume_items: true
+	},
+	{
+		uid: "4cb4b8c4",
+		type: "item",
+		items: [{
+			item: "minecraft:baked_potato"
+		}],
+		count: 256L,
+		consume_items: true
+	},
+	{
+		uid: "e1b951bc",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_beef"
+		}],
+		count: 72L,
+		consume_items: true
+	},
+	{
+		uid: "df0b08a5",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_porkchop"
+		}],
+		count: 72L,
+		consume_items: true
+	},
+	{
+		uid: "913981c1",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_mutton"
+		}],
+		count: 72L,
+		consume_items: true
+	},
+	{
+		uid: "24d0420b",
+		type: "item",
+		items: [{
+			item: "aoa3:charger_shank"
+		}],
+		count: 48L,
+		consume_items: true
+	},
+	{
+		uid: "59e4e028",
+		type: "item",
+		items: [{
+			item: "aoa3:fiery_chops"
+		}],
+		count: 32L,
+		consume_items: true
+	},
+	{
+		uid: "7eda89ff",
+		type: "item",
+		items: [{
+			item: "aoa3:hot_rod"
+		}],
+		count: 32L,
+		consume_items: true
+	},
+	{
+		uid: "e66b7671",
+		type: "item",
+		items: [{
+			item: "aoa3:ursa_meat"
+		}],
+		count: 32L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "87966275",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 2
+	}]
+}

@@ -1,0 +1,64 @@
+{
+	title: "虚影",
+	icon: "aoa3:ornate_elusive_statue",
+	x: 0.0d,
+	y: -8.0d,
+	shape: "octagon",
+	text: [
+		"虚影拥有瞬移的能力——试过所有材料之后，还是用 末影珍珠当做材料最为合适。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0157077b",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_elusive_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "760d4103",
+		type: "item",
+		items: [{
+			item: "minecraft:ender_pearl"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "2ccd2e10",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "a4da1f23",
+		type: "item",
+		items: [{
+			item: "futuremc:dye 1 3"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "babe6811",
+		type: "item",
+		items: [{
+			item: "futuremc:dye 1 1"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "8ea718a4",
+		type: "item",
+		item: "aoa3:ornate_elusive_statue"
+	}]
+}

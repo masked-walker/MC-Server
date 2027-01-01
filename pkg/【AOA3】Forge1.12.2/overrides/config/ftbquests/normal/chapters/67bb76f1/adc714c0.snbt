@@ -1,0 +1,25 @@
+{
+	x: -3.0d,
+	y: 4.0d,
+	dependencies: [
+		"06ce9d49"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b5666cc3",
+		type: "kill",
+		entity: "aoa3:flesh_eater",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "2ef1bf5c",
+		type: "item",
+		item: "minecraft:milk_bucket"
+	},
+	{
+		uid: "0c4a84b0",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 18
+	}]
+}

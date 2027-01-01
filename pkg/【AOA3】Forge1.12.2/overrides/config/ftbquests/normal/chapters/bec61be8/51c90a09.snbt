@@ -1,0 +1,26 @@
+{
+	title: "虚幻",
+	x: 12.0d,
+	y: 0.0d,
+	description: "击败幻象者",
+	text: [
+		"不朽之地的强者之一。",
+		"明察秋毫，不要被他的行为迷惑双眼。"
+	],
+	dependencies: [
+		"418c98dc"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8e03ab16",
+		type: "kill",
+		icon: "aoa3:ornate_mirage_statue",
+		entity: "aoa3:mirage",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "817af2b8",
+		type: "xp",
+		xp: 40
+	}]
+}

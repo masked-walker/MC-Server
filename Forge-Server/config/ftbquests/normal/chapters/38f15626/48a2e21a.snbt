@@ -1,0 +1,28 @@
+{
+	title: "创造",
+	x: -2.0d,
+	y: 4.5d,
+	description: "发现月球创造祭坛",
+	text: [
+		"在月球的虚空中漂浮着这样的小型结构——一个创造祭坛，八个发射台。",
+		"将两种月光宝珠分别放置在发射台上，再触摸创造祭坛以激发宝珠的力量。",
+		"如果操作正确，你会得到一颗观察者之眼。"
+	],
+	dependencies: [
+		"c0503379"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2866ec79",
+		type: "observation",
+		icon: "aoa3:lunar_creation_table",
+		match_type: "block_id",
+		match: "aoa3:lunar_creation_table",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "289cee02",
+		type: "xp",
+		xp: 100
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	title: "咦？这是什么？",
+	x: -5.5d,
+	y: 1.5d,
+	description: "获得聚合台",
+	text: [
+		"对，就是这个。",
+		"聚合台，我做了一个但不知道有多少用的东西。",
+		"大概是为框架赋形构建武器装备的工作台。如果你学会了怎么用，我们还有缘再见的话，你可记得来教教我。"
+	],
+	dependencies: [
+		"58751bfd"
+	],
+	hide: true,
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "a44a8a6f",
+		type: "item",
+		items: [{
+			item: "aoa3:infusion_table"
+		}]
+	}],
+	rewards: [{
+		uid: "5baf966e",
+		type: "item",
+		item: "aoa3:silver_coin"
+	}]
+}

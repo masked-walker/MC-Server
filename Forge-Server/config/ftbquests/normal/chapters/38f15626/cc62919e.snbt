@@ -1,0 +1,40 @@
+{
+	title: "阴森恐惧",
+	x: 7.5d,
+	y: 0.0d,
+	description: "发现阴森矿石、恐惧矿石",
+	text: [
+		"诡异的气息催生了这里诡异的矿产资源。",
+		"就是仅仅将这种奇特的矿石拿在手中都会让你脊背发凉。"
+	],
+	dependencies: [
+		"07ddb8aa"
+	],
+	hide: true,
+	tasks: [{
+		uid: "706c8559",
+		type: "item",
+		items: [{
+			item: "aoa3:ghastly_ore"
+		}]
+	},
+	{
+		uid: "195918cc",
+		type: "item",
+		items: [{
+			item: "aoa3:ghoulish_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "5bf1eb58",
+		type: "item",
+		item: "aoa3:ghastly_ore",
+		count: 4
+	},
+	{
+		uid: "9565cb14",
+		type: "item",
+		item: "aoa3:ghoulish_ore",
+		count: 4
+	}]
+}

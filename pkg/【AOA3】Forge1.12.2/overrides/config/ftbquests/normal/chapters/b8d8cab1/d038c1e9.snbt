@@ -1,0 +1,76 @@
+{
+	title: "多彩宝石",
+	x: -1.0d,
+	y: 7.5d,
+	description: "发现任意一种宝石矿石并采集",
+	text: [
+		"在水流的长期侵蚀之下，晶体的岩层中显露出这些色彩斑斓的宝石——",
+		"尽管这里没有一丝光明照进来。",
+		"或许你会发现，这些宝石的折光性很差，没有什么利用价值，但若你懂得利用普洛顿留下的水晶祭坛，便能最大化激发宝石的价值。",
+		"将宝石带到对应颜色的水晶祭坛上，利用祭坛中残存力量纯化宝石，将其转化为折光极好的水晶。",
+		"也许这些水晶对你来说价值不高，但晶体商人绝不这么认为。"
+	],
+	dependencies: [
+		"c5264060"
+	],
+	hide: true,
+	tasks: [{
+		uid: "220c8bb7",
+		type: "item",
+		title: "任意一种宝石",
+		items: [{
+			item: "aoa3:blue_gemstones"
+		},
+		{
+			item: "aoa3:green_gemstones"
+		},
+		{
+			item: "aoa3:purple_gemstones"
+		},
+		{
+			item: "aoa3:red_gemstones"
+		},
+		{
+			item: "aoa3:white_gemstones"
+		},
+		{
+			item: "aoa3:yellow_gemstones"
+		}]
+	}],
+	rewards: [{
+		uid: "f33e80eb",
+		type: "item",
+		item: "aoa3:blue_gemstones",
+		count: 16
+	},
+	{
+		uid: "f777e0ed",
+		type: "item",
+		item: "aoa3:green_gemstones",
+		count: 16
+	},
+	{
+		uid: "34fef856",
+		type: "item",
+		item: "aoa3:purple_gemstones",
+		count: 16
+	},
+	{
+		uid: "b438e92a",
+		type: "item",
+		item: "aoa3:red_gemstones",
+		count: 16
+	},
+	{
+		uid: "d8d56a54",
+		type: "item",
+		item: "aoa3:white_gemstones",
+		count: 16
+	},
+	{
+		uid: "e5ebd8c9",
+		type: "item",
+		item: "aoa3:yellow_gemstones",
+		count: 16
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: 10.5d,
+	y: 9.0d,
+	dependencies: [
+		"8a6d80d1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "89cf560e",
+		type: "kill",
+		entity: "aoa3:zorp",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "0a67da3c",
+		type: "xp",
+		xp: 192
+	},
+	{
+		uid: "b7fe354b",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 36
+	}]
+}

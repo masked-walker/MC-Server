@@ -1,0 +1,29 @@
+{
+	title: "从植物中的发现",
+	x: 1.5d,
+	y: 1.5d,
+	description: "发现灵气",
+	text: [
+		"或许你该注意到，在你破坏植物时有时会出现一个小小的淡蓝色物体——那是“灵魂之 石”。",
+		"灵魂之石极易破碎，甚至你无法完整的收集它们。",
+		"触碰灵魂之石就能将其捡起并获得灵气经验，偶尔你还能将一颗破损的灵魂石收入囊中。",
+		"破损的灵魂石蕴含强大的灵气，可以在一瞬间催生植物的生长。"
+	],
+	dependencies: [
+		"ec7e0ecd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6a3489e7",
+		type: "interaction",
+		title: "破坏一个……草",
+		icon: "minecraft:tallgrass 1 1",
+		match_type: "block_id",
+		match: "minecraft:tallgrass"
+	}],
+	rewards: [{
+		uid: "e47b81a8",
+		type: "item",
+		item: "aoa3:small_skill_crystal"
+	}]
+}

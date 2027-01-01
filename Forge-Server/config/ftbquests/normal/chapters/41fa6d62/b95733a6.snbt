@@ -1,0 +1,29 @@
+{
+	title: "铁疙瘩",
+	x: -5.5d,
+	y: -1.5d,
+	description: "获得废弃金属",
+	text: [
+		"这种东西真是到处都是。",
+		"有时候莫名其妙挖出来，有些机器人一样的怪物还会掉。",
+		"材料的性能还是挺好的，这种可塑性让我想起了金子。或许可以做类似模具的东西吧。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ecff49a2",
+		"79e7f54a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "9e43af7d",
+		type: "item",
+		items: [{
+			item: "aoa3:scrap_metal"
+		}]
+	}],
+	rewards: [{
+		uid: "b8fd48b0",
+		type: "xp",
+		xp: 10
+	}]
+}

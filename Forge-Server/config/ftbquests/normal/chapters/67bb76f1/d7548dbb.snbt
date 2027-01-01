@@ -1,0 +1,38 @@
+{
+	x: 19.5d,
+	y: 7.0d,
+	dependencies: [
+		"7e16ba90"
+	],
+	hide: true,
+	tasks: [{
+		uid: "15d06a1b",
+		type: "kill",
+		entity: "aoa3:shyre_troll",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "2f9505f0",
+		type: "item",
+		item: "aoa3:kinetic_rune",
+		count: 64
+	},
+	{
+		uid: "e3d716dc",
+		type: "item",
+		item: "aoa3:energy_rune",
+		count: 64
+	},
+	{
+		uid: "e5f24970",
+		type: "item",
+		item: "aoa3:wind_rune",
+		count: 64
+	},
+	{
+		uid: "7a346234",
+		type: "item",
+		item: "aoa3:small_skill_crystal",
+		count: 3
+	}]
+}

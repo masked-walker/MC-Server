@@ -1,0 +1,45 @@
+{
+	title: "解放……复仇的力量",
+	x: 1.5d,
+	y: 4.5d,
+	description: "获得任意一种浊流强化",
+	text: [
+		"令牌交易者不仅更加了解这种魔杖的机制，还懂得进一步利用复仇之力造成额外的效果。",
+		"但你必须先通过不朽之地的试炼才能期盼得到他的帮助。"
+	],
+	dependencies: [
+		"1f78dac8",
+		"01fb1cd0"
+	],
+	hide: true,
+	tasks: [{
+		uid: "306cc862",
+		type: "item",
+		items: [{
+			item: "aoa3:vulcane_augment_battle"
+		},
+		{
+			item: "aoa3:vulcane_augment_equality"
+		},
+		{
+			item: "aoa3:vulcane_augment_fire"
+		},
+		{
+			item: "aoa3:vulcane_augment_impairment"
+		},
+		{
+			item: "aoa3:vulcane_augment_poison"
+		},
+		{
+			item: "aoa3:vulcane_augment_power"
+		},
+		{
+			item: "aoa3:vulcane_augment_wither"
+		}]
+	}],
+	rewards: [{
+		uid: "eddf43a9",
+		type: "item",
+		item: "aoa3:gold_coin"
+	}]
+}

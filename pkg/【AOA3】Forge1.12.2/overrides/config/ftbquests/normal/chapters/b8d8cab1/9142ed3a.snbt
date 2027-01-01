@@ -1,0 +1,29 @@
+{
+	title: "大Top",
+	x: 10.5d,
+	y: -1.0d,
+	shape: "rsquare",
+	description: "只是名字有趣",
+	text: [
+		"哦，你问这把枪好不好用，我不太清楚。",
+		"不过top（tankofpacer）应该会喜欢它。",
+		"§7§o大陀螺（Big Top），一把来自玩具的机枪。",
+		"希望你也喜欢它。                                                                  ——SagvinYg"
+	],
+	dependencies: [
+		"03d2d949"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4bb5203b",
+		type: "item",
+		items: [{
+			id: "aoa3:big_top",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

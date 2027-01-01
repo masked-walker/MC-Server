@@ -1,0 +1,39 @@
+{
+	title: "秘制小汉堡",
+	x: 6.5d,
+	y: 5.5d,
+	description: "制作食品加工台",
+	text: [
+		"出于对于健康的考虑，均衡饮食是在这个大陆长久生存的必要法则。",
+		"丰富化你的食物选择，或者用丰富的材料做一个美味的三明治。",
+		"希望你会喜欢三明治的。"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "57840e3e",
+		type: "item",
+		items: [{
+			item: "culinaryconstruct:sandwich_station"
+		}]
+	}],
+	rewards: [{
+		uid: "4fd9218e",
+		type: "item",
+		item: "minecraft:wheat",
+		count: 24
+	},
+	{
+		uid: "96a600f2",
+		type: "item",
+		item: "minecraft:apple",
+		count: 4
+	},
+	{
+		uid: "4a62565b",
+		type: "xp",
+		xp: 10
+	}]
+}

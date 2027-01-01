@@ -1,0 +1,37 @@
+{
+	title: "坚韧考验",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "aoa3:construct_strength"
+			}
+		}
+	},
+	x: -0.5d,
+	y: 9.5d,
+	description: "携带空白纯宝石，承受拥有力量效果的力量概念晶体的一击。",
+	text: [
+		"力量概念晶体从体型上就压制了其他类型的概念晶体——对应地，它们会携带更多能量。",
+		"当接触到力量的加持时，它们会利用自身的能量将这种加持加倍表现出来。",
+		"空白纯宝石与这些概念晶体有着特殊的共鸣反应，倘若你能承受这样被加持的一击，或许会让空白纯宝石产生变化。"
+	],
+	dependencies: [
+		"c5264060"
+	],
+	hide: true,
+	tasks: [{
+		uid: "75ebb589",
+		type: "item",
+		items: [{
+			item: "aoa3:immortallis_realmstone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3c214c37",
+		type: "xp",
+		xp: 100
+	}]
+}

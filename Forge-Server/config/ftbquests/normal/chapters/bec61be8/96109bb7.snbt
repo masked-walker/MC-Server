@@ -1,0 +1,28 @@
+{
+	title: "塞里安的守护神",
+	x: -3.0d,
+	y: -2.5d,
+	description: "击败巨树人",
+	text: [
+		"只有对自然足够了解的人，才有机会接受塞里安的挑战。",
+		"在此地猎杀那些植物以获取塞里安的肯定——达到某一程度后，塞里安自然会接受你的挑战。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b8bdc470"
+	],
+	hide: true,
+	tasks: [{
+		uid: "984861e4",
+		type: "kill",
+		icon: "aoa3:ornate_coniferon_statue",
+		entity: "aoa3:coniferon",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "83fcdc70",
+		type: "item",
+		item: "aoa3:lunaver_coin",
+		count: 2
+	}]
+}

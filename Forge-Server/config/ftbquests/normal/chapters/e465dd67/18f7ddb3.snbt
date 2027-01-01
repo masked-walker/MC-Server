@@ -1,0 +1,26 @@
+{
+	x: 5.0d,
+	y: 1.5d,
+	text: [
+		"符文块结合红石、下界之星和恶魂之泪的力量，制作出这种昂贵的增强器。",
+		"下界之星与恶魂之泪的魔力能为工具装备附着一些特别的力量——这些力量通常难以获取。",
+		"除此之外，这种增强器还可以用于制作激活复仇之力的浊流之杖。"
+	],
+	dependencies: [
+		"bc3beb49"
+	],
+	hide: true,
+	tasks: [{
+		uid: "351edaa8",
+		type: "item",
+		items: [{
+			item: "aoa3:divine_enhancer"
+		}]
+	}],
+	rewards: [{
+		uid: "537f7f49",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 64
+	}]
+}

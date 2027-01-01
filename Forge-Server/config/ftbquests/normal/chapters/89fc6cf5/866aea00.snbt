@@ -1,0 +1,53 @@
+{
+	title: "永恒的希望",
+	icon: "scalinghealth:difficultychanger",
+	x: 15.0d,
+	y: -1.0d,
+	shape: "octagon",
+	text: [
+		"仅提供其中一项即可兑换"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c7800450",
+		"8f2b78d7",
+		"fe1be352"
+	],
+	hide: true,
+	or_tasks: true,
+	tasks: [{
+		uid: "70680526",
+		type: "item",
+		items: [{
+			item: "minecraft:nether_star"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "dbde3dc8",
+		type: "item",
+		items: [{
+			item: "minecraft:golden_apple 1 1"
+		}]
+	},
+	{
+		uid: "795f2422",
+		type: "item",
+		items: [{
+			item: "aoa3:lunaver_coin"
+		}]
+	},
+	{
+		uid: "1164bd4e",
+		type: "xp",
+		value: 60L,
+		points: false
+	}],
+	rewards: [{
+		uid: "c5bf8c38",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

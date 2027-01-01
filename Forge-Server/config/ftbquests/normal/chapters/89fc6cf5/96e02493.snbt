@@ -1,0 +1,68 @@
+{
+	title: "老工匠 · 下界",
+	icon: "aoa3:flammable_dust",
+	x: 7.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自下界的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "d66c4eb7",
+		type: "item",
+		items: [{
+			id: "aoa3:wart_gun",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:hot_shot",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "4f82a5cf",
+		type: "item",
+		items: [{
+			item: "aoa3:infernal_helmet"
+		},
+		{
+			item: "aoa3:infernal_chestplate"
+		},
+		{
+			item: "aoa3:infernal_legs"
+		},
+		{
+			item: "aoa3:infernal_boots"
+		},
+		{
+			item: "aoa3:lyndamyte_helmet"
+		},
+		{
+			item: "aoa3:lyndamyte_chestplate"
+		},
+		{
+			item: "aoa3:lyndamyte_legs"
+		},
+		{
+			item: "aoa3:lyndamyte_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f711fde1",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

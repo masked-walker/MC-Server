@@ -1,0 +1,126 @@
+{
+  "name": "netherite",
+  "tool": {
+    "bow": {
+      "speed": 2,
+      "range": 3.0,
+      "bonusDamage": 9.0
+    },
+    "fletching": {
+      "accuracy": 0.5,
+      "modifier": 0.0
+    },
+    "head": {
+      "attackDamage": 6.0,
+      "speed": 10.0,
+      "durability": 1024,
+      "harvestLevel": 6
+    },
+    "handle": {
+      "modifier": 1.8,
+      "durability": 350
+    },
+    "arrowShaft": {
+      "modifier": 1.1,
+      "bonusAmmo": 5
+    },
+    "bowstring": {
+      "modifier": 1.1
+    },
+    "extra": {
+      "durability": 225
+    }
+  },
+  "color": "#26221c",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 975,
+  "looks": {
+    "shininess": 0.25,
+    "brightness": 0.25,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": [
+    "HEAD",
+    "HANDLE",
+    "EXTRA",
+    "BOW",
+    "CORE",
+    "PLATES",
+    "TRIM"
+  ],
+  "nameLocales": {
+    "en_us": "Netherite",
+    "zh_cn": "下界合金"
+  },
+  "smeltingItems": {
+    "ingot": [
+      "futuremc:netherite_ingot"
+    ],
+    "block": [
+      "futuremc:netherite_block"
+    ],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "armor": {
+    "core": {
+      "durability": 16,
+      "defense": 21.5
+    },
+    "plates": {
+      "modifier": 1.75,
+      "durability": 2.0,
+      "toughness": 20
+    },
+    "trim": {
+      "extraDurability": 2.5
+    }
+  },
+  "specificTraits": {
+    "EXTRA": [
+      "duritos" ,"heavy"
+    ],
+    "HEAD": [
+      "hellish","heavy","duritos"
+    ],
+    "HANDLE": [
+      "duritos" ,"heavy"
+    ],
+    "BOW": [
+      "duritos","heavy"
+    ],
+    "PROJECTILE": [
+      "duritos"
+    ],
+    "CORE": [
+      "terrafirma","tconevo.will_strength_armor","steady_armor"
+    ],
+    "PLATES": [
+      "shielding"
+    ],
+    "TRIM": [
+      "steady_armor","shielding"
+    ]
+  }
+}

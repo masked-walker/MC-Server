@@ -1,0 +1,17 @@
+{
+	title: "狩猎等级Lv.17",
+	icon: "minecraft:stone_sword",
+	x: 3.0d,
+	y: -4.5d,
+	shape: "gear",
+	dependencies: [
+		"282ba678"
+	],
+	hide: true,
+	tasks: [{
+		uid: "38b13cbd",
+		type: "kill",
+		entity: "aoa3:kaiyu",
+		value: 1L
+	}]
+}

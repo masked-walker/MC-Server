@@ -1,0 +1,34 @@
+{
+	title: "原木中的财富",
+	x: -1.5d,
+	y: 1.5d,
+	description: "伐木工",
+	text: [
+		"或许你已经注意到了，在你砍树时可能会获得苹果，木棍……甚至双倍原木。",
+		"是的，原木中的财富也是无限的。",
+		"或许你该寻找一个更加高效的砍树方式。"
+	],
+	dependencies: [
+		"ec7e0ecd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "bbcaf9a7",
+		type: "item",
+		title: "任意原木",
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "logWood"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "19893575",
+		type: "item",
+		item: "aoa3:small_skill_crystal"
+	}]
+}

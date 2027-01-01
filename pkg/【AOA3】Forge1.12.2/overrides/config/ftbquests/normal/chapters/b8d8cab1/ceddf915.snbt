@@ -1,0 +1,44 @@
+{
+	title: "多彩晶簇",
+	x: 0.5d,
+	y: 8.0d,
+	description: "通过破坏水晶草，击杀晶体的怪物……或者与晶体商人交易获得晶簇",
+	text: [
+		"普洛顿的力量滋养了这片洞穴。",
+		"这些斑斓的概念晶体原本只是晶体世界的一块块晶簇，但它们吸收了普洛顿的力量后变成了这样完全的生命体。",
+		"击败它们或许能得到原本的晶簇，而通过打破晶体世界原生的晶簇来获取小块晶簇似乎也是可行的。",
+		"晶体商人长期在晶体世界收集这些晶簇——如果你能找到他，应该能从他那得到帮助。"
+	],
+	dependencies: [
+		"c5264060"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fda48e0f",
+		type: "item",
+		items: [{
+			item: "aoa3:blue_druse"
+		},
+		{
+			item: "aoa3:green_druse"
+		},
+		{
+			item: "aoa3:purple_druse"
+		},
+		{
+			item: "aoa3:red_druse"
+		},
+		{
+			item: "aoa3:white_druse"
+		},
+		{
+			item: "aoa3:yellow_druse"
+		}]
+	}],
+	rewards: [{
+		uid: "9c9012ff",
+		type: "item",
+		item: "aoa3:green_druse",
+		count: 2
+	}]
+}

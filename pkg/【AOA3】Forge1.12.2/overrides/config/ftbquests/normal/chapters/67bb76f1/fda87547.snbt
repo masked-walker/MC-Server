@@ -1,0 +1,19 @@
+{
+	x: 1.0d,
+	y: 3.5d,
+	dependencies: [
+		"8223e199"
+	],
+	hide: true,
+	tasks: [{
+		uid: "d1fa116d",
+		type: "kill",
+		entity: "aoa3:nightmare_spider",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "79ec452c",
+		type: "xp",
+		xp: 384
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.29",
+	icon: "minecraft:iron_sword",
+	x: 7.0d,
+	y: 1.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"f0756df8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c3279c39",
+		type: "kill",
+		entity: "aoa3:mushroom_spider",
+		value: 1L
+	}]
+}

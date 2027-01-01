@@ -1,0 +1,27 @@
+{
+	title: "花非黑",
+	x: -5.0d,
+	y: 0.5d,
+	description: "寻找黑花城堡",
+	text: [
+		"这朵坚固的黑色花朵城堡中封印着植物王维诺可恩。",
+		"只有能力足够的人才有资格挑战植物王——城堡之下的迷宫也是挑战的一部分。"
+	],
+	dependencies: [
+		"487e0557"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f91a00de",
+		type: "observation",
+		icon: "aoa3:unbreakable_plant_stem",
+		match_type: "block_id",
+		match: "aoa3:unbreakable_plant_stem",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "54929819",
+		type: "loot",
+		table: 1
+	}]
+}

@@ -1,0 +1,66 @@
+{
+	title: "纳德吉克凋灵",
+	icon: "aoa3:ornate_nethengeic_wither_statue",
+	x: -6.0d,
+	y: -10.0d,
+	shape: "octagon",
+	text: [
+		"一般的凋零有三个头，但纳德吉克凋零有五个头。",
+		"好家伙，我当场好家伙。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5967129f",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_nethengeic_wither_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "8918c118",
+		type: "item",
+		items: [{
+			item: "minecraft:skull 1 1"
+		}],
+		count: 5L,
+		consume_items: true
+	},
+	{
+		uid: "dfb98bf6",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "e4d041c4",
+		type: "item",
+		items: [{
+			item: "minecraft:bone"
+		}],
+		count: 32L,
+		consume_items: true
+	},
+	{
+		uid: "3ce16c37",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}],
+		count: 4L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "72599690",
+		type: "item",
+		item: "aoa3:ornate_nethengeic_wither_statue"
+	}]
+}

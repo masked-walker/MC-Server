@@ -1,0 +1,44 @@
+{
+	title: "致富第一步",
+	icon: "minecraft:log",
+	x: 6.0d,
+	y: 3.5d,
+	description: "获得原木",
+	text: [
+		"恭喜，冒险者，你已经完成掀翻整个世界的第一步。"
+	],
+	dependencies: [
+		"bd05d58d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fd70d801",
+		type: "item",
+		title: "任意原木",
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "logWood"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "e59d62c1",
+		type: "item",
+		item: "minecraft:log",
+		count: 16
+	},
+	{
+		uid: "bdc59c98",
+		type: "item",
+		item: "tinkersurvival:crude_saw"
+	},
+	{
+		uid: "bc575ef4",
+		type: "xp",
+		xp: 25
+	}]
+}

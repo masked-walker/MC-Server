@@ -1,0 +1,37 @@
+{
+	title: "闪之晶体",
+	icon: "aoa3:purple_crystal_block",
+	x: 0.0d,
+	y: 6.5d,
+	shape: "hexagon",
+	description: "剔透，夺目，流光溢彩，熠熠生辉。",
+	text: [
+		""
+	],
+	dependencies: [
+		"d6c2b2f2"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "34ffbf24",
+		type: "dimension",
+		dim: 806
+	}],
+	rewards: [{
+		uid: "1f712224",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"水晶洞穴，晶莹的水晶闪闪发光，偶尔可以听到水晶碰撞的清脆响声。\\n\\n无尽的矿藏吸引来了很多矿工，那时这里并没有现在这些活化的晶体。\\n\\n至少来的人少了，这里的剩下的矿就多了不是吗？\"}",
+					"{\"text\":\"\\n如果你有胆量，地下世界千年积淀的精华都尽你所有。\\n\\n同时，晶体的王座也有一位构建者等待着你的光临。\"}"
+				],
+				author: "Unknown",
+				title: "闪之晶体"
+			}
+		}
+	}]
+}

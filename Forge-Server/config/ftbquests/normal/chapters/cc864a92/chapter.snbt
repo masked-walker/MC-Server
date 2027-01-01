@@ -1,0 +1,7 @@
+{
+	title: "第四层级",
+	icon: "aoa3:lights_way",
+	always_invisible: false,
+	group: 1106931042,
+	default_quest_shape: ""
+}

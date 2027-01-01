@@ -1,0 +1,14 @@
+{
+	x: 1.5d,
+	y: 0.0d,
+	dependencies: [
+		"472fa5f2"
+	],
+	tasks: [{
+		uid: "21e6516d",
+		type: "item",
+		items: [{
+			item: "aoa3:draggy_slab"
+		}]
+	}]
+}

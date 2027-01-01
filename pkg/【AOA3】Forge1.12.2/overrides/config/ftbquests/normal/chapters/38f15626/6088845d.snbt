@@ -1,0 +1,29 @@
+{
+	title: "深海之迷",
+	x: -2.5d,
+	y: 1.5d,
+	description: "通过在暴风垂钓获得幼龙之召",
+	text: [
+		"飞行守护者——这片水之领域曾经的守护者。",
+		"它会在水中沉眠，蜷缩身体，形成这样的“幼龙之召”。",
+		"它的力量依旧残存在德雷克祭坛当中——找到那个祭坛，解放飞行守护者的力量。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b1b9bb7c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "cd41e8ff",
+		type: "item",
+		items: [{
+			item: "aoa3:call_of_the_drake"
+		}]
+	}],
+	rewards: [{
+		uid: "bfd224a8",
+		type: "item",
+		item: "aoa3:call_of_the_drake",
+		count: 2
+	}]
+}

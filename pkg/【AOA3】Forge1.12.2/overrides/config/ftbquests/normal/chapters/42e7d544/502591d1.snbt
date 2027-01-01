@@ -1,0 +1,26 @@
+{
+	title: "史前植物",
+	x: -8.5d,
+	y: -4.0d,
+	description: "击杀始祖胡萝卜",
+	text: [
+		"很明显，传说的环境会导致某些植物的生长发生很大变化——",
+		"一般的胡萝卜在传说会生长的更加茂盛，但你更应该注意的是这不一般的植株和空白纯宝石存在不一般的联系。",
+		"旅者，大胆尝试吧——将你手中的空白纯宝石，直接丢在这不一般的植株上。"
+	],
+	dependencies: [
+		"7d26857b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "57720d11",
+		type: "kill",
+		entity: "aoa3:primitive_carrotop",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "b24d12f0",
+		type: "xp",
+		xp: 100
+	}]
+}

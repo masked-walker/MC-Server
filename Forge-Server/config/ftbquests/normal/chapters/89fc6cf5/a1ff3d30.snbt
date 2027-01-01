@@ -1,0 +1,254 @@
+{
+	title: "Flag闪闪遍山野",
+	icon: "aoa3:bejewelled_lotto_banner",
+	x: -3.0d,
+	y: 6.0d,
+	shape: "rsquare",
+	description: "远远望去，那里插满了Flag",
+	text: [
+		"提交所有的镀金旗帜"
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "c65cbb57",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_ancient_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "b4f58962",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_baron_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "abd27c47",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_blood_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "7e97a8fc",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_boreic_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "ca88253b",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_candy_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "4a7a0e00",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_clown_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "c021c91f",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_creation_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "a62fce21",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_creepy_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "53279de8",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_crystal_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "66d6ddc8",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_deep_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "ca855af2",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_dustopian_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "8d4e2ba6",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_energy_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "05ba8b52",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_fungal_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "d37ef473",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_haunted_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "cf917f21",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_immortal_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "0049efbf",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_lelyetian_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "8723edb6",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_light_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "2dbe9c86",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_lotto_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "95a870e3",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_lunar_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "91a26565",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_mecha_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "6181be05",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_nether_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "e0dc5060",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_rosidian_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "f98e4cba",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_runic_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "63c5c637",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_shadow_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "ecc2fedf",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_shyre_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "78571b77",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_soul_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "9d1bb6e8",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_void_banner"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "86a8709b",
+		type: "item",
+		items: [{
+			item: "aoa3:gilded_vox_banner"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "0794c8f6",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 66
+	},
+	{
+		uid: "0ec962d8",
+		type: "choice",
+		title: "任选初级饰品",
+		icon: "ironchest:iron_chest 1 1",
+		table: 2
+	},
+	{
+		uid: "99d430a9",
+		type: "xp",
+		xp: 648
+	}]
+}

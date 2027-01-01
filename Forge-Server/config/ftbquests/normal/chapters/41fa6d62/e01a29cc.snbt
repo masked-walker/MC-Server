@@ -1,0 +1,27 @@
+{
+	title: "淘金热（真的热）",
+	x: -4.0d,
+	y: -1.5d,
+	description: "获得萃取装置",
+	text: [
+		"嘿，兄弟，有没有试过在岩浆里淘宝啊？绝妙的抽奖体验，保证你停不下来！",
+		"在装置上方倒上一桶熔岩，再用石碗提取一下，或许有惊喜哦？",
+		"记得处理遗留下来的黑曜石。"
+	],
+	dependencies: [
+		"9cfcda97"
+	],
+	tasks: [{
+		uid: "01c633ac",
+		type: "item",
+		items: [{
+			item: "aoa3:extraction_device"
+		}]
+	}],
+	rewards: [{
+		uid: "e76bd73d",
+		type: "item",
+		item: "minecraft:lava_bucket",
+		count: 4
+	}]
+}

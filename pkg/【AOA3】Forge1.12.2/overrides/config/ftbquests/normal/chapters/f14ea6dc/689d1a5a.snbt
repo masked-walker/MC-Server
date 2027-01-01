@@ -1,0 +1,38 @@
+{
+	title: "魔法卷轴",
+	x: -13.0d,
+	y: 12.5d,
+	description: "获得未绑定的传送书页",
+	text: [
+		"和未绑定的传送药水一样的作用，只是书页可以反复多次使用，也可以放在你的传送之书中。",
+		"绑定的方法与药水一样，也可以将未绑定的传送药水和绑定过的药水合成进行绑定。",
+		"可以用于制作死亡传送书页，将其插在你的传送书中的对应位置，在你不慎死亡以后，这个书页会在你复活后回到在你手中，使用后会传送至你的死亡地点。"
+	],
+	dependencies: [
+		"13da8d41"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fc33bbe0",
+		type: "item",
+		items: [{
+			item: "warpbook:unboundwarppage"
+		}]
+	}],
+	rewards: [{
+		uid: "d49a1b18",
+		type: "item",
+		item: "warpbook:unboundwarppage",
+		count: 4
+	},
+	{
+		uid: "991468ab",
+		type: "item",
+		item: "warpbook:deathlywarppage"
+	},
+	{
+		uid: "df5ebdb6",
+		type: "xp",
+		xp: 50
+	}]
+}

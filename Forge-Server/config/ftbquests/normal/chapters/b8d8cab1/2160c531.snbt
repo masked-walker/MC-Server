@@ -1,0 +1,29 @@
+{
+	title: "皆是虚妄",
+	x: 5.0d,
+	y: -8.5d,
+	description: "获得幻象血液",
+	text: [
+		"曾经的王位无人落座，美梦的城堡日渐黯淡。",
+		"优雅的公主不知所踪，空荡的城堡女妖游荡。",
+		"女妖刺耳的尖号，是为谁在鸣泣，是为谁在哀悼？",
+		"一切皆是幻象，幻象遮蔽了曾经的梦。"
+	],
+	dependencies: [
+		"2b8da357"
+	],
+	hide: true,
+	tasks: [{
+		uid: "169c6479",
+		type: "item",
+		items: [{
+			item: "aoa3:phantasm"
+		}]
+	}],
+	rewards: [{
+		uid: "e5b9cc00",
+		type: "item",
+		item: "aoa3:phantasm",
+		count: 4
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	title: "就像鱼儿不能离 开水",
+	x: 4.0d,
+	y: 5.5d,
+	description: "获得玻璃瓶",
+	text: [
+		"众所周知，人活着就要喝水",
+		"用玻璃瓶或者水罐右键水源即可装水，喝水可以恢复口渴值。",
+		"对了，喝不干净的水不是健康的行为，建议过滤后再喝"
+	],
+	dependencies: [
+		"47ec1329",
+		"f14d36b2"
+	],
+	hide: true,
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "6b5dd8af",
+		type: "item",
+		title: "获得一个用来喝水的容器",
+		items: [{
+			item: "minecraft:glass_bottle"
+		},
+		{
+			item: "toughasnails:canteen"
+		}],
+		only_from_crafting: false
+	}]
+}

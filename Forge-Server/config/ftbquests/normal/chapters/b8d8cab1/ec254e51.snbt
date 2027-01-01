@@ -1,0 +1,38 @@
+{
+	title: "甜之糖果",
+	icon: "aoa3:pink_cotton_candy",
+	x: -5.0d,
+	y: -3.5d,
+	shape: "hexagon",
+	description: "甜蜜，诱人，可爱的外表下隐藏着致命",
+	text: [
+		""
+	],
+	dependencies: [
+		"7d26857b",
+		"bf850f9a"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "cfe53a18",
+		type: "dimension",
+		dim: 803
+	}],
+	rewards: [{
+		uid: "c144b433",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"这里曾是甜蜜的乐园，这里曾是美好的幻想。\\n\\n色彩绚丽的糖果遍布整个世界，随手捡起一颗放进嘴里就能回味无穷，快乐不已，和善的糖果居民欢迎着每一位旅客的到来。\\n\\n这里一直是孩子们的梦。\\n\\n直到灾厄袭来，糖果们不再憨态可掬，甜蜜的外表下暗藏杀机。\"}",
+					"{\"text\":\"\\n虽然这般甜蜜还在，还请小心谨慎。\"}"
+				],
+				author: "Unknown",
+				title: "甜之糖果"
+			}
+		}
+	}]
+}

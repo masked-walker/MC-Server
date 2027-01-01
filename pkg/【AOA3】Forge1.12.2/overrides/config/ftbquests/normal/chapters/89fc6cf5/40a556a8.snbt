@@ -1,0 +1,46 @@
+{
+	title: "地脉的遗馈 II",
+	icon: "aoa3:jade_pickaxe",
+	x: 2.0d,
+	y: -2.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"e613eb18"
+	],
+	tasks: [{
+		uid: "f2bab19d",
+		type: "item",
+		items: [{
+			item: "aoa3:jade"
+		}],
+		count: 12L,
+		consume_items: true
+	},
+	{
+		uid: "5d296437",
+		type: "item",
+		items: [{
+			item: "aoa3:amethyst"
+		}],
+		count: 12L,
+		consume_items: true
+	},
+	{
+		uid: "846731ac",
+		type: "item",
+		items: [{
+			item: "aoa3:rosite_ingot"
+		}],
+		count: 12L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "94c442e7",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 6
+	}]
+}

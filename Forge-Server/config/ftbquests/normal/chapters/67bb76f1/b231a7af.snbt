@@ -1,0 +1,19 @@
+{
+	x: -5.0d,
+	y: -3.0d,
+	dependencies: [
+		"37bcd00c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "80ee6f0c",
+		type: "kill",
+		entity: "aoa3:mother_void_walker",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "fe12c359",
+		type: "item",
+		item: "aoa3:void_sword"
+	}]
+}

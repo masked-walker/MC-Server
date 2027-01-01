@@ -1,0 +1,25 @@
+{
+	x: 7.0d,
+	y: 1.5d,
+	text: [
+		"符文块结合红石与末影之眼的力量，制作出这种特殊的增强器。",
+		"末影之眼蕴含着丰富的魔力，它能为武器装备附加很多魔法效果。"
+	],
+	dependencies: [
+		"bc3beb49"
+	],
+	hide: true,
+	tasks: [{
+		uid: "78af0f82",
+		type: "item",
+		items: [{
+			item: "aoa3:magic_enhancer"
+		}]
+	}],
+	rewards: [{
+		uid: "9b29dcc0",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 64
+	}]
+}

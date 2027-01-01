@@ -1,0 +1,19 @@
+{
+	x: -1.0d,
+	y: -6.0d,
+	dependencies: [
+		"e694e5bb"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7a01b84e",
+		type: "kill",
+		entity: "aoa3:amphibiyte",
+		value: 8L
+	}],
+	rewards: [{
+		uid: "1d14d977",
+		type: "item",
+		item: "aoa3:coralstorm_sword"
+	}]
+}

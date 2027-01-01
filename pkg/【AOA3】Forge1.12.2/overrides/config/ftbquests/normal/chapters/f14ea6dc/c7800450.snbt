@@ -1,0 +1,109 @@
+{
+	title: "给予世界以镐击！",
+	x: 11.5d,
+	y: 2.0d,
+	shape: "gear",
+	description: "用匠魂的方式制作你的第一个镐子",
+	text: [
+		"用你手上的小小镐子，痛击大地，凿出属于你的轨迹，发掘这个世界的珍藏吧！"
+	],
+	dependencies: [
+		"d49b89e6"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "8ba2faad",
+		type: "item",
+		title: "任意来自匠魂的镐子",
+		items: [{
+			id: "tconstruct:pickaxe",
+			tag: {
+				TinkerData: {
+					Materials: [
+						"wood",
+						"stone",
+						"wood"
+					],
+					Modifiers: []
+				},
+				Stats: {
+					FreeModifiers: 3,
+					MiningSpeed: 4.0f,
+					AttackSpeedMultiplier: 1.0f,
+					HarvestLevel: 1,
+					Attack: 3.0f,
+					Durability: 128
+				},
+				Special: {
+					Categories: [
+						"tool",
+						"aoe",
+						"harvest"
+					]
+				},
+				Modifiers: [{
+					identifier: "ecological",
+					color: -7444965,
+					level: 1
+				},
+				{
+					identifier: "cheapskate",
+					color: -6710887,
+					level: 1
+				}],
+				StatsOriginal: {
+					FreeModifiers: 3,
+					MiningSpeed: 4.0f,
+					AttackSpeedMultiplier: 1.0f,
+					HarvestLevel: 1,
+					Attack: 3.0f,
+					Durability: 160
+				},
+				Traits: [
+					"ecological",
+					"cheapskate"
+				]
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "59a12a7c",
+		type: "item",
+		item: "minecraft:cobblestone",
+		count: 32
+	},
+	{
+		uid: "4559a6c3",
+		type: "item",
+		item: "minecraft:cooked_beef",
+		count: 8
+	},
+	{
+		uid: "98e89918",
+		type: "item",
+		item: "minecraft:water_bucket"
+	},
+	{
+		uid: "f306e5a7",
+		type: "xp",
+		xp: 50
+	},
+	{
+		uid: "c82588b0",
+		type: "item",
+		title: "你真棒！奖励你一朵小红花",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

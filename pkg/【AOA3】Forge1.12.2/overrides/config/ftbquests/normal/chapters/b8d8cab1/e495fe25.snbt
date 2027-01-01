@@ -1,0 +1,21 @@
+{
+	title: "无公害",
+	x: -6.5d,
+	y: -1.5d,
+	description: "获得天然西瓜",
+	text: [
+		"塞里安总喜欢种一些奇奇怪怪的东西，谁能想到花园的植物身上经常会带着这些奇怪的西瓜。",
+		"这种食物的味道十分奇怪……你应当用它来泡茶。"
+	],
+	dependencies: [
+		"487e0557"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6ab8fed9",
+		type: "item",
+		items: [{
+			item: "aoa3:nature_melon_slice"
+		}]
+	}]
+}

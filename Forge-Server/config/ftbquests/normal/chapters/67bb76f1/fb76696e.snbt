@@ -1,0 +1,32 @@
+{
+	x: 3.0d,
+	y: 3.0d,
+	dependencies: [
+		"c4a94e7a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "34ba347c",
+		type: "kill",
+		entity: "aoa3:undead_troll",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "5b50445c",
+		type: "item",
+		item: "aoa3:torn_cloth",
+		count: 3
+	},
+	{
+		uid: "902470a9",
+		type: "item",
+		item: "aoa3:water_rune",
+		count: 16
+	},
+	{
+		uid: "0eba43fe",
+		type: "item",
+		item: "aoa3:fire_rune",
+		count: 16
+	}]
+}

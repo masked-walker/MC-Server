@@ -1,0 +1,58 @@
+{
+	title: "巨龙之赐",
+	icon: "minecraft:dragon_egg",
+	x: 3.5d,
+	y: 3.5d,
+	shape: "octagon",
+	description: "来自末地统领者的延续",
+	text: [
+		""
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"a4b306a9"
+	],
+	tasks: [{
+		uid: "8a19ab1b",
+		type: "item",
+		items: [{
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}],
+		count: 3L
+	},
+	{
+		uid: "6921bbe5",
+		type: "item",
+		items: [{
+			item: "bountifulbaubles:brokenblackdragonscale"
+		}],
+		count: 3L
+	},
+	{
+		uid: "f5288de2",
+		type: "item",
+		items: [{
+			item: "minecraft:dragon_breath"
+		}],
+		count: 6L
+	}],
+	rewards: [{
+		uid: "6e932499",
+		type: "item",
+		item: "minecraft:dragon_egg"
+	},
+	{
+		uid: "5d6d0d96",
+		type: "item",
+		item: "minecraft:skull 1 5"
+	}]
+}

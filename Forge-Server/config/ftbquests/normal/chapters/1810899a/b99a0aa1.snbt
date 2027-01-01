@@ -1,0 +1,67 @@
+{
+	title: "机甲战士",
+	icon: "aoa3:ornate_mechbot_statue",
+	x: -4.0d,
+	y: -6.0d,
+	shape: "octagon",
+	text: [
+		"这家伙的巨大身体充满了电能，用能量核心就能将其组建出类似的结构。",
+		"我原本想使用黄金弹簧来让这副机体更加逼真，但……它太贵了，所以我选择用电能战槌的电流代替。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "dc6da1bb",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_mechbot_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "8c933b64",
+		type: "item",
+		items: [{
+			item: "aoa3:electron_maul"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "11fcc263",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "7ce13ef8",
+		type: "item",
+		items: [{
+			item: "aoa3:power_core"
+		}],
+		count: 16L,
+		consume_items: true
+	},
+	{
+		uid: "1273d959",
+		type: "item",
+		items: [{
+			item: "aoa3:energy_rune"
+		}],
+		count: 16L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "ab1b4804",
+		type: "item",
+		item: "aoa3:ornate_mechbot_statue"
+	}]
+}

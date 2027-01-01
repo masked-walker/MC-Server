@@ -1,0 +1,98 @@
+{
+	title: "老工匠 · 晶体",
+	icon: "aoa3:rainbow_druse",
+	x: 12.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自晶体的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "262d6eac",
+		type: "item",
+		items: [{
+			id: "aoa3:dual_sight",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:crystal_carver",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:ion_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:doom_bringer",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:ion_revolver",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:pulse_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:blast_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:crystaneer",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:construct",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "e5142e86",
+		type: "item",
+		items: [{
+			item: "aoa3:crystallis_helmet"
+		},
+		{
+			item: "aoa3:crystallis_chestplate"
+		},
+		{
+			item: "aoa3:crystallis_legs"
+		},
+		{
+			item: "aoa3:crystallis_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cabc6980",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

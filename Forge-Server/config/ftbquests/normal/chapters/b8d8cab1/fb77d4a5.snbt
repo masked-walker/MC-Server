@@ -1,0 +1,29 @@
+{
+	title: "未知的谜团",
+	x: -2.5d,
+	y: -4.5d,
+	description: "发现谜团祭坛",
+	text: [
+		"曾经蕴含魔力的祭坛，如今已经接受了剧毒的腐化。",
+		"脆弱不堪的它，在你尝试使用它的时候，四分五裂，碎片四处飞散。",
+		"早已没人知晓原本是作为何用了，这也便是成了每一位探知者的谜团。"
+	],
+	dependencies: [
+		"743e0821"
+	],
+	hide: true,
+	tasks: [{
+		uid: "269309de",
+		type: "observation",
+		icon: "aoa3:enigma_table",
+		match_type: "block_id",
+		match: "aoa3:enigma_table",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "0bb1c041",
+		type: "item",
+		item: "aoa3:vox_ponds_tokens",
+		count: 32
+	}]
+}

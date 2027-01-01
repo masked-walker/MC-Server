@@ -1,0 +1,32 @@
+{
+	title: "乌鸦喝水的故事",
+	x: 5.0d,
+	y: 2.0d,
+	description: "获得小块石头",
+	text: [
+		"随处走走，看到地上的小碎石，把它捡起来。",
+		"§7§o想象你是一个在沙滩上捡贝壳的小男孩，也许每个石头背后都会有什么故事呢§r"
+	],
+	dependencies: [
+		"d04a2c75"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8ce78e51",
+		type: "item",
+		items: [{
+			item: "tinkersurvival:rock_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "c3f9e390",
+		type: "item",
+		item: "tinkersurvival:rock_stone",
+		count: 2
+	},
+	{
+		uid: "fe7629c1",
+		type: "xp",
+		xp: 10
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	x: -8.0d,
+	y: -3.0d,
+	dependencies: [
+		"d313244c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "d3b32671",
+		type: "kill",
+		entity: "aoa3:urka",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "c23e9998",
+		type: "item",
+		item: "aoa3:urka_hide",
+		count: 3
+	}]
+}

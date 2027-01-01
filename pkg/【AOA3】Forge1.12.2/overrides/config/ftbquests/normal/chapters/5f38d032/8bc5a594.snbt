@@ -1,0 +1,16 @@
+{
+	x: -4.5d,
+	y: 9.0d,
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "ae21a8e5",
+		type: "item",
+		items: [{
+			item: "aoa3:gnawer_slab"
+		}]
+	}]
+}

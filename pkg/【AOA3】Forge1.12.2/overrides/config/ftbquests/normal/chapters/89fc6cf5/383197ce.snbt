@@ -1,0 +1,56 @@
+{
+	title: "老工匠 · 蠕变",
+	icon: "aoa3:unstable_gunpowder",
+	x: 15.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自蠕变的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "2370fa6b",
+		type: "item",
+		items: [{
+			id: "aoa3:discharge_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:boom_boom",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "fd9d2395",
+		type: "item",
+		items: [{
+			item: "aoa3:mercurial_helmet"
+		},
+		{
+			item: "aoa3:mercurial_chestplate"
+		},
+		{
+			item: "aoa3:mercurial_legs"
+		},
+		{
+			item: "aoa3:mercurial_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0eccf0b9",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

@@ -1,0 +1,87 @@
+{
+	title: "老工匠 · 一阶",
+	icon: {
+		id: "tconstruct:hammer",
+		tag: {
+			TinkerData: {
+				Materials: [
+					"firewood",
+					"firewood",
+					"firewood",
+					"firewood"
+				],
+				Modifiers: []
+			},
+			Stats: {
+				FreeModifiers: 3,
+				MiningSpeed: 6.0f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 0,
+				Attack: 5.5f,
+				Durability: 875
+			},
+			Special: {
+				Categories: [
+					"tool",
+					"weapon",
+					"aoe",
+					"harvest"
+				]
+			},
+			Modifiers: [{
+				identifier: "autosmelt",
+				color: -3386624,
+				level: 1
+			}],
+			StatsOriginal: {
+				FreeModifiers: 3,
+				MiningSpeed: 6.0f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 0,
+				Attack: 5.5f,
+				Durability: 875
+			},
+			Traits: [
+				"autosmelt"
+			]
+		}
+	},
+	x: 5.0d,
+	y: 1.0d,
+	shape: "hexagon",
+	description: "完成一阶维度所有的工匠任务",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"2adac3b2",
+		"2e314873",
+		"96e02493",
+		"37162e49",
+		"383197ce",
+		"e551f01e"
+	],
+	size: 1.25d,
+	rewards: [{
+		uid: "dec27675",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 8
+	},
+	{
+		uid: "bc709304",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

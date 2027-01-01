@@ -1,0 +1,290 @@
+{
+	title: "征服者 二阶",
+	x: 0.0d,
+	y: 0.0d,
+	shape: "gear",
+	description: "至少获得第二层级每个维度的一个BOSS掉落的装备",
+	text: [
+		"祝贺你，旅者。你的虚无之旅已经抵达了新的里程碑。",
+		"但你的旅途远未结束。"
+	],
+	dependencies: [
+		"82d6dc34",
+		"11591bfb",
+		"e725ab21",
+		"4170e5b5",
+		"b4df91ba",
+		"3fb24fa7",
+		"3d35caf3",
+		"8a355b1d",
+		"ad72865a",
+		"226df664",
+		"5e0c6aa5",
+		"77ccae57"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "f8d47a87",
+		type: "item",
+		title: "征服 天堂",
+		items: [{
+			item: "aoa3:rockbasher_sword"
+		},
+		{
+			id: "aoa3:head_hunter",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:electinator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:germinator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:dragilator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:frosticator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:guardians_sword",
+			ForgeCaps: {
+				Parent: 0.0f
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "fd4eb8ee",
+		type: "item",
+		title: "征服 玩具",
+		items: [{
+			item: "aoa3:joker_staff"
+		},
+		{
+			id: "aoa3:clown_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:cyclone",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:gimmick",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "db59cb66",
+		type: "item",
+		title: "征服 深渊",
+		items: [{
+			item: "aoa3:illusion_sword"
+		},
+		{
+			id: "aoa3:illusion_smg",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:big_blast",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:shadowlord_staff"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "198a85cb",
+		type: "item",
+		title: "征服 秘境",
+		items: [{
+			item: "aoa3:shroomus_sword"
+		},
+		{
+			item: "aoa3:fungal_staff"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "9375996d",
+		type: "item",
+		title: "征服 未知",
+		items: [{
+			item: "aoa3:noxious_staff"
+		},
+		{
+			item: "aoa3:noxious_greatblade"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "69000ae3",
+		type: "item",
+		title: "征服 糖果",
+		items: [{
+			item: "aoa3:cotton_crusher"
+		},
+		{
+			item: "aoa3:candy_boots"
+		},
+		{
+			item: "aoa3:candy_legs"
+		},
+		{
+			item: "aoa3:candy_chestplate"
+		},
+		{
+			item: "aoa3:candy_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "62cacda3",
+		type: "item",
+		title: "征服 花园",
+		items: [{
+			id: "aoa3:flowers_fury",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:rosidian_sword"
+		},
+		{
+			id: "aoa3:rosid_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "dc641b31",
+		type: "item",
+		title: "征服 黄金",
+		items: [{
+			id: "aoa3:iro_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:lyonic_greatblade"
+		},
+		{
+			id: "aoa3:iro_miner",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:electron_maul"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "874ca67a",
+		type: "item",
+		title: "征服 晶体",
+		items: [{
+			item: "aoa3:crystal_staff"
+		},
+		{
+			item: "aoa3:cryston_staff"
+		},
+		{
+			id: "aoa3:proton",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6102f63b",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 12
+	},
+	{
+		uid: "6f5bd0aa",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 12
+	},
+	{
+		uid: "0e195493",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 12
+	},
+	{
+		uid: "cfbe5060",
+		type: "item",
+		item: "aoa3:magic_repair_dust",
+		count: 12
+	},
+	{
+		uid: "1970a74e",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	},
+	{
+		uid: "c9edb6f4",
+		type: "xp",
+		xp: 200
+	},
+	{
+		uid: "b7a38b78",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

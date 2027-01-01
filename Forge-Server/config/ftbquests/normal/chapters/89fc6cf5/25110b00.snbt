@@ -1,0 +1,62 @@
+{
+	title: "老工匠 · 深渊",
+	icon: "aoa3:nightmare_flakes",
+	x: 18.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自深渊的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "caeb28e6",
+		type: "item",
+		items: [{
+			id: "aoa3:shadow_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:blood_drainer",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:blood_iron",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "a20e5109",
+		type: "item",
+		items: [{
+			item: "aoa3:wither_helmet"
+		},
+		{
+			item: "aoa3:wither_chestplate"
+		},
+		{
+			item: "aoa3:wither_legs"
+		},
+		{
+			item: "aoa3:wither_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "dbacb045",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

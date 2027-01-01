@@ -1,0 +1,39 @@
+{
+	title: "酷狗",
+	icon: "doggytalents:sunglasses",
+	x: 4.0d,
+	y: 12.5d,
+	shape: "rsquare",
+	description: "获得任意一件狗狗的潮流装饰",
+	text: [
+		"狗狗也要fashion！",
+		"拥有一只酷酷的狗会很有牌面，不是吗？"
+	],
+	dependencies: [
+		"3ed1ff5b"
+	],
+	hide: true,
+	or_tasks: true,
+	tasks: [{
+		uid: "f80f7fc4",
+		type: "item",
+		items: [{
+			item: "doggytalents:sunglasses"
+		},
+		{
+			item: "doggytalents:cape"
+		},
+		{
+			item: "doggytalents:cape_coloured"
+		},
+		{
+			item: "doggytalents:leather_jacket"
+		}]
+	}],
+	rewards: [{
+		uid: "3910de2d",
+		type: "item",
+		item: "doggytalents:training_treat",
+		count: 6
+	}]
+}

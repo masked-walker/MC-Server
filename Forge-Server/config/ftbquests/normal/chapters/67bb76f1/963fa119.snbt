@@ -1,0 +1,26 @@
+{
+	x: 5.5d,
+	y: 6.0d,
+	dependencies: [
+		"74546e53"
+	],
+	hide: true,
+	tasks: [{
+		uid: "9e64e902",
+		type: "kill",
+		entity: "aoa3:runic_guardian",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "77e95aa4",
+		type: "item",
+		item: "aoa3:runium_chunk",
+		count: 6
+	},
+	{
+		uid: "2802e9ac",
+		type: "item",
+		item: "aoa3:charged_runium_chunk",
+		count: 3
+	}]
+}

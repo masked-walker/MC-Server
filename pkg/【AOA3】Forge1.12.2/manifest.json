@@ -1,0 +1,18 @@
+{
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "Fall of Ascension",
+  "version": "v1.2.2_Friendly Edition ",
+  "author": "tankofpacer  Sagvin_Yg  Plume_ZTE  Lost_Professor  YueYaoStar",
+  "overrides": "overrides",
+  "minecraft": {
+    "version": "1.12.2",
+    "modLoaders": [
+      {
+        "id": "forge-14.23.5.2854",
+        "primary": true
+      }
+    ]
+  },
+  "files": []
+}

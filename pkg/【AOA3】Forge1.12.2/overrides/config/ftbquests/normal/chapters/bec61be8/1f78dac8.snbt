@@ -1,0 +1,38 @@
+{
+	title: "亡之不朽",
+	x: 1.5d,
+	y: 0.0d,
+	shape: "hexagon",
+	description: "古老，严密。不朽者的层层试炼等候着挑战者的到来。",
+	text: [
+		""
+	],
+	dependencies: [
+		"c5264060"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "a46a6aa5",
+		type: "dimension",
+		title: "到访不朽之地",
+		icon: "aoa3:archaic_stream_horizontal_breakable",
+		dim: 812
+	}],
+	rewards: [{
+		uid: "569446e2",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"不朽之地，千百年来未曾有一丝动摇的试炼之地。\\n\\n一、三、五、七，一板一眼。埃瑞本和普洛顿留下了屠戮与集财的试炼。\\n\\n二、四、六、八，严阵以待。不朽四人组一直在此地恭候前来挑战的勇者。\\n\"}",
+					"{\"text\":\"唯有通过试炼之人，才有能力掌握浊流之术。\\n\\n尔等绝非凡人，试炼之门，已向你开启。\\n\"}"
+				],
+				author: "Unknown",
+				title: "亡之不朽"
+			}
+		}
+	}]
+}

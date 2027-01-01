@@ -1,0 +1,17 @@
+{
+	title: "狩猎等级Lv.24",
+	icon: "minecraft:iron_sword",
+	x: 7.0d,
+	y: -4.5d,
+	shape: "gear",
+	dependencies: [
+		"4613ee6d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ddf7d98e",
+		type: "kill",
+		entity: "aoa3:nethengeic_beast",
+		value: 1L
+	}]
+}

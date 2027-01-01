@@ -1,0 +1,28 @@
+{
+	title: "力量之铭刻",
+	x: -8.0d,
+	y: 3.0d,
+	description: "找到力量符文祭台，并注视其符文宝珠。",
+	text: [
+		"这片大地蕴含的魔力潜移默化地影响着爵士大地，造就了此处魁梧而有力的生灵。",
+		"放置符文祭坛于此，力量符文宝珠将为符文铭刻以力量。"
+	],
+	dependencies: [
+		"ae943c9c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ab87f136",
+		type: "observation",
+		icon: "aoa3:rune_post_power",
+		match_type: "block_id",
+		match: "aoa3:rune_post_power",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "f66c751b",
+		type: "item",
+		item: "aoa3:runium_chunk",
+		count: 4
+	}]
+}

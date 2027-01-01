@@ -1,0 +1,7 @@
+# Minecraft runtime logs, crash reports, and JVM diagnostic dumps.
+logs/
+crash-reports/
+*.log
+*.log.gz
+*.log.zip
+*.hprof

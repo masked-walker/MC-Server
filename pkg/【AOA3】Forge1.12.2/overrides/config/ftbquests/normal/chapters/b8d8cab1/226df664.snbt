@@ -1,0 +1,31 @@
+{
+	title: "血色凝视",
+	x: 1.5d,
+	y: -2.5d,
+	description: "获得凝视之眼",
+	text: [
+		"当你凝视深渊时，深渊也在凝视你。",
+		"无处不在的触手，凝望着行走于深渊的生灵。",
+		"那些生在触手之上的§c红色眼睛§r，传递着虚影的视线。",
+		"反复地，破坏它，撕裂它，击碎它。攫取它的眼球，直面虚影的目光。",
+		"前往虚影的巨树下唤醒他吧。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"428304f1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b710092d",
+		type: "item",
+		items: [{
+			item: "aoa3:staring_eye"
+		}]
+	}],
+	rewards: [{
+		uid: "06917d86",
+		type: "item",
+		item: "aoa3:tentacles_eye_red",
+		count: 2
+	}]
+}

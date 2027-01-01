@@ -1,0 +1,28 @@
+{
+	title: "虫子的武器",
+	x: 7.0d,
+	y: 6.0d,
+	description: "制作赫尔维蒂战戟",
+	text: [
+		"那些虫子并不会掉落它拿着的武器，但至少它们的孢子里面含有这些信息。",
+		"加长你的武器固然会让你拥有更多优势，但你更应该注意的是手中的空白纯宝石，在你挥动这把巨大的武器时它正在嗡嗡作响。"
+	],
+	dependencies: [
+		"bf850f9a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1b276c4e",
+		type: "item",
+		items: [{
+			item: "aoa3:lelyetian_greatblade"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ee4e875a",
+		type: "xp",
+		xp: 100
+	}]
+}

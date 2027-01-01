@@ -1,0 +1,26 @@
+{
+	title: "大自然的编织者",
+	x: 7.0d,
+	y: 2.0d,
+	description: "获得植物绳",
+	text: [
+		"在野外求生的必备手艺。就像织毛衣那样。",
+		"把你手中的草纤维编制成草绳吧。"
+	],
+	dependencies: [
+		"92b73fc8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "78116a15",
+		type: "item",
+		items: [{
+			item: "tinkersurvival:grass_string"
+		}]
+	}],
+	rewards: [{
+		uid: "042d3707",
+		type: "xp",
+		xp: 10
+	}]
+}

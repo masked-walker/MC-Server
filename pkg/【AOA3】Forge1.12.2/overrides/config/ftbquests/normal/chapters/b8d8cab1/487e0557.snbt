@@ -1,0 +1,37 @@
+{
+	title: "香之花园",
+	icon: "aoa3:rose_petals",
+	x: -6.0d,
+	y: 1.0d,
+	shape: "hexagon",
+	description: "馥郁，绮丽，生机盎然，险象环生。",
+	text: [
+		""
+	],
+	dependencies: [
+		"7d26857b"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "10c8dc1a",
+		type: "dimension",
+		dim: 809
+	}],
+	rewards: [{
+		uid: "85b28eed",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"相信你有所耳闻，这座属于自然之神的后花园。\\n\\n芬芳馥郁的花卉肆意绽放，五彩缤纷的植物争相盛开。我有幸可以目睹曾经那艳丽的盛况。\\n\\n异变虚空的不安同样在这里蔓延，植物们也躁动起来，对每一个到访此地的旅者都虎视眈眈。\"}",
+					"{\"text\":\"\\n噢，我真的很想念当时的花园。\\n\\n如果你可以平息这场混乱，我会十分感激的，旅者。\"}"
+				],
+				author: "Unknown",
+				title: "香之花园"
+			}
+		}
+	}]
+}

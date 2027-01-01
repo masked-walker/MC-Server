@@ -1,0 +1,65 @@
+{
+	title: "珊瑚守卫者",
+	icon: "aoa3:ornate_corallus_statue",
+	x: -4.0d,
+	y: -12.0d,
+	shape: "octagon",
+	text: [
+		"我本想用珊瑚石作为整个雕像的基底，但是那种材料太硬了，还是染色来的实在。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8c23f5f9",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_corallus_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "9659af1d",
+		type: "item",
+		items: [{
+			item: "aoa3:oceanus_helmet"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "33b274cc",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "c2c43e7d",
+		type: "item",
+		items: [{
+			item: "futuremc:dye 1 1"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "0955ad48",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 13"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "91ff2e31",
+		type: "item",
+		item: "aoa3:ornate_corallus_statue"
+	}]
+}

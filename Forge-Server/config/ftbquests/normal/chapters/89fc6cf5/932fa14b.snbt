@@ -1,0 +1,151 @@
+{
+	title: "劳者歌其事 EX-7",
+	icon: "minecraft:diamond_hoe",
+	x: 2.0d,
+	y: 8.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"0cadfcec"
+	],
+	tasks: [{
+		uid: "ffee2e57",
+		type: "item",
+		items: [{
+			item: "aoa3:bubble_berries"
+		}],
+		count: 77L
+	},
+	{
+		uid: "e987b157",
+		type: "item",
+		items: [{
+			item: "aoa3:magic_marang"
+		}],
+		count: 77L
+	},
+	{
+		uid: "f7704aa9",
+		type: "item",
+		items: [{
+			item: "aoa3:trilliad_leaves"
+		}],
+		count: 77L
+	},
+	{
+		uid: "3d64aa26",
+		type: "item",
+		items: [{
+			item: "aoa3:mystic_shrooms"
+		}],
+		count: 77L
+	},
+	{
+		uid: "2759f542",
+		type: "item",
+		items: [{
+			item: "aoa3:chilli"
+		}],
+		count: 77L
+	},
+	{
+		uid: "71555530",
+		type: "item",
+		items: [{
+			item: "aoa3:heart_fruit"
+		}],
+		count: 77L
+	},
+	{
+		uid: "4df9ba9e",
+		type: "item",
+		items: [{
+			item: "aoa3:lunacrike"
+		}],
+		count: 77L
+	},
+	{
+		uid: "20321b16",
+		type: "item",
+		items: [{
+			item: "aoa3:luna_globe"
+		}],
+		count: 77L
+	},
+	{
+		uid: "a317360d",
+		type: "item",
+		items: [{
+			item: "aoa3:lunalons"
+		}],
+		count: 77L
+	},
+	{
+		uid: "4e2041c1",
+		type: "item",
+		items: [{
+			item: "aoa3:floracle_sticks"
+		}],
+		count: 77L
+	},
+	{
+		uid: "ed426c0b",
+		type: "item",
+		items: [{
+			item: "aoa3:eye_bulb"
+		}],
+		count: 77L
+	},
+	{
+		uid: "37790a71",
+		type: "item",
+		items: [{
+			item: "aoa3:goldicap_petals"
+		}],
+		count: 77L
+	}],
+	rewards: [{
+		uid: "024db908",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 7
+	},
+	{
+		uid: "bc669017",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 7
+	},
+	{
+		uid: "32909d29",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 7
+	},
+	{
+		uid: "6266d813",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 7
+	},
+	{
+		uid: "f90eba7e",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 7
+	},
+	{
+		uid: "a190b019",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 7
+	},
+	{
+		uid: "aa106a87",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 7
+	}]
+}

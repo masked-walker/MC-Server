@@ -1,0 +1,87 @@
+{
+  "version": 2,
+  "inventoryGeneratorID": "Candyland_loot",
+  "items": [
+    {
+      "weight": 1.5121370553970337,
+      "min": 2,
+      "max": 8,
+      "item": {
+        "id": "aoa3:candyland_tokens",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.32298368215560913,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:sour_candy",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.32298368215560913,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:candy_corn",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.32298368215560913,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:sour_gummy",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.32298368215560913,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:spearmint_candy",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.32298368215560913,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:peppermint_candy",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.32298368215560913,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:sour_pop",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.11158588528633118,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "aoa3:smiley_upgrade_kit",
+        "damage": 0,
+        "count": 1
+      }
+    }
+  ],
+  "dependencyExpression": ""
+}

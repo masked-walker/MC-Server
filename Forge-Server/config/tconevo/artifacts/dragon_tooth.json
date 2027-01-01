@@ -1,0 +1,26 @@
+{
+  "weight": 100,
+  "type": "tconevo:longsword",
+  "name": "骑士的指挥长剑",
+  "lore": "强大，正直，永不背叛",
+  "tool": "longsword",
+  "materials": [
+    "bone",
+    "amethyst",
+    "flint"
+  ],
+"free_mods":3,
+"mods":[
+  {
+    "id": "sharpness",
+    "level": 1
+  },
+  {
+    "id": "haste",
+    "level":1
+  },
+  {
+    "id": "soulbound"
+  }
+]
+}

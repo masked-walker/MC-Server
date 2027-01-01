@@ -1,0 +1,27 @@
+{
+	title: "易爆物",
+	x: 0.0d,
+	y: -7.5d,
+	description: "获得不稳定火药",
+	text: [
+		"蠕变大地催生着各种各样不同的爬行者，这些爬行者除了会像一般的爬行者那样掉落火药，还会掉落蠕变的特有产物——不稳定火药。",
+		"它比一般的火药更不稳定，好好利用它吧，旅者！"
+	],
+	dependencies: [
+		"ec876d31"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8115a309",
+		type: "item",
+		items: [{
+			item: "aoa3:unstable_gunpowder"
+		}]
+	}],
+	rewards: [{
+		uid: "a52e4359",
+		type: "item",
+		item: "aoa3:unstable_gunpowder",
+		count: 4
+	}]
+}

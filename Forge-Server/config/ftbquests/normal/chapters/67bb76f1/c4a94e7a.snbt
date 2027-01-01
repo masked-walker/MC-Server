@@ -1,0 +1,20 @@
+{
+	title: "狩猎等级Lv.32 Lv.33",
+	icon: "minecraft:diamond_sword",
+	x: 3.0d,
+	y: 1.5d,
+	shape: "gear",
+	text: [
+		""
+	],
+	dependencies: [
+		"9f02604c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0001e4d1",
+		type: "kill",
+		entity: "aoa3:jawe",
+		value: 1L
+	}]
+}

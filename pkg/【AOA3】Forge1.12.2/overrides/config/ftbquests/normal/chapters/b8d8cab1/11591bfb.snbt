@@ -1,0 +1,31 @@
+{
+	title: "黄金通货",
+	x: -2.5d,
+	y: 1.5d,
+	description: "获得纯银硬币",
+	text: [
+		"你一定听教授说了，对吧？",
+		"剑圣——教授最得意的作品，教授允许你在他那里换取银币去挑战剑圣。",
+		"当然，如果你想挑战剑圣，还必须先过了教授的迷宫这一关。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"960612df",
+		"d05627e9"
+	],
+	hide: true,
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "8f32c499",
+		type: "item",
+		items: [{
+			item: "aoa3:silvro_coin"
+		}]
+	}],
+	rewards: [{
+		uid: "6dcef7cc",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 8
+	}]
+}

@@ -1,0 +1,34 @@
+{
+	title: "我连锁挖矿呢？！",
+	x: 2.0d,
+	y: -3.0d,
+	description: "关于连锁挖矿",
+	text: [
+		"如果你厌烦了需要大量采矿的过程，脉络魔咒会很好的帮助你。",
+		"当你用具有脉络的镐子挖掘矿物时，附近的同种矿物会被一起挖掘下来。",
+		"虽然说吧，匠魂的工具不能附魔，原版的镐子不能使用，但没关系，你还有虚无的镐子，还有下界合金镐。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "38a081d7",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "minecraft:diamond_ore"
+	}],
+	rewards: [{
+		uid: "b6cb17f5",
+		type: "item",
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 31
+				}]
+			}
+		}
+	}]
+}

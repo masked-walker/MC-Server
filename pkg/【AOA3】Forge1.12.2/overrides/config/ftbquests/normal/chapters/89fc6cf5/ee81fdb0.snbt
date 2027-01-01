@@ -1,0 +1,73 @@
+{
+	title: "地脉的遗馈 XI",
+	icon: "aoa3:occult_pickaxe",
+	x: 11.0d,
+	y: -1.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"9c8f99e5"
+	],
+	tasks: [{
+		uid: "0b166635",
+		type: "item",
+		items: [{
+			item: "aoa3:blue_gemstones"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "804dcd54",
+		type: "item",
+		items: [{
+			item: "aoa3:green_gemstones"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "7e55863f",
+		type: "item",
+		items: [{
+			item: "aoa3:purple_gemstones"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "d63480ad",
+		type: "item",
+		items: [{
+			item: "aoa3:red_gemstones"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "8e24e69d",
+		type: "item",
+		items: [{
+			item: "aoa3:white_gemstones"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "11b6e4f3",
+		type: "item",
+		items: [{
+			item: "aoa3:yellow_gemstones"
+		}],
+		count: 64L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "cffac999",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 16
+	}]
+}

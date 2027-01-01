@@ -1,0 +1,26 @@
+{
+	x: 14.5d,
+	y: 9.0d,
+	dependencies: [
+		"51ee124d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3030ad12",
+		type: "kill",
+		entity: "aoa3:inmate_x",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "a757f013",
+		type: "item",
+		item: "aoa3:lunar_ingot",
+		count: 3
+	},
+	{
+		uid: "755456ee",
+		type: "item",
+		item: "aoa3:torn_cloth",
+		count: 15
+	}]
+}

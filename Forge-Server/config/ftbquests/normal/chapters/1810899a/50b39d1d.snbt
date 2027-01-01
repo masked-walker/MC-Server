@@ -1,0 +1,46 @@
+{
+	x: -6.0d,
+	y: 2.0d,
+	shape: "rsquare",
+	description: "获得神秘锹",
+	text: [
+		"你必须在达到95以上的精炼等级时才有可能获得神秘锹。",
+		"你问我获取方式？当然是继续萃取啦！"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"75c806bf"
+	],
+	hide: true,
+	tasks: [{
+		uid: "195efa08",
+		type: "item",
+		items: [{
+			item: "aoa3:occult_shovel"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8bb95a79",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 10
+	},
+	{
+		uid: "79f92fee",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

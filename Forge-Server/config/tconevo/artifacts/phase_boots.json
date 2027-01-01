@@ -1,0 +1,25 @@
+{
+  "weight": 70,
+  "type": "tconevo:",
+  "name": "锯齿符文剑",
+  "lore": "愈挫愈勇，可惜不能摧毁法力水晶。",
+  "tool": "broadsword",
+  "materials": [
+    "elecanium",
+    "prismarine",
+    "rosite"
+  ],
+  "free_mods": 5,
+  "mods": [
+    {
+      "id": "necrotic",
+      "level": 1
+    },
+    {
+      "id": "diamond"
+    },
+    {
+      "id": "emerald"
+    }
+  ]
+}

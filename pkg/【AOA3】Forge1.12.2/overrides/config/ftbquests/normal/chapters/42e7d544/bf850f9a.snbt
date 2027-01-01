@@ -1,0 +1,36 @@
+{
+	title: "耀之赫尔维蒂",
+	icon: "aoa3:lelyetia_grass",
+	x: 5.5d,
+	y: 3.0d,
+	shape: "hexagon",
+	description: "繁茂，神秘，光怪陆离的镜像森林。",
+	text: [
+		""
+	],
+	dependencies: [
+		"269d24b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a09270ee",
+		type: "dimension",
+		dim: 815
+	}],
+	rewards: [{
+		uid: "09615ad6",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"这华丽的森林，曾是塞里安最得意的佳作。\\n\\n镜像森林，如画般美妙，犹如一片片倒影，引人迷醉。\\n\\n不知何时，不安的气息突然之间弥漫开来，赫尔维蒂的居民们变得急躁而好战，森林的守护者也不再安分。\\n\\n没人愿意再拜访危机四伏的森林。\"}",
+					"{\"text\":\"它们需要一些教训了，旅者。\"}"
+				],
+				author: "Unknown",
+				title: "耀之赫尔维蒂"
+			}
+		}
+	}]
+}

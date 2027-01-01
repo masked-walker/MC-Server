@@ -1,0 +1,15 @@
+{
+	x: 3.0d,
+	y: 10.0d,
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	tasks: [{
+		uid: "858858a5",
+		type: "item",
+		items: [{
+			item: "aoa3:construct_of_servility_slab"
+		}]
+	}]
+}

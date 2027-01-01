@@ -1,0 +1,37 @@
+{
+	title: "地脉的遗馈 XIV",
+	icon: "aoa3:pickmax",
+	x: 14.0d,
+	y: -2.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"fb0612d3"
+	],
+	tasks: [{
+		uid: "8cffc8bf",
+		type: "item",
+		items: [{
+			item: "aoa3:shyrestone_ingot"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "89fc753c",
+		type: "item",
+		items: [{
+			item: "aoa3:shyregem"
+		}],
+		count: 16L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "ae680dc2",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	}]
+}

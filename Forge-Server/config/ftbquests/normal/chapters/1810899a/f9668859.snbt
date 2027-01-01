@@ -1,0 +1,30 @@
+{
+	title: "魔法修复",
+	icon: "aoa3:magic_mending_compound",
+	x: -1.5d,
+	y: -0.5d,
+	description: "这是魔法！",
+	text: [
+		"你应该已经了解到“经验修补”不再能帮助你修复破损的装备。",
+		"这种情况下，魔法修复 一定能帮到你！",
+		"你可以通过各种途径获得“魔法修复沙”(当然多数情况还是BOSS掉落的)。",
+		"将破损的装备放在修复祭坛左侧，将魔法修复沙放在中间——这一操作能为你的装备恢复1/5的最大耐久度。",
+		"§7(当然上述操作可以直接在铁砧内进行，那样会增加装备的附魔惩罚)§r",
+		"使用三个修复沙制作的魔法修复液，在空气中冷却片刻后会变成能完全修复装备耐久的魔法修复剂(操作同上)。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "13c55dd3",
+		type: "checkmark",
+		title: "点击即可完成"
+	}],
+	rewards: [{
+		uid: "f5fe6f81",
+		type: "item",
+		item: "aoa3:magic_repair_dust"
+	}]
+}

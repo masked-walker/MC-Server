@@ -1,0 +1,28 @@
+{
+	title: "追光者",
+	x: -4.0d,
+	y: 1.5d,
+	description: "获得闪耀的注魔石",
+	text: [
+		"不知道你有没有注意到过随处飘荡的“光”？",
+		"我发现这个碗可以用来从这个光中取点东西出来，亮晶晶的，挺好看，我就收藏了。",
+		"对了，如果你足够熟练，可以用钻石做个碗，据说取光能更快一点。",
+		"不过我没有熟练到那种地步，用不来钻石碗。你要是感兴趣，可以多加练习。"
+	],
+	dependencies: [
+		"9cfcda97"
+	],
+	tasks: [{
+		uid: "1b716b6f",
+		type: "item",
+		items: [{
+			item: "aoa3:glistening_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "425ef948",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 8
+	}]
+}

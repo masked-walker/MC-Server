@@ -1,0 +1,33 @@
+{
+	title: "升华",
+	x: -2.0d,
+	y: 7.0d,
+	description: "发现月球迷宫，取得迷宫中的月球升华祭坛，并利用其创造月锭",
+	text: [
+		"让升华祭坛吸收玫石，会从其上方飞出一块充满月之精华的金属锭。"
+	],
+	dependencies: [
+		"c0503379"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5c4ebc1f",
+		type: "interaction",
+		icon: "aoa3:lunar_enrichment_table",
+		match_type: "block_id",
+		match: "aoa3:lunar_enrichment_table"
+	},
+	{
+		uid: "1f236482",
+		type: "item",
+		items: [{
+			item: "aoa3:lunar_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "4d036d91",
+		type: "item",
+		item: "aoa3:rosite_ingot",
+		count: 8
+	}]
+}

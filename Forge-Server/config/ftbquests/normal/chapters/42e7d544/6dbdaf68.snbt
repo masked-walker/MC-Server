@@ -1,0 +1,28 @@
+{
+	title: "人间地狱",
+	x: -4.0d,
+	y: 3.5d,
+	description: "造访爵士地底更深处",
+	text: [
+		"不知你是否领略过爵士地表之下的奥秘。曲折蜿蜒，别用洞天。",
+		"不知你是否曾亲临地底，领略地狱之火肆意蔓延。",
+		"旅者，不要就此退缩。烈焰远不能让你止步，莫错过这般奇珍异景。"
+	],
+	dependencies: [
+		"ae943c9c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "19823902",
+		type: "observation",
+		icon: "aoa3:barathos_hellstone",
+		match_type: "block_id",
+		match: "aoa3:barathos_hellstone",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "048d83ba",
+		type: "xp",
+		xp: 50
+	}]
+}

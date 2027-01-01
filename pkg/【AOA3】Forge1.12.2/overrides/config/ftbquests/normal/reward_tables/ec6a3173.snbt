@@ -1,0 +1,20 @@
+{
+	title: "小花瓣",
+	icon: "aoa3:petals",
+	loot_size: 2,
+	rewards: [{
+		item: "aoa3:small_blue_petal"
+	},
+	{
+		item: "aoa3:small_green_petal"
+	},
+	{
+		item: "aoa3:small_orange_petal"
+	},
+	{
+		item: "aoa3:small_purple_petal"
+	},
+	{
+		item: "aoa3:small_red_petal"
+	}]
+}

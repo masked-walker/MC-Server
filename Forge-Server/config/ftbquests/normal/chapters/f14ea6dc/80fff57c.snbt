@@ -1,0 +1,37 @@
+{
+	title: "嘿，你狗丢了！",
+	icon: "doggytalents:radio_collar",
+	x: -0.5d,
+	y: 10.5d,
+	description: "获得雷达项圈和雷达",
+	text: [
+		"当你的狗装备上雷达项圈时，你可以用你的雷达定位你的狗。",
+		"这个雷达定位可能比较费脑子。",
+		"§7§m§o所以说我还是更喜欢哨子§r"
+	],
+	dependencies: [
+		"3ed1ff5b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "223060be",
+		type: "item",
+		items: [{
+			item: "doggytalents:radio_collar"
+		}]
+	},
+	{
+		uid: "6fe506b4",
+		type: "item",
+		items: [{
+			item: "doggytalents:radar"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4fc9aad8",
+		type: "xp",
+		xp: 10
+	}]
+}

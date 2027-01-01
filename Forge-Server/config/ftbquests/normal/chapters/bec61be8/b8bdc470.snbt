@@ -1,0 +1,38 @@
+{
+	title: "终之远古",
+	x: -0.5d,
+	y: 0.0d,
+	shape: "hexagon",
+	description: "庄严，肃穆。众神的威严肃立于此。",
+	text: [
+		""
+	],
+	dependencies: [
+		"c5264060"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "0ee3085d",
+		type: "dimension",
+		title: "到访远古神殿",
+		icon: "aoa3:ancient_tile_core",
+		dim: 801
+	}],
+	rewards: [{
+		uid: "ddaa62b6",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"远古神殿，挑战者的最后一关。远古飞升者的护卫在此守候。\\n\\n挑战众神之力，并非亵渎。众神欢迎挑战者的光临。\\n\\n自然之神塞里安；\\n光明之神卢克森；\\n暗影之神埃瑞本；\\n财富之神普洛顿；\\n每一位神祇都在关注着你。\"}",
+					"{\"text\":\"\\n四神的神殿坐落于此。精炼技艺，攫取能量，拾起挑战众神的敲门砖，叩响试炼之门。\\n\\n唯有战胜众神之人，方得众神之认可。\"}"
+				],
+				author: "Unknown",
+				title: "终之远古"
+			}
+		}
+	}]
+}

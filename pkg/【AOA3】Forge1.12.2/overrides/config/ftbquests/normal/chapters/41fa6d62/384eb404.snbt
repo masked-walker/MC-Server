@@ -1,0 +1,28 @@
+{
+	title: "黑又硬",
+	x: -1.0d,
+	y: 0.0d,
+	description: "获得远古岩石",
+	text: [
+		"这石头就是那个旅行家那块儿有的石头，我当时觉得这石头不一般，应该是有点用的。",
+		"所以我建议你采一点点回去。"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "773bc0ae",
+		type: "item",
+		items: [{
+			item: "aoa3:ancient_rock"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "f103eee9",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 16
+	}]
+}

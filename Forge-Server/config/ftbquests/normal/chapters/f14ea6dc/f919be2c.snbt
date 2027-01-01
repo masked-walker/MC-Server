@@ -1,0 +1,35 @@
+{
+	title: "我有一本魔法书",
+	x: -11.0d,
+	y: 10.5d,
+	description: "获得传送之书",
+	text: [
+		"世界上有很多地方值得你多次前往，但我相信你早已忍受不了漫长的赶路过程。",
+		"传送之书帮助你轻松地到达你到达过的地方。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fc3c3e73",
+		type: "item",
+		items: [{
+			item: "warpbook:warpbook"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "614ab616",
+		type: "item",
+		item: "minecraft:ender_pearl",
+		count: 4
+	},
+	{
+		uid: "dd00aa02",
+		type: "xp",
+		xp: 50
+	}]
+}

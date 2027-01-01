@@ -1,0 +1,49 @@
+{
+	title: "雕刻大师",
+	x: -13.0d,
+	y: 8.5d,
+	description: "获得任意一种凿子",
+	text: [
+		"凿子可以将一些方块雕凿一些纹理。将很多原本平常的方块赋予新的样貌，使它们变成更加好看的建筑方块。或者实现一种材料的多种纹理之间切换。",
+		"§7§o为你的建筑增添新的风景。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c67dceaa",
+		type: "item",
+		title: "凿子",
+		icon: "chisel:chisel_iron",
+		items: [{
+			item: "chisel:chisel_iron"
+		},
+		{
+			id: "chisel:chisel_diamond",
+			tag: {
+				chiseldata: {}
+			}
+		},
+		{
+			id: "chisel:chisel_hitech",
+			tag: {
+				chiseldata: {}
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6d11e0a5",
+		type: "item",
+		item: "minecraft:stonebrick",
+		count: 64
+	},
+	{
+		uid: "7dad82aa",
+		type: "xp",
+		xp: 50
+	}]
+}

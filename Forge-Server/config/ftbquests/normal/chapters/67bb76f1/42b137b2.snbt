@@ -1,0 +1,31 @@
+{
+	x: 3.5d,
+	y: 9.0d,
+	dependencies: [
+		"aed141e3"
+	],
+	hide: true,
+	tasks: [{
+		uid: "927d01a5",
+		type: "kill",
+		entity: "aoa3:vine_wizard",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "b4e994b0",
+		type: "loot",
+		table: 1
+	},
+	{
+		uid: "c818a548",
+		type: "item",
+		item: "aoa3:water_rune",
+		count: 16
+	},
+	{
+		uid: "ca1ce7aa",
+		type: "item",
+		item: "aoa3:strike_rune",
+		count: 16
+	}]
+}

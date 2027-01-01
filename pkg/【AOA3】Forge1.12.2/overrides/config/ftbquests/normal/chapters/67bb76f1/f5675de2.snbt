@@ -1,0 +1,38 @@
+{
+	x: 4.5d,
+	y: 6.0d,
+	dependencies: [
+		"74546e53"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a806ca32",
+		type: "kill",
+		entity: "aoa3:spectral_wizard",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "fda94e66",
+		type: "item",
+		item: "aoa3:energy_rune",
+		count: 16
+	},
+	{
+		uid: "6c5172b8",
+		type: "item",
+		item: "aoa3:strike_rune",
+		count: 16
+	},
+	{
+		uid: "4c33af69",
+		type: "item",
+		item: "aoa3:torn_cloth",
+		count: 6
+	},
+	{
+		uid: "ccea8f92",
+		type: "item",
+		item: "aoa3:ghostly_powder",
+		count: 3
+	}]
+}

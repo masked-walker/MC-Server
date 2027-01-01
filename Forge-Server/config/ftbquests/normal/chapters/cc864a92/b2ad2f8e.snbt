@@ -1,0 +1,37 @@
+{
+	title: "圣之塞尔瑞",
+	icon: "aoa3:shyre_log",
+	x: -4.0d,
+	y: -4.0d,
+	shape: "hexagon",
+	description: "耀眼，守秩，鳞次栉比，美轮美奂。",
+	text: [
+		""
+	],
+	dependencies: [
+		"07ddb8aa",
+		"bf850f9a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "613d3608",
+		type: "dimension",
+		dim: 820
+	}],
+	rewards: [{
+		uid: "5e5c5d8d",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"塞尔瑞，飞升者之途的终点。\\n\\n当天堂不足以作为飞升者们的安定之地以后，这里便成为了他们新的目的地。\\n\\n这里是飞升者的殿堂，是圣洁光辉的温室。这里埋藏着全新的考验。\"}",
+					"{\"text\":\"黑暗尽头的光明，如此耀眼。至圣之地，无冕之王正坐落于此。\\n\\n来吧，旅者。漫漫长路，终将迎来光明。\"}"
+				],
+				author: "Unknown",
+				title: "圣之塞尔瑞"
+			}
+		}
+	}]
+}

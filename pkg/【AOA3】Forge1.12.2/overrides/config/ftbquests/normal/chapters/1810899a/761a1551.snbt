@@ -1,0 +1,46 @@
+{
+	title: "肝帝的人生高点",
+	x: -4.0d,
+	y: 6.0d,
+	shape: "rsquare",
+	description: "嵌！宝！不！朽！旗！帜！",
+	text: [
+		"要是你看到这句话……",
+		"我怕了你了，我没你肝啊大佬。",
+		"可能我的收藏册都不够你看的了。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"d424b67d"
+	],
+	hide_text_until_complete: true,
+	tasks: [{
+		uid: "9c951606",
+		type: "item",
+		items: [{
+			item: "aoa3:bejewelled_immortal_banner"
+		}]
+	}],
+	rewards: [{
+		uid: "07da377d",
+		type: "item",
+		item: "aoa3:lunaver_coin",
+		count: 4
+	},
+	{
+		uid: "4effb9f3",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

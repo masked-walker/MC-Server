@@ -1,0 +1,33 @@
+{
+	title: "不……不是鱼鳞……",
+	x: 1.0d,
+	y: -2.0d,
+	description: "获得虚空鳞片",
+	text: [
+		"不管啥东西只要沾虚空俩字都令我感到相当不安了。",
+		"还不知道有啥用，看起来挺结实的，或许能用来当盔甲？"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"79e7f54a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3aa22a90",
+		type: "item",
+		items: [{
+			item: "aoa3:void_scales"
+		}]
+	}],
+	rewards: [{
+		uid: "1f86af19",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 8
+	},
+	{
+		uid: "3a7aa92b",
+		type: "xp",
+		xp: 25
+	}]
+}

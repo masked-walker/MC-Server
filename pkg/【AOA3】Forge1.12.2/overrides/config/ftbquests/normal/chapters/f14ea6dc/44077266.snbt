@@ -1,0 +1,34 @@
+{
+	title: "快乐狗狗",
+	x: 5.75d,
+	y: 10.5d,
+	description: "获得磨牙棒，为你的狗狗回复生命",
+	text: [
+		"对狗狗使用磨牙棒可以让狗狗获得生命恢复。",
+		"各种等级的训练口粮让狗狗升级时也可以将狗狗生命值回复满，但，狗狗是有极限的。",
+		"磨牙棒是狗狗不能再升级以后的稳定回血手段。"
+	],
+	dependencies: [
+		"3ed1ff5b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "12edef76",
+		type: "item",
+		items: [{
+			item: "doggytalents:chew_stick"
+		}]
+	}],
+	rewards: [{
+		uid: "49eb8fa0",
+		type: "item",
+		item: "doggytalents:chew_stick",
+		count: 16
+	},
+	{
+		uid: "0b9c471d",
+		type: "item",
+		item: "minecraft:bone",
+		count: 16
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	title: "能量雕符石",
+	x: 1.0d,
+	y: 0.0d,
+	description: "制作能量雕符石",
+	text: [
+		"看了那家伙的破书以后，你应该明白这东西咋做了。这不用我再教你一遍了吧？"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "65ac077b",
+		type: "item",
+		items: [{
+			item: "aoa3:carved_rune_power"
+		}]
+	}],
+	rewards: [{
+		uid: "40fe247a",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 8
+	}]
+}

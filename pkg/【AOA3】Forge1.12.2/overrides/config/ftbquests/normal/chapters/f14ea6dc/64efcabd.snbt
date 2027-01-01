@@ -1,0 +1,31 @@
+{
+	title: "我的镐子怎么了？！",
+	x: 0.5d,
+	y: -3.0d,
+	description: "关于工具的限制",
+	text: [
+		"很多方块将不能再用你的空手破坏了，必须使用合适的工具才能得以进行破坏。",
+		"同时原版的工具与盔甲也会变得笨拙，除了能用于合成以外没有任何的作用。",
+		"§7§o如果你偏要尝试，那么你就会受到来自这个世界的小小恶意§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "7397a556",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "tinkersurvival:crude_saw"
+	}],
+	rewards: [{
+		uid: "fd2f1828",
+		type: "item",
+		item: "minecraft:grass"
+	},
+	{
+		uid: "ec3a5d9c",
+		type: "item",
+		item: "minecraft:stone"
+	}]
+}

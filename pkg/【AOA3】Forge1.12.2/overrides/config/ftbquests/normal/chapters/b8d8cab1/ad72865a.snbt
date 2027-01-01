@@ -1,0 +1,29 @@
+{
+	title: "那些花儿",
+	x: -3.0d,
+	y: 0.0d,
+	description: "获得花瓣",
+	text: [
+		"将所有种类的花瓣堆在一起——就是这么简单的方式，但又最有效。",
+		"把它种在维诺可恩祭坛上，等待花瓣生长，最终植物王会从祭坛上走下。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"52d0f8e1",
+		"8df98b73"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1660d46e",
+		type: "item",
+		items: [{
+			item: "aoa3:petals"
+		}]
+	}],
+	rewards: [{
+		uid: "398a7782",
+		type: "item",
+		item: "aoa3:petals",
+		count: 2
+	}]
+}

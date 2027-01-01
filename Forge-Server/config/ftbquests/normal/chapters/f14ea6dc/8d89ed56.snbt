@@ -1,0 +1,33 @@
+{
+	title: "这就是爱",
+	icon: "minecraft:carrot_on_a_stick",
+	x: -4.5d,
+	y: -3.0d,
+	description: "爱ta，就给ta爱吃的",
+	text: [
+		"你可以将你手中的食物右键投喂给其他玩家。",
+		"什么，你问这有什么用？当然是为了体现坚固的友情，友情是无价的，我的朋友。",
+		"被别人投喂食物也会视为玩家自己吃掉，因此会受到营养均衡的限制。",
+		"这样可以很大程度上缩短进食的时间，一步到胃。",
+		"§7§o§m你也可以用这样的方式邀请你的朋友尝尝河豚的味道§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "dffdcb32",
+		type: "checkmark",
+		title: "点击以完成"
+	}],
+	rewards: [{
+		uid: "b86bf519",
+		type: "item",
+		item: "minecraft:poisonous_potato"
+	},
+	{
+		uid: "0482e2bc",
+		type: "item",
+		item: "minecraft:baked_potato"
+	}]
+}

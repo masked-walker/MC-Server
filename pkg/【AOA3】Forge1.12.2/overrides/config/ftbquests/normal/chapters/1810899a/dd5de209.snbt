@@ -1,0 +1,65 @@
+{
+	title: "BamBamBam之王",
+	icon: "aoa3:ornate_king_bambambam_statue",
+	disable_toast: true,
+	x: -4.0d,
+	y: -10.0d,
+	shape: "octagon",
+	text: [
+		"这家伙需要一把武器来发射他的爆炸弹，这是艺术！"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	tasks: [{
+		uid: "f62a4152",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_king_bambambam_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "0e33192a",
+		type: "item",
+		items: [{
+			item: "aoa3:explosive_bow"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "78d90460",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "5ae4d51f",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "875fc370",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 11"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "c384c31b",
+		type: "item",
+		item: "aoa3:ornate_king_bambambam_statue"
+	}]
+}

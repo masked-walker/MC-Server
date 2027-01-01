@@ -1,0 +1,28 @@
+{
+	title: "地脉的遗馈 IV",
+	icon: "aoa3:emberstone_pickaxe",
+	x: 4.0d,
+	y: -2.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"6f214ecb"
+	],
+	tasks: [{
+		uid: "5f5365a1",
+		type: "item",
+		items: [{
+			item: "aoa3:emberstone_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "193dc604",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 10
+	}]
+}

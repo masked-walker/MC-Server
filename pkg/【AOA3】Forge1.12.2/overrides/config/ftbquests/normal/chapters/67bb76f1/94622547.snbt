@@ -1,0 +1,19 @@
+{
+	x: 5.5d,
+	y: -3.0d,
+	dependencies: [
+		"4613ee6d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "90c4db83",
+		type: "kill",
+		entity: "aoa3:exohead",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "95a170f9",
+		type: "xp",
+		xp: 192
+	}]
+}

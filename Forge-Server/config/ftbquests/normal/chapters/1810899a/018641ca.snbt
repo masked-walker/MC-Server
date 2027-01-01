@@ -1,0 +1,47 @@
+{
+	title: "海的味道！",
+	x: -4.0d,
+	y: 4.0d,
+	shape: "rsquare",
+	description: "获得潮汐长刀",
+	text: [
+		"你必须在达到95以上的垂钓等级时才有可能获得潮汐长刀。",
+		"你问我获取方式？当然是继续钓鱼啦！",
+		"ADD：这把刀的击退效果无视生物的击退抗性。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"613f63b2"
+	],
+	tasks: [{
+		uid: "be4cc6dc",
+		type: "item",
+		items: [{
+			item: "aoa3:tidal_greatblade"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ba9104d1",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 3
+	},
+	{
+		uid: "94a5dc34",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

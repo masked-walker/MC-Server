@@ -1,0 +1,28 @@
+{
+	title: "定位之铭刻",
+	x: 5.5d,
+	y: 0.0d,
+	description: "找到定位符文祭台，并注视其宝珠。",
+	text: [
+		"玩具世界的诡异磁场影响着这里的每一位小丑，在混乱中不至于迷失方向。",
+		"放置符文祭坛于此，定位符文宝珠将为充能符文铭刻以定位。"
+	],
+	dependencies: [
+		"03d2d949"
+	],
+	hide: true,
+	tasks: [{
+		uid: "dd7b6626",
+		type: "observation",
+		icon: "aoa3:rune_post_compass",
+		match_type: "block_id",
+		match: "aoa3:rune_post_compass",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "3725066b",
+		type: "item",
+		item: "aoa3:charged_runium_chunk",
+		count: 4
+	}]
+}

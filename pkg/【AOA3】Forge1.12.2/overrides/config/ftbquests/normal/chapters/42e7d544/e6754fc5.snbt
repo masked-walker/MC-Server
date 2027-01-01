@@ -1,0 +1,27 @@
+{
+	title: "残灯冷火",
+	x: 4.5d,
+	y: -4.5d,
+	description: "获得余烬石矿石",
+	text: [
+		"下界的灼热能量经过长年积累压缩，与原本的下界岩融合为一体，凝结成这样带有余热矿石。",
+		"将其烧融成金属锭的状态后，方可利用其存储的灼热能量。"
+	],
+	dependencies: [
+		"63185448"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2a8c74e5",
+		type: "item",
+		items: [{
+			item: "aoa3:emberstone_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "ce799e4b",
+		type: "item",
+		item: "aoa3:emberstone_ore",
+		count: 2
+	}]
+}

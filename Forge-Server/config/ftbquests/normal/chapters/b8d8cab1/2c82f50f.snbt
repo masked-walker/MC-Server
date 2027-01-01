@@ -1,0 +1,29 @@
+{
+	title: "花之裳",
+	x: -8.5d,
+	y: 2.0d,
+	description: "寻找花园城堡，并发现放在城堡二层的花瓣祭坛。",
+	text: [
+		"这种奇特的祭坛被封存在由豌豆荚守护的花园城堡之中。",
+		"在这里，你可以将你收集到的花瓣“聚集”起来，形成一件可以穿着的结实盔甲。",
+		"哦，别忘了，这个结构中还生长着奇特的金果。"
+	],
+	dependencies: [
+		"487e0557"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b6547b6a",
+		type: "observation",
+		title: "发现花瓣祭坛",
+		icon: "aoa3:petal_crafting_station",
+		match_type: "block_id",
+		match: "aoa3:petal_crafting_station",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "7f34147b",
+		type: "loot",
+		table: 1
+	}]
+}

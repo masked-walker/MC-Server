@@ -1,0 +1,68 @@
+{
+	title: "征服者 四阶",
+	x: 0.0d,
+	y: 0.0d,
+	shape: "gear",
+	description: "挑战远古战神，获取他的装备",
+	text: [
+		"恭喜你，旅者，你已经证明你的勇气。",
+		"旅途永无止境，希望你不要停止你的步伐。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"caba9107"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "d6673878",
+		type: "item",
+		title: "征服——塞尔瑞",
+		items: [{
+			item: "aoa3:gods_greatblade"
+		},
+		{
+			item: "aoa3:ultimatum_staff"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1d6c9a66",
+		type: "item",
+		item: "aoa3:lunaver_coin",
+		count: 2
+	},
+	{
+		uid: "0f7161be",
+		type: "item",
+		item: "aoa3:magic_mending_compound",
+		count: 2
+	},
+	{
+		uid: "14a9ce6e",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 2
+	},
+	{
+		uid: "ec6b47ef",
+		type: "xp",
+		xp: 100
+	},
+	{
+		uid: "78a69b21",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

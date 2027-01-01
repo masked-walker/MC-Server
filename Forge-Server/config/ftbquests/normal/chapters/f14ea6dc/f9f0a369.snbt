@@ -1,0 +1,46 @@
+{
+	title: "采得百花成蜜后",
+	x: -10.0d,
+	y: 5.5d,
+	shape: "rsquare",
+	description: "获得养蜂系列物品",
+	text: [
+		"来自未来的可爱蜜蜂，会产出甜甜的蜂蜜。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	tasks: [{
+		uid: "63eb3ea8",
+		type: "item",
+		items: [{
+			item: "futuremc:honey_block"
+		}]
+	},
+	{
+		uid: "76eb906c",
+		type: "item",
+		items: [{
+			item: "futuremc:honeycomb_block"
+		}]
+	},
+	{
+		uid: "951de4b1",
+		type: "item",
+		items: [{
+			item: "futuremc:honey_bottle"
+		}]
+	}],
+	rewards: [{
+		uid: "af3a018b",
+		type: "item",
+		item: "futuremc:beehive",
+		count: 5
+	},
+	{
+		uid: "81e7aa4f",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

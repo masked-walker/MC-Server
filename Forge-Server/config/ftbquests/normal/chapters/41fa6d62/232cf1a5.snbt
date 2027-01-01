@@ -1,0 +1,39 @@
+{
+	title: "余韵徐歇",
+	x: -1.5d,
+	y: -3.5d,
+	description: "获得紫水晶块",
+	text: [
+		"紫水晶的另一种形态，生成于神秘的晶洞里，踩上去会发出钟磬之音"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"72667f04"
+	],
+	tasks: [{
+		uid: "df81c813",
+		type: "item",
+		items: [{
+			item: "deeperdepths:amethyst_block"
+		}]
+	},
+	{
+		uid: "a6679011",
+		type: "item",
+		items: [{
+			item: "deeperdepths:material 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "83f28711",
+		type: "item",
+		title: "送你几个好东西，不过放在哪里可要三思而后行嗷~",
+		item: "deeperdepths:budding_amethyst",
+		count: 7
+	},
+	{
+		uid: "6f1c7e12",
+		type: "xp",
+		xp: 75
+	}]
+}

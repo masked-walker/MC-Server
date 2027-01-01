@@ -1,0 +1,26 @@
+{
+	title: "天界呼唤",
+	x: 9.0d,
+	y: 4.0d,
+	description: "尝试击杀一只弗莱",
+	text: [
+		"高些，再高些。",
+		"越高的地方，这些小虫子的视野就越差。",
+		"直到触及赫尔维蒂的天空——空白纯宝石有了强烈的反应，去听听它的声音吧，旅者。"
+	],
+	dependencies: [
+		"bf850f9a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "76e8782c",
+		type: "kill",
+		entity: "aoa3:flye",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "b321d0ab",
+		type: "xp",
+		xp: 100
+	}]
+}

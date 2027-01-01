@@ -1,0 +1,46 @@
+{
+	title: "暖气与空调",
+	x: -7.0d,
+	y: 12.5d,
+	description: "获得加热旋管和冷却旋管",
+	text: [
+		"它们可以为一个封闭空间供热/降温，什么样的严酷天气都能为你提供舒适的温度。",
+		"可以用红石信号控制开关。",
+		"§7§o§m所以我说啊它们就是家用电器§r"
+	],
+	dependencies: [
+		"85ce4b9d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "d88aeddd",
+		type: "item",
+		items: [{
+			item: "toughasnails:temperature_coil 1 1"
+		}]
+	},
+	{
+		uid: "e63b0097",
+		type: "item",
+		items: [{
+			item: "toughasnails:temperature_coil"
+		}]
+	}],
+	rewards: [{
+		uid: "5b66cc01",
+		type: "item",
+		item: "toughasnails:temperature_coil",
+		count: 5
+	},
+	{
+		uid: "3f6dad1a",
+		type: "item",
+		item: "toughasnails:temperature_coil 1 1",
+		count: 5
+	},
+	{
+		uid: "ff824d27",
+		type: "xp",
+		xp: 75
+	}]
+}

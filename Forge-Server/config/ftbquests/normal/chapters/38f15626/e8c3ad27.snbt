@@ -1,0 +1,29 @@
+{
+	title: "暴风之铭刻",
+	x: 9.0d,
+	y: -1.5d,
+	description: "找到暴风符文祭台，并注视其符文宝珠",
+	text: [
+		"格瑞克大地长期遭受暴风的侵蚀——这不仅表现在格瑞克的地貌当中，也影响着格瑞克内的魔力走向。",
+		"放置符文祭坛于此，暴风符文宝珠将为符文铭刻以暴风"
+	],
+	dependencies: [
+		"07ddb8aa"
+	],
+	hide: true,
+	tasks: [{
+		uid: "70b067a4",
+		type: "observation",
+		title: "暴风符文祭坛",
+		icon: "aoa3:rune_post_storm",
+		match_type: "block_id",
+		match: "aoa3:rune_post_storm",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "7bfb8b78",
+		type: "item",
+		item: "aoa3:charged_runium_chunk",
+		count: 4
+	}]
+}

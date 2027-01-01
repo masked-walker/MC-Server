@@ -1,0 +1,27 @@
+{
+	title: "如云般轻盈",
+	x: 3.5d,
+	y: 3.5d,
+	description: "获得漂浮之石",
+	text: [
+		"天堂的居民大多拥有飞行的能力，正是正是它们轻盈的躯体成就了它们。",
+		"它们死亡时，残破的躯体凝结成苍白的石头。或许这对你有些价值。"
+	],
+	dependencies: [
+		"436f5b8b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7fd85972",
+		type: "item",
+		items: [{
+			item: "aoa3:floating_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "0076b10b",
+		type: "item",
+		item: "aoa3:floating_stone",
+		count: 4
+	}]
+}

@@ -1,0 +1,40 @@
+{
+	title: "充能",
+	x: 4.0d,
+	y: 5.5d,
+	description: "或许我不该这样……",
+	text: [
+		"这是……那个孩童留下的遗骸。",
+		"我能感觉到这块奇怪的骨头对我能量的侵蚀——并不明显。",
+		"在好奇心驱使之下我尝试借助充能祭坛，这东西进一步转化了。"
+	],
+	dependencies: [
+		"bc74d0f2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8546a15f",
+		type: "item",
+		items: [{
+			id: "aoa3:dark_bones",
+			tag: {
+				alien_orb: 1b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "16e4fcdf",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

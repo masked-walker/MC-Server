@@ -1,0 +1,25 @@
+{
+	x: -1.0d,
+	y: 1.5d,
+	text: [
+		"符文块结合红石与金的力量，制作出这种特殊的增强器。",
+		"金锭的魔力能提高武器的重量，吸收这种魔力的武器能对敌人造成更大的击退，如果对附着于枪械则会降低其后座力。"
+	],
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b3a672fd",
+		type: "item",
+		items: [{
+			item: "aoa3:weight_enhancer"
+		}]
+	}],
+	rewards: [{
+		uid: "ba257a2f",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 64
+	}]
+}

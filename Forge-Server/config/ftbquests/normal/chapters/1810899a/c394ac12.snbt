@@ -1,0 +1,41 @@
+{
+	title: "几近融化",
+	x: 8.5d,
+	y: 1.0d,
+	description: "这东西并不防火！",
+	text: [
+		"我在地狱岩浆海附近对着那奇怪的绿色装置研究了半天，什么也没有发现。",
+		"正当我入迷之时，那只可恶的战斗猪人悄悄从我身后接近，将我打入了熔岩中。",
+		"那其实没什么……因为我提前喝下了抗火药水，但那只猪人被身后的恶魂炸到了我的面前——",
+		"当时的情况，我和那家伙都浸在岩浆里，而我恰好用手中的装置击打了那家伙，这东西就变成了通红的模样。"
+	],
+	dependencies: [
+		"63aed561"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7672f45b",
+		type: "item",
+		items: [{
+			id: "aoa3:molten_upgrader",
+			tag: {
+				alien_orb: 1b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "89dfc34b",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

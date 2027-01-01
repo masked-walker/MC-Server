@@ -1,0 +1,28 @@
+{
+  "name": "levelup:warrior",
+  "bonus": "levelup:combat_bonus",
+  "localized_name": "战士",
+  "description": "全面的战斗职业",
+  "skills": [
+    {
+      "name": "levelup:swordcrit",
+      "level": 2
+    },
+    {
+      "name": "levelup:sworddamage",
+      "level": 2
+    },
+    {
+      "name": "levelup:shieldblock",
+      "level": 2
+    },
+    {
+      "name": "levelup:bowdraw",
+      "level": 2
+    },
+	{
+      "name": "levelup:sprintspeed",
+      "level": 2
+    }
+  ]
+}

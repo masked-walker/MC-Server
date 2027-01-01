@@ -1,0 +1,34 @@
+{
+	title: "我经验修补呢？！",
+	x: 3.5d,
+	y: -3.0d,
+	description: "别慌，我们还有很多修复手段",
+	text: [
+		"原版的经验修补附魔将没有任何作用。",
+		"不过经验修补的附魔书可以用来消除工具装备在铁砧中的累积惩罚（即多次在铁砧上修复或者合并导致的消耗经验增加），以此来让你无限次的在铁砧上使用原材料进行修复。",
+		"此外，匠魂工具的修复强化，以及虚无世界中的魔法修复台都是不错的修复手段。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "e9f96dcf",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "minecraft:anvil 1 2"
+	}],
+	rewards: [{
+		uid: "64f0a9bd",
+		type: "item",
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 70
+				}]
+			}
+		}
+	}]
+}

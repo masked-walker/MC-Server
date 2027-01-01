@@ -1,0 +1,90 @@
+{
+	title: "至少是一次不错的尝试",
+	x: 6.5d,
+	y: 7.5d,
+	shape: "rsquare",
+	description: "制作一个……很妙的三明治",
+	text: [
+		"额，你真的这么做了？把面包加到三明治里面？",
+		"你不觉得这根直接吃面包没有区别吗？",
+		"不过……我决定给你更多面包"
+	],
+	dependencies: [
+		"82eec52f"
+	],
+	hide: true,
+	hide_text_until_complete: true,
+	tasks: [{
+		uid: "cc943a06",
+		type: "item",
+		items: [{
+			id: "culinaryconstruct:sandwich",
+			tag: {
+				Size: 5,
+				Bonus: -2,
+				Saturation: 0.36f,
+				Depth: 0,
+				Ingredients: {
+					Items: [{
+						Slot: 0b,
+						id: "minecraft:bread",
+						Count: 1b,
+						Damage: 0s
+					},
+					{
+						Slot: 1b,
+						id: "minecraft:bread",
+						Count: 1b,
+						Damage: 0s
+					},
+					{
+						Slot: 2b,
+						id: "minecraft:bread",
+						Count: 1b,
+						Damage: 0s
+					},
+					{
+						Slot: 3b,
+						id: "minecraft:bread",
+						Count: 1b,
+						Damage: 0s
+					},
+					{
+						Slot: 4b,
+						id: "minecraft:bread",
+						Count: 1b,
+						Damage: 0s
+					},
+					{
+						Slot: 5b,
+						id: "minecraft:bread",
+						Count: 1b,
+						Damage: 0s
+					}]
+				},
+				Food: 10
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "65f448c2",
+		type: "item",
+		item: "minecraft:bread",
+		count: 16
+	},
+	{
+		uid: "2c09d500",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

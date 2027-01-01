@@ -1,0 +1,45 @@
+{
+	title: "来自……无处",
+	x: 0.0d,
+	y: 6.0d,
+	description: "你是怎么发现的？",
+	text: [
+		"那天梦里，我得到了这样一条信息：",
+		"",
+		"A.L.I.E.N.",
+		"经汝之手，贯穿汝身，集生命骨肉之精华，融合一体，舍利一石。",
+		"",
+		"我不确定我做了什么，但看起来唯有牺牲才能获得此物。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"72667f04"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8e75b718",
+		type: "item",
+		items: [{
+			id: "aoa3:alien_orb",
+			tag: {
+				alien_orb: 1b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "d295d608",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

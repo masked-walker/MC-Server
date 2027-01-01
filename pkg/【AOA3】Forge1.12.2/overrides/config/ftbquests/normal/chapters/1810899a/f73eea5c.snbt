@@ -1,0 +1,39 @@
+{
+	title: "枯萎",
+	x: 6.0d,
+	y: 4.5d,
+	description: "不……不对……",
+	text: [
+		"在一次意外中，我将这又一次转化的东西放到了矿化祭坛上。",
+		"矿化祭坛迅速吸收了它的大部分物质，只留下这样干枯但坚硬的一堆黑色骨头。"
+	],
+	dependencies: [
+		"ab56a5ee"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a4afd81a",
+		type: "item",
+		items: [{
+			id: "aoa3:rock_bones",
+			tag: {
+				alien_orb: 1b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "df1b67e4",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

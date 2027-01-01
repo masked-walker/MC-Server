@@ -1,0 +1,29 @@
+{
+	title: "地下的馈赠",
+	icon: "aoa3:deep_case",
+	x: -1.5d,
+	y: 6.0d,
+	description: "发现天然的沉睡之石",
+	text: [
+		"万物演化，曾经的纷争早已埋没在这片大地。散落的宝藏沉睡在厚重的岩层之间。",
+		"来自深层，深处地底，向上探掘，去聆听沉睡之石的轻息与梦呓。"
+	],
+	dependencies: [
+		"d6c2b2f2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1fafcf17",
+		type: "observation",
+		icon: "aoa3:deep_case",
+		match_type: "block_id",
+		match: "aoa3:deep_case",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "2d6394d9",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 12
+	}]
+}

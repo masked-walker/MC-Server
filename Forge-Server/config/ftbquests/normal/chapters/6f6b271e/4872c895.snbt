@@ -1,0 +1,66 @@
+{
+	title: "坚毅之赐",
+	icon: "aoa3:magic_repair_dust",
+	x: 3.5d,
+	y: 1.5d,
+	shape: "octagon",
+	description: "唯有坚毅之心牢不可破",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"a4b306a9"
+	],
+	tasks: [{
+		uid: "7a0a7877",
+		type: "item",
+		items: [{
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}]
+	},
+	{
+		uid: "5b26c78f",
+		type: "item",
+		items: [{
+			item: "minecraft:anvil"
+		}]
+	},
+	{
+		uid: "e8681eeb",
+		type: "item",
+		items: [{
+			item: "minecraft:redstone"
+		}],
+		count: 24L
+	},
+	{
+		uid: "60d75050",
+		type: "item",
+		title: "包含经验修补的附魔书",
+		items: [{
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 70
+				}]
+			}
+		}],
+		ignore_nbt: 2b
+	}],
+	rewards: [{
+		uid: "62d6c1ab",
+		type: "item",
+		item: "aoa3:magic_repair_dust",
+		count: 24
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	title: "月之能",
+	x: -4.5d,
+	y: 7.0d,
+	description: "获得月球宝珠",
+	text: [
+		"月球的生物为了能在黑暗中看清一切，都进化出了特殊的复眼，但这种特殊的结构直接暴露在空气中后会迅速凝结改变形态。",
+		"这一过程最终的产物就是这样一颗形状奇特的月球宝珠。"
+	],
+	dependencies: [
+		"c0503379"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8e9b29a2",
+		type: "item",
+		items: [{
+			item: "aoa3:orbulon"
+		}]
+	}],
+	rewards: [{
+		uid: "d9e88871",
+		type: "item",
+		item: "aoa3:orbulon",
+		count: 4
+	}]
+}

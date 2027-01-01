@@ -1,0 +1,27 @@
+{
+	title: "游戏币",
+	x: 8.5d,
+	y: 1.0d,
+	description: "获得玩具硬币",
+	text: [
+		"在这偌大的游乐园里，玩具硬币就是你的游戏币。",
+		"四处找找玩具商人，用游戏币来兑换你心仪的玩具。"
+	],
+	dependencies: [
+		"03d2d949"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4c775b13",
+		type: "item",
+		items: [{
+			item: "aoa3:circus_coin"
+		}]
+	}],
+	rewards: [{
+		uid: "e339117a",
+		type: "item",
+		item: "aoa3:circus_coin",
+		count: 8
+	}]
+}

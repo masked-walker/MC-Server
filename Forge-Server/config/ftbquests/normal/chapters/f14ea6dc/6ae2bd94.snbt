@@ -1,0 +1,28 @@
+{
+	title: "滤去杂质",
+	x: 4.0d,
+	y: 7.5d,
+	description: "获得活性炭滤纸",
+	text: [
+		"将你取到的水缓缓注入这种特制的滤纸……利用活性炭的吸附性滤去其中的杂质，这样你就能得到一杯纯净水。",
+		"过滤后水的味道似乎有些奇怪……也许是不纯净的炭留下的。",
+		"这样的滤纸用过一次就会被消耗掉，也许需要多做一些。"
+	],
+	dependencies: [
+		"9889c987"
+	],
+	hide: true,
+	tasks: [{
+		uid: "bfc6e32a",
+		type: "item",
+		items: [{
+			item: "toughasnails:charcoal_filter"
+		}]
+	}],
+	rewards: [{
+		uid: "3720ce4b",
+		type: "item",
+		item: "toughasnails:charcoal_filter",
+		count: 7
+	}]
+}

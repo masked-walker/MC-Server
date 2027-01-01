@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.40 Lv.42",
+	icon: "minecraft:diamond_sword",
+	x: -1.0d,
+	y: 4.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"78c8303e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f0e1f7bb",
+		type: "kill",
+		entity: "aoa3:flesh_eater",
+		value: 1L
+	}]
+}

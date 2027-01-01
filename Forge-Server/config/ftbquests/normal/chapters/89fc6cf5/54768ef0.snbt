@@ -1,0 +1,51 @@
+{
+	title: "清道夫 III",
+	icon: "aoa3:amethyst_sword",
+	x: 3.0d,
+	y: 5.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"5ea34d62"
+	],
+	tasks: [{
+		uid: "712a9ed3",
+		type: "item",
+		items: [{
+			item: "aoa3:rammerhead_hide"
+		}],
+		count: 12L
+	},
+	{
+		uid: "7fde6c50",
+		type: "item",
+		items: [{
+			item: "aoa3:urka_hide"
+		}],
+		count: 12L
+	},
+	{
+		uid: "8717ddc0",
+		type: "item",
+		items: [{
+			item: "minecraft:leather"
+		}],
+		count: 16L
+	},
+	{
+		uid: "e0ed34a0",
+		type: "item",
+		items: [{
+			item: "aoa3:copper_coin"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "d5295f8b",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	}]
+}

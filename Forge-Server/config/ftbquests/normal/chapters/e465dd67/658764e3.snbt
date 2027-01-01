@@ -1,0 +1,24 @@
+{
+	x: 7.0d,
+	y: 0.0d,
+	text: [
+		"冒险者至少要有80级的注魔等级，才能在聚合台上使用盛开的注魔石并获取少量注魔经验。",
+		"这个过程有可能会产出少量盛开的能量石。"
+	],
+	dependencies: [
+		"188b8e85"
+	],
+	tasks: [{
+		uid: "6d27b598",
+		type: "item",
+		items: [{
+			item: "aoa3:blooming_power_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "26d62ac8",
+		type: "item",
+		item: "aoa3:blooming_infusion_stone",
+		count: 15
+	}]
+}

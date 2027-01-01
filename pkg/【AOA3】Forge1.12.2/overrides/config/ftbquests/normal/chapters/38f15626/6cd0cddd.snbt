@@ -1,0 +1,28 @@
+{
+	title: "毁灭的珊瑚礁",
+	x: -6.0d,
+	y: -2.5d,
+	description: "获得珊瑚石",
+	text: [
+		"暴风世界生长着各种各样的珊瑚，而暴风中的生物长期在这样的世界中游荡，难免受到这些植物的影响。",
+		"这样的珊瑚碎块被遗留在这些生物身上，久而久之，凝结成了奇异的珊瑚石。",
+		"旅者，倘若你能有幸收集到一些，你定能将蕴含其中的暴风之力最大程度的发挥出来。"
+	],
+	dependencies: [
+		"b1b9bb7c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b468e3b2",
+		type: "item",
+		items: [{
+			item: "aoa3:coral_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "33cf78dd",
+		type: "item",
+		item: "aoa3:coral_stone",
+		count: 4
+	}]
+}

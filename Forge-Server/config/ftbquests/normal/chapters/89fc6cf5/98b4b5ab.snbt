@@ -1,0 +1,28 @@
+{
+	title: "地脉的遗馈 V",
+	icon: "aoa3:soulstone_pickaxe",
+	x: 5.0d,
+	y: -1.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"437f44b4"
+	],
+	tasks: [{
+		uid: "dd81ce2f",
+		type: "item",
+		items: [{
+			item: "aoa3:charged_runium_chunk"
+		}],
+		count: 48L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "0b6fe6f2",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 4
+	}]
+}

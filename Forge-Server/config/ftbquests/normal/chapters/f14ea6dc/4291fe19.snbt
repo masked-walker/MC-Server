@@ -1,0 +1,32 @@
+{
+	title: "噢！我受伤了QAQ",
+	x: 9.0d,
+	y: 2.0d,
+	description: "获得粗制绷带",
+	text: [
+		"如果你受伤了，除了吃东西可以恢复以外，包扎止血也挺合理的。"
+	],
+	dependencies: [
+		"6dd6856e",
+		"92b73fc8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6b9f0488",
+		type: "item",
+		items: [{
+			item: "tinkersurvival:bandage"
+		}]
+	}],
+	rewards: [{
+		uid: "4dfe7e2c",
+		type: "item",
+		item: "scalinghealth:healingitem 1 1",
+		count: 2
+	},
+	{
+		uid: "2c90def4",
+		type: "xp",
+		xp: 10
+	}]
+}

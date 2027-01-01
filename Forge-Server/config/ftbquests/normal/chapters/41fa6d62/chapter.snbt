@@ -1,0 +1,7 @@
+{
+	title: "飞升之道",
+	icon: "aoa3:carved_rune_power",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

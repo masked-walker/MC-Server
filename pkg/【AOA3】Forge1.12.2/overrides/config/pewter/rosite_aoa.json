@@ -1,0 +1,128 @@
+{
+  "name": "rosite_aoa3",
+  "tool": {
+    "bow": {
+      "speed": 0.8,
+      "range": 1.85,
+      "bonusDamage": 1.0
+    },
+    "fletching": {
+      "accuracy": 0.5,
+      "modifier": 0.0
+    },
+    "head": {
+      "attackDamage": 3.4,
+      "speed": 3.4,
+      "durability": 400,
+      "harvestLevel": 3
+    },
+    "handle": {
+      "modifier": 0.95,
+      "durability": 20
+    },
+    "arrowShaft": {
+      "modifier": 1.1,
+      "bonusAmmo": 5
+    },
+    "extra": {
+      "durability": 55
+    }
+  },
+  "color": "#dc1723",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 775,
+  "looks": {
+    "shininess": 0.25,
+    "brightness": 0.25,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": [
+    "HEAD",
+    "HANDLE",
+    "EXTRA",
+    "BOW",
+    "PROJECTILE",
+    "CORE",
+    "PLATES",
+    "TRIM"
+  ],
+  "nameLocales": {
+    "en_us": "Rosite",
+    "zh_cn":"玫石"
+  },
+  "smeltingItems": {
+    "ingot": [
+      "aoa3:rosite_ingot"
+    ],
+    "block": [
+      "aoa3:rosite_block"
+    ],
+    "nugget": [
+      "aoa3:rosite_nugget"
+    ],
+    "ore": [
+      "aoa3:rosite_ore"
+    ],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "armor": {
+    "core": {
+      "durability": 11.0,
+      "defense": 14.0
+    },
+    "plates": {
+      "modifier": 1.1,
+      "durability": 5.0,
+      "toughness": 1.0
+    },
+    "trim": {
+      "extraDurability": 5.0
+    }
+  },
+  "specificTraits": {
+    "EXTRA": [
+      "writable1"
+    ],
+    "HEAD": [
+      "writable2"
+    ],
+    "HANDLE": [
+      "writable1"
+    ],
+    "BOW": [
+      "writable1"
+    ],
+    "PROJECTILE": [
+      "writable1"
+    ],
+    "CORE": [
+      "writable1"
+    ],
+    "PLATES": [
+      "writable1"
+    ],
+    "TRIM": [
+      "writable1"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+	title: "魔能金属",
+	x: 0.0d,
+	y: -7.5d,
+	description: "发现荧银矿石",
+	text: [
+		"这种特殊的矿石总能在符境的岩壁上被发现。",
+		"这中特殊的金属长期暴露在蕴含魔力的空气中，经过长时间的魔力浸染，最终形成了这种特殊的矿石。",
+		"去收集一些吧，旅者，这种蕴含魔力的矿石一定能帮你不少忙。"
+	],
+	dependencies: [
+		"64917d90"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e6ea89d1",
+		type: "item",
+		items: [{
+			item: "aoa3:elecanium_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "c2d5f575",
+		type: "item",
+		item: "aoa3:elecanium_ore",
+		count: 8
+	}]
+}

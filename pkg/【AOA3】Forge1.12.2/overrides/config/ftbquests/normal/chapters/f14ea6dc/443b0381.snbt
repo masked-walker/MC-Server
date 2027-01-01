@@ -1,0 +1,60 @@
+{
+	title: "自适应盔甲",
+	x: -4.0d,
+	y: 5.5d,
+	shape: "rsquare",
+	description: "获得任意一种奥兹内衬",
+	text: [
+		"这听起来很美妙是吗？但是这种神仙般的盔甲内衬只能够在自然结构中找到。",
+		"去一些遗迹处找一找，说不定会有收获呢~"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	tasks: [{
+		uid: "a572b3be",
+		type: "item",
+		title: "奥兹内衬",
+		items: [{
+			item: "armorunder:auto_chestplate_liner"
+		},
+		{
+			item: "armorunder:auto_leggings_liner"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "456999a7",
+		type: "item",
+		item: "armorunder:heating_goo",
+		count: 8
+	},
+	{
+		uid: "80b04bff",
+		type: "item",
+		item: "armorunder:cooling_goo",
+		count: 8
+	},
+	{
+		uid: "1055aeab",
+		type: "xp",
+		xp: 50
+	},
+	{
+		uid: "f969e509",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

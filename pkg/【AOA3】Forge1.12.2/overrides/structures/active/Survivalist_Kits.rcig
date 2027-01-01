@@ -1,0 +1,217 @@
+{
+  "version": 2,
+  "inventoryGeneratorID": "Survivalist_Kits",
+  "items": [
+    {
+      "weight": 0.7087690830230713,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "armorunder:auto_chestplate_liner",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.7087690830230713,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "armorunder:auto_leggings_liner",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 6.248647212982178,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "toughasnails:purified_water_bottle",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 12.09344482421875,
+      "min": 1,
+      "max": 24,
+      "item": {
+        "id": "minecraft:coal",
+        "damage": 1,
+        "count": 1
+      }
+    },
+    {
+      "weight": 12.09344482421875,
+      "min": 1,
+      "max": 6,
+      "item": {
+        "id": "minecraft:torch",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 4.065970420837402,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "toughasnails:canteen",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.0,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "doggytalents:super_treat",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 4.065970420837402,
+      "min": 1,
+      "max": 16,
+      "item": {
+        "id": "doggytalents:chew_stick",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 6.248647212982178,
+      "min": 1,
+      "max": 8,
+      "item": {
+        "id": "minecraft:bread",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 6.248647212982178,
+      "min": 1,
+      "max": 8,
+      "item": {
+        "id": "aoa3:holly_arrow",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 2.540874481201172,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "armorunder:goopak_heat",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 2.540874481201172,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "armorunder:goopak_cool",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.4858947992324829,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "warpbook:unboundwarppage",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.5121370553970337,
+      "min": 1,
+      "max": 6,
+      "item": {
+        "id": "aoa3:rosite_ingot",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.5354365706443787,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "travelersbackpack:travelers_backpack",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.25986868143081665,
+      "min": 1,
+      "max": 64,
+      "item": {
+        "id": "minecraft:golden_apple",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.4400899410247803,
+      "min": 1,
+      "max": 4,
+      "item": {
+        "id": "scalinghealth:difficultychanger",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0068187713623047,
+      "min": 4,
+      "max": 8,
+      "item": {
+        "id": "aoa3:penguin_slab",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0068187713623047,
+      "min": 4,
+      "max": 8,
+      "item": {
+        "id": "aoa3:draggy_slab",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.6340234279632568,
+      "min": 1,
+      "max": 6,
+      "item": {
+        "id": "doggytalents:training_treat",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 2.366908550262451,
+      "min": 12,
+      "max": 24,
+      "item": {
+        "id": "aoa3:limonite_bullet",
+        "damage": 0,
+        "count": 1
+      }
+    }
+  ],
+  "dependencyExpression": ""
+}

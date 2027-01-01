@@ -1,0 +1,39 @@
+{
+	title: "你的头很凉",
+	icon: {
+		id: "ftbquests:custom_icon",
+		tag: {
+			icon: "ftblib:textures/icons/player_gray.png"
+		}
+	},
+	x: -3.0d,
+	y: -4.5d,
+	description: "小心你的脑袋！",
+	text: [
+		"远程武器在命中头部会造成几倍的伤害。",
+		"怪物中的弓箭手和法师们都会注意到这一点，所以小心脑袋。",
+		"同时你的远程武器也能爆掉怪物的头。无论是物理还是魔法，爆头就完事儿了。",
+		"一个好的头盔能有效降低爆头的伤害。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "752a988b",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: {
+			id: "ftbquests:custom_icon",
+			tag: {
+				icon: "ftblib:textures/icons/player_gray.png"
+			}
+		}
+	}],
+	rewards: [{
+		uid: "654e37f0",
+		type: "item",
+		title: "多少起点作用吧",
+		item: "toughasnails:wool_helmet"
+	}]
+}

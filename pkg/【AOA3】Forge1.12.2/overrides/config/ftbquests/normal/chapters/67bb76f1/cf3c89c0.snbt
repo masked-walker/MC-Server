@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.67 Lv.69",
+	icon: "aoa3:jade_sword",
+	x: 7.0d,
+	y: 7.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"74546e53"
+	],
+	hide: true,
+	tasks: [{
+		uid: "77265a54",
+		type: "kill",
+		entity: "aoa3:mermage",
+		value: 1L
+	}]
+}

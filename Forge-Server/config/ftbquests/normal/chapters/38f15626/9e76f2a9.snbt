@@ -1,0 +1,185 @@
+{
+	title: "征服者 三阶",
+	x: 0.0d,
+	y: 0.0d,
+	shape: "gear",
+	description: "至少获得每个维度的一个BOSS掉落的装备",
+	text: [
+		"祝贺你，旅者。",
+		"看来你已经逐渐了解了自己应当如何去做。",
+		"继续前进吧，你的前路依旧有不少未知数。"
+	],
+	dependencies: [
+		"54b7377e",
+		"c3683d43",
+		"2ea2736e",
+		"6088845d",
+		"9a91959f",
+		"ca4f2948"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "dd6f9817",
+		type: "item",
+		title: "征服 暴风",
+		items: [{
+			id: "aoa3:draco",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:sealord_helmet"
+		},
+		{
+			item: "aoa3:reef_staff"
+		},
+		{
+			item: "aoa3:hydroplate_boots"
+		},
+		{
+			item: "aoa3:hydroplate_legs"
+		},
+		{
+			item: "aoa3:hydroplate_chestplate"
+		},
+		{
+			item: "aoa3:hydroplate_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "43bc6b76",
+		type: "item",
+		title: "征服 符境",
+		items: [{
+			item: "aoa3:runic_sword"
+		},
+		{
+			item: "aoa3:runic_bow"
+		},
+		{
+			item: "aoa3:runic_boots"
+		},
+		{
+			item: "aoa3:runic_legs"
+		},
+		{
+			item: "aoa3:runic_chestplate"
+		},
+		{
+			item: "aoa3:runic_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f199339d",
+		type: "item",
+		title: "征服 格瑞克",
+		items: [{
+			id: "aoa3:haunter_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:haunters_staff"
+		},
+		{
+			item: "aoa3:ghoul_staff"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f48aef5b",
+		type: "item",
+		title: "征服 异位",
+		items: [{
+			item: "aoa3:primordial_bow"
+		},
+		{
+			item: "aoa3:primordial_staff"
+		},
+		{
+			item: "aoa3:primordial_greatblade"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b2fd3a4f",
+		type: "item",
+		title: "征服 月球",
+		items: [{
+			item: "aoa3:lunar_staff"
+		},
+		{
+			id: "aoa3:lunar_assault_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6592aaa2",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 24
+	},
+	{
+		uid: "4920d1d6",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 24
+	},
+	{
+		uid: "b8505d40",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 24
+	},
+	{
+		uid: "2f800814",
+		type: "item",
+		item: "aoa3:shiny_box",
+		count: 6
+	},
+	{
+		uid: "7d5e0740",
+		type: "item",
+		item: "aoa3:magic_repair_dust",
+		count: 24
+	},
+	{
+		uid: "b75e7a1c",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	},
+	{
+		uid: "660e77ca",
+		type: "xp",
+		xp: 240
+	},
+	{
+		uid: "cb4c80f2",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

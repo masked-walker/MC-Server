@@ -1,0 +1,27 @@
+{
+	title: "魔法是有限的！",
+	icon: "aoa3:wind_staff",
+	x: 5.0d,
+	y: 4.5d,
+	shape: "octagon",
+	text: [
+		""
+	],
+	dependencies: [
+		"f5675de2",
+		"963fa119"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "befaaf2d",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 24
+	},
+	{
+		uid: "649cd717",
+		type: "xp",
+		xp: 192
+	}]
+}

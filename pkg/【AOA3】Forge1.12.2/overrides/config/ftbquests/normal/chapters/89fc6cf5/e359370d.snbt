@@ -1,0 +1,59 @@
+{
+	title: "老工匠 · 塞尔瑞",
+	icon: "aoa3:whitewashing_solution",
+	x: 10.0d,
+	y: 5.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自塞尔瑞的装备与武器",
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "6d2146ae",
+		type: "item",
+		items: [{
+			id: "aoa3:amplifier",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:sublimus",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:shyre_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "6b58a1b3",
+		type: "item",
+		items: [{
+			item: "aoa3:knight_helmet"
+		},
+		{
+			item: "aoa3:knight_chestplate"
+		},
+		{
+			item: "aoa3:knight_legs"
+		},
+		{
+			item: "aoa3:knight_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a19737c4",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

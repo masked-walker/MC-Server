@@ -1,0 +1,98 @@
+{
+	title: "老工匠 · 三阶",
+	icon: {
+		id: "tconstruct:hammer",
+		tag: {
+			TinkerData: {
+				Materials: [
+					"ghoulish",
+					"ghoulish",
+					"ghoulish",
+					"ghoulish"
+				],
+				Modifiers: []
+			},
+			Stats: {
+				FreeModifiers: 3,
+				MiningSpeed: 10.5f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 8.9f,
+				Durability: 4337
+			},
+			Special: {
+				Categories: [
+					"tool",
+					"weapon",
+					"aoe",
+					"harvest"
+				]
+			},
+			Modifiers: [{
+				identifier: "soul_harvest",
+				color: -6706948,
+				level: 1
+			},
+			{
+				identifier: "soul_sap",
+				color: -6706948,
+				level: 1
+			},
+			{
+				identifier: "apocalypse",
+				color: -6706948,
+				level: 1
+			}],
+			StatsOriginal: {
+				FreeModifiers: 3,
+				MiningSpeed: 10.5f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 8.9f,
+				Durability: 4337
+			},
+			Traits: [
+				"soul_harvest",
+				"soul_sap",
+				"apocalypse"
+			]
+		}
+	},
+	x: 7.0d,
+	y: 4.0d,
+	shape: "hexagon",
+	description: "完成三阶维度所有的工匠任务",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"0e2b4559",
+		"f4d61fcc",
+		"d6437f90",
+		"1246da0b",
+		"5ed50d4a"
+	],
+	size: 1.25d,
+	rewards: [{
+		uid: "5dd8f441",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 8
+	},
+	{
+		uid: "2a5803e0",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

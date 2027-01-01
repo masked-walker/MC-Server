@@ -1,0 +1,26 @@
+{
+	title: "异变的骷髅",
+	x: 8.5d,
+	y: -5.0d,
+	description: "获得凋灵骷髅头颅。",
+	text: [
+		"旅者，你应当注意到，当你获得这奇怪的头颅时空白纯宝石发出的异响。",
+		"当你离开下界，那种响声也随机消失。"
+	],
+	dependencies: [
+		"63185448"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e3d0221a",
+		type: "item",
+		items: [{
+			item: "minecraft:skull 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "ba616d12",
+		type: "xp",
+		xp: 100
+	}]
+}

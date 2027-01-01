@@ -1,0 +1,37 @@
+{
+	title: "随风而散",
+	x: 7.0d,
+	y: 4.0d,
+	description: "获得橙色或者黄色孢子",
+	text: [
+		"这些怪异的生物在漫长的进化后依旧保留着以原始的孢子传播讯息的特征。",
+		"橙色，黄色，这也是它们的颜色。",
+		"也许这也是它们繁衍生息的秘密。"
+	],
+	dependencies: [
+		"bf850f9a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "202808e2",
+		type: "item",
+		items: [{
+			item: "aoa3:yellow_spores"
+		},
+		{
+			item: "aoa3:orange_spores"
+		}]
+	}],
+	rewards: [{
+		uid: "2eb20e48",
+		type: "item",
+		item: "aoa3:yellow_spores",
+		count: 2
+	},
+	{
+		uid: "2853a2d9",
+		type: "item",
+		item: "aoa3:orange_spores",
+		count: 2
+	}]
+}

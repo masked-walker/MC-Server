@@ -1,0 +1,49 @@
+{
+	title: "这不是1.12吗？",
+	x: 3.0d,
+	y: -5.0d,
+	description: "关于未来版本",
+	text: [
+		"没错，这里会出现一些1.13以后才会拥有的新特性。",
+		"但是不幸的是，几乎大多数能影响游戏机制的特性并没有实现（如三叉戟，新版本的村民，和可爱的猪灵等）",
+		"唯一值得注意的新特性就是下界看起来有点内味儿了，不过你能用到的也基本只有远古残骸了。",
+		"§7§m§o至少你可以做一些更好看的建筑不是吗§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "7fed77b0",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "futureminecraf:warpedfungi"
+	}],
+	rewards: [{
+		uid: "72b31ad5",
+		type: "item",
+		item: "futuremc:sweet_berries",
+		count: 4
+	},
+	{
+		uid: "6cf3c242",
+		type: "item",
+		item: "futuremc:record_pigstep"
+	},
+	{
+		uid: "d6c13910",
+		type: "item",
+		item: "deeperdepths:material 1 1",
+		count: 3
+	},
+	{
+		uid: "9824d9c2",
+		type: "item",
+		item: "futuremc:campfire"
+	},
+	{
+		uid: "78c32838",
+		type: "item",
+		item: "deeperdepths:wind_charge"
+	}]
+}

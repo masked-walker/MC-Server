@@ -1,0 +1,47 @@
+{
+	title: "资深仓管",
+	x: -4.0d,
+	y: 11.5d,
+	description: "获得存储网络主机",
+	text: [
+		"搭建你的存储网络，将你琐碎繁杂的战利品更有条理的保存在你的仓库里。",
+		"存储网络主机是你构建网络的第一步。"
+	],
+	dependencies: [
+		"418c466f"
+	],
+	hide: true,
+	tasks: [{
+		uid: "96b554dd",
+		type: "item",
+		items: [{
+			item: "storagenetwork:master"
+		}]
+	}],
+	rewards: [{
+		uid: "34b56812",
+		type: "item",
+		item: "storagenetwork:kabel",
+		count: 16
+	},
+	{
+		uid: "41ccc02d",
+		type: "xp",
+		xp: 50
+	},
+	{
+		uid: "77fb8315",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

@@ -1,0 +1,60 @@
+{
+	title: "踏破铁鞋无觅处",
+	x: -7.0d,
+	y: 4.5d,
+	description: "获得生物群系指南针",
+	text: [
+		"一个帮助你找到任何一个你想要找的生物群系的奇妙道具。",
+		"需要你对群系的英文名称比较了解。我认为你可以的，冒险者。",
+		"§7§o探索的时光也很快乐，不是吗？§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fc462d86",
+		type: "item",
+		items: [{
+			id: "naturescompass:naturescompass",
+			tag: {}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9bbd2521",
+		type: "item",
+		item: {
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_swiftness"
+			}
+		}
+	},
+	{
+		uid: "dc1993f8",
+		type: "item",
+		item: {
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_swiftness"
+			}
+		}
+	},
+	{
+		uid: "9eff87d9",
+		type: "item",
+		item: {
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_swiftness"
+			}
+		}
+	},
+	{
+		uid: "4c0eb726",
+		type: "xp",
+		xp: 75
+	}]
+}

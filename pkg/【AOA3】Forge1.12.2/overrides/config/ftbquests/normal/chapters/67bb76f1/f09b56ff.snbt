@@ -1,0 +1,23 @@
+{
+	title: "跨世纪狩猎！",
+	icon: "aoa3:high_precasia_stone",
+	x: 11.0d,
+	y: -0.5d,
+	shape: "octagon",
+	text: [
+		""
+	],
+	dependencies: [
+		"dd56b1ae",
+		"c1fc4131",
+		"85c890a2"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "319c7de1",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 3
+	}]
+}

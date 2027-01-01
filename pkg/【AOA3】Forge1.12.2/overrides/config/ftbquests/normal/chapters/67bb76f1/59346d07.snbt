@@ -1,0 +1,31 @@
+{
+	x: 1.0d,
+	y: 5.5d,
+	dependencies: [
+		"4907b739"
+	],
+	hide: true,
+	tasks: [{
+		uid: "d54d3c39",
+		type: "kill",
+		entity: "aoa3:phantom",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "b5122d5e",
+		type: "item",
+		item: "aoa3:ghostly_powder",
+		count: 3
+	},
+	{
+		uid: "d525cce0",
+		type: "item",
+		item: "aoa3:torn_cloth",
+		count: 3
+	},
+	{
+		uid: "867e4d9f",
+		type: "xp",
+		xp: 384
+	}]
+}

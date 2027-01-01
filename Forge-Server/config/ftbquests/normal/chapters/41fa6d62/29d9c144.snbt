@@ -1,0 +1,30 @@
+{
+	title: "要不分你点",
+	x: -2.5d,
+	y: 1.5d,
+	description: "获取钻石碗",
+	text: [
+		"在生活富足之后，其实你可以享用更好的餐具……啊不，是更好的工具。",
+		"有了这个，你可以以更高效率收集流浪的光。",
+		"当然，使用这件器皿需要你先积攒一定的经验。"
+	],
+	dependencies: [
+		"9cfcda97"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "e8716a5f",
+		type: "item",
+		items: [{
+			item: "aoa3:diamond_bowl"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "bb83cc60",
+		type: "item",
+		item: "minecraft:diamond",
+		count: 5
+	}]
+}

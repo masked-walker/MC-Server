@@ -1,0 +1,30 @@
+{
+	title: "从怪物身上的发现",
+	disable_toast: true,
+	x: -1.5d,
+	y: -1.5d,
+	description: "嗜血晶体和生命之石",
+	text: [
+		"当一只生物被攻击时，你可能会看见一个红色的球体从它身上飞出。",
+		"当一只生物被击杀时，你可能会看到一颗菱形的红色宝石掉在地上。",
+		"前者叫做“嗜血晶体”，后者叫做“生命之石”，触碰它们分别可以提升冒险者的战斗和生命属性。",
+		"注意你的“战争怒火”，它可以提升你的攻击伤害。",
+		"而当你获得一定量的生命之石后，你就会增加一点生命值，你最高可以获得20点额外生命。"
+	],
+	dependencies: [
+		"ec7e0ecd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8f4d893a",
+		type: "kill",
+		title: "最简单的怪物——袭击者，试着去猎杀一只",
+		entity: "aoa3:charger",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "cfb8ed79",
+		type: "item",
+		item: "aoa3:small_skill_crystal"
+	}]
+}

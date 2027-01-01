@@ -1,0 +1,24 @@
+{
+  "name": "levelup:hunter",
+  "bonus": "levelup:combat_bonus",
+  "localized_name": "猎人",
+  "description": "老练的弓箭手",
+  "skills": [
+    {
+      "name": "levelup:bowdraw",
+      "level": 5
+    },
+    {
+      "name": "levelup:arrowspeed",
+      "level": 2
+    },
+    {
+      "name": "levelup:sworddamage",
+      "level": 1
+    },
+    {
+      "name": "levelup:woodcutting",
+      "level": 1
+    }
+  ]
+}

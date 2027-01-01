@@ -1,0 +1,44 @@
+{
+	title: "野性的征服",
+	icon: "minecraft:bone",
+	x: -0.5d,
+	y: 7.5d,
+	description: "获得骨头，并尝试驯服一匹狼",
+	text: [
+		"出门在外，需要一位好搭档，在危急时刻可以有个照应。",
+		"优秀的宠物是你永远的好搭档，你可以驯服一匹狼（或者你的一个小伙伴）做你的忠诚的宠物。"
+	],
+	dependencies: [
+		"ecff49a2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "547e865e",
+		type: "item",
+		title: "搞到几根骨头",
+		items: [{
+			item: "minecraft:bone"
+		}]
+	},
+	{
+		uid: "18b6bce5",
+		type: "interaction",
+		title: "去取悦一匹狼",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "minecraft:wolf"
+				}
+			}
+		},
+		match_type: "entity_id",
+		match: "minecraft:wolf"
+	}],
+	rewards: [{
+		uid: "9dad9495",
+		type: "item",
+		item: "minecraft:bone",
+		count: 16
+	}]
+}

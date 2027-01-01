@@ -1,0 +1,46 @@
+{
+	title: "避世之人",
+	x: -2.0d,
+	y: -8.5d,
+	description: "发现奇怪的宝箱",
+	text: [
+		"时代久远，我也不能清楚地记得到底是什么导致了曾经的幻境变成了这般模样。",
+		"毫无征兆地，毒瘴之风如蝗群般扑来，遮天蔽日。剧毒污染着整个世界，吞噬者这片土地的每一个方块，每一个生灵。",
+		"大多数居民没能逃过如此劫难，少数的幸存者要么逃往了别的维度，要么选择与剧毒融为一体。",
+		"这也就是为何这里的生物有着如此这般的模样。这两位藏匿于箱中的商人也正是如此。"
+	],
+	dependencies: [
+		"743e0821"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6959213a",
+		type: "observation",
+		title: "观测：未知宝箱",
+		icon: "aoa3:vox_crate",
+		match_type: "block_id",
+		match: "aoa3:vox_crate",
+		timer: 0L
+	},
+	{
+		uid: "0199c0ee",
+		type: "observation",
+		title: "观测：未知商店宝箱",
+		icon: "aoa3:vox_store_crate",
+		match_type: "block_id",
+		match: "aoa3:vox_store_crate",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "a66ded89",
+		type: "item",
+		item: "aoa3:vox_ponds_tokens",
+		count: 64
+	},
+	{
+		uid: "ee6f8a50",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 64
+	}]
+}

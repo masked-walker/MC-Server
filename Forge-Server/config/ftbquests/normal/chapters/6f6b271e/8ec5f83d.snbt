@@ -1,0 +1,93 @@
+{
+	title: "众生的观者",
+	icon: {
+		id: "minecraft:skull",
+		Damage: 3s,
+		tag: {
+			SkullOwner: {
+				Name: "YueYaoStar"
+			}
+		}
+	},
+	x: -6.0d,
+	y: -1.0d,
+	shape: "octagon",
+	description: "沉吟着万物的终始",
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"a4b306a9"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "046db780",
+		type: "item",
+		items: [{
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}]
+	},
+	{
+		uid: "cd1934e1",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:awkward"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "42840bea",
+		type: "item",
+		items: [{
+			item: "futuremc:dye"
+		}]
+	},
+	{
+		uid: "e1d9bed6",
+		type: "item",
+		title: "怪物的头",
+		items: [{
+			item: "minecraft:skull"
+		},
+		{
+			item: "minecraft:skull 1 2"
+		},
+		{
+			item: "minecraft:skull 1 4"
+		},
+		{
+			item: "minecraft:skull 1 1"
+		}]
+	},
+	{
+		uid: "29b9e437",
+		type: "item",
+		items: [{
+			item: "minecraft:baked_potato"
+		}]
+	}],
+	rewards: [{
+		uid: "cc6335fe",
+		type: "item",
+		item: {
+			id: "minecraft:skull",
+			Damage: 3s,
+			tag: {
+				SkullOwner: {
+					Name: "YueYaoStar"
+				}
+			}
+		}
+	}]
+}

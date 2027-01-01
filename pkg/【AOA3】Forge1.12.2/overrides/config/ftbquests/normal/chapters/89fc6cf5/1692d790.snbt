@@ -1,0 +1,22 @@
+{
+	title: "我的手中，攥住了希望",
+	icon: "scalinghealth:difficultychanger",
+	x: 0.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "平复世界的怒火",
+	text: [
+		"我知道，有时候这个世界的势头有点控制不住了",
+		"在这里，你可以通过提交一些物品来获得蕴魔之心",
+		"§6§l菱形和方形§r的任务是§6§l一次性的§r，§6§l八边形§r的任务是§6§l可重复兑换的§r",
+		"§7§o新的风暴已经出现"
+	],
+	dependencies: [
+		"fe1be352"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "f6a15d4b",
+		type: "checkmark"
+	}]
+}

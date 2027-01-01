@@ -1,0 +1,75 @@
+{
+	title: "暗影领主",
+	icon: "aoa3:ornate_shadowlord_statue",
+	x: -2.0d,
+	y: -8.0d,
+	shape: "octagon",
+	text: [
+		"暗影领主的强大法术都归功于这根邪恶的法杖。",
+		"使用这个法杖中蕴含的魔力就能完美复刻暗影领主。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ab0dbc2d",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_shadowlord_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "10c62820",
+		type: "item",
+		items: [{
+			item: "aoa3:shadowlord_staff"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b,
+		only_from_crafting: false
+	},
+	{
+		uid: "51fd4d30",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "17ef0fac",
+		type: "item",
+		items: [{
+			item: "futureminecraf:blackdye"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "ca7d8860",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 8"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "9c592247",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "4461a408",
+		type: "item",
+		item: "aoa3:ornate_shadowlord_statue"
+	}]
+}

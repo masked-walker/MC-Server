@@ -1,0 +1,36 @@
+{
+	title: "小脑瓜",
+	x: 5.5d,
+	y: -1.0d,
+	description: "发现小bam",
+	text: [
+		"游荡在地狱的迷茫的小生物。它们如此可爱。",
+		"它们喜爱噼啪的爆裂，并用这样的方式迎接前来的旅者。"
+	],
+	dependencies: [
+		"63185448"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ead078b0",
+		type: "observation",
+		title: "发现小bam",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "aoa3:little_bam"
+				}
+			}
+		},
+		match_type: "entity_id",
+		match: "aoa3:little_bam",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "8744b10a",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 12
+	}]
+}

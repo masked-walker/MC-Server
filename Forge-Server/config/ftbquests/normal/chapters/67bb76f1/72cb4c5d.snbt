@@ -1,0 +1,26 @@
+{
+	x: 4.5d,
+	y: -3.0d,
+	dependencies: [
+		"4613ee6d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "03efc921",
+		type: "kill",
+		entity: "aoa3:zhinx",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "4864e206",
+		type: "item",
+		item: "aoa3:zhinx_dust",
+		count: 3
+	},
+	{
+		uid: "2238337b",
+		type: "item",
+		item: "aoa3:yellow_spores",
+		count: 3
+	}]
+}

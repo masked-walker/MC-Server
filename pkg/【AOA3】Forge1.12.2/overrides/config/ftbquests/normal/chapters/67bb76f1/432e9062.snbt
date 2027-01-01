@@ -1,0 +1,69 @@
+{
+	title: "狩猎大师",
+	x: 19.5d,
+	y: 2.0d,
+	shape: "gear",
+	dependencies: [
+		"7e16ba90"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "15176ea2",
+		type: "item",
+		items: [{
+			item: "aoa3:hunter_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "54542a53",
+		type: "item",
+		items: [{
+			item: "aoa3:hunter_chestplate"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "579b9dad",
+		type: "item",
+		items: [{
+			item: "aoa3:hunter_legs"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "39ac8967",
+		type: "item",
+		items: [{
+			item: "aoa3:hunter_boots"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "06d9a6e9",
+		type: "item",
+		item: "aoa3:lunaver_coin"
+	},
+	{
+		uid: "0ab8e7ef",
+		type: "item",
+		item: "aoa3:medium_skill_crystal",
+		count: 3
+	},
+	{
+		uid: "3ce2b0e6",
+		type: "item",
+		item: "scalinghealth:difficultychanger"
+	},
+	{
+		uid: "6981f9a6",
+		type: "item",
+		item: "aoa3:magic_mending_compound",
+		count: 4
+	}]
+}

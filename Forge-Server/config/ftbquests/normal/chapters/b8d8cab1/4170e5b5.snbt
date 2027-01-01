@@ -1,0 +1,27 @@
+{
+	title: "罪恶的敲门砖",
+	x: -1.5d,
+	y: -2.5d,
+	description: "获得邪恶石",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"fb77d4a5"
+	],
+	hide: true,
+	tasks: [{
+		uid: "394d60ec",
+		type: "item",
+		items: [{
+			item: "aoa3:vile_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "7c0ffb19",
+		type: "item",
+		item: "aoa3:toxic_waste",
+		count: 64
+	}]
+}

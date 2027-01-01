@@ -1,0 +1,27 @@
+{
+	title: "这是，魔法？",
+	x: -2.5d,
+	y: -1.0d,
+	description: "找到风符文祭台",
+	text: [
+		"这种结构生成在主世界的高空，四颗白色的宝珠，还有很多的黑色的砖，还有一个祭坛。",
+		"这宝珠我带不走，但这个祭坛还是能拿走的。以后应该会有用吧，我想。"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "10895393",
+		type: "observation",
+		icon: "aoa3:rune_post_wind",
+		match_type: "block_id",
+		match: "aoa3:rune_post_wind",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "c0040f18",
+		type: "item",
+		item: "aoa3:rune_shrine"
+	}]
+}

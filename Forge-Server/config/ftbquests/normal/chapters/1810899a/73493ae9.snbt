@@ -1,0 +1,77 @@
+{
+	title: "荣誉者",
+	icon: "aoa3:ornate_horon_statue",
+	x: 3.0d,
+	y: -2.0d,
+	shape: "octagon",
+	text: [
+		"这把特殊的“铁剑”由荣誉者掉落。",
+		"这一点是荣誉者的灵魂。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "03085e25",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_horon_statue"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "1fc559e8",
+		type: "item",
+		items: [{
+			id: "minecraft:iron_sword",
+			tag: {
+				ench: [{
+					lvl: 30,
+					id: 16
+				},
+				{
+					lvl: 4,
+					id: 34
+				}]
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "57d0991f",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "eb07a25a",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_ingot"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "a8b41acf",
+		type: "item",
+		items: [{
+			item: "minecraft:gold_ingot"
+		}],
+		count: 32L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "f0dbb22a",
+		type: "item",
+		item: "aoa3:ornate_horon_statue"
+	}]
+}

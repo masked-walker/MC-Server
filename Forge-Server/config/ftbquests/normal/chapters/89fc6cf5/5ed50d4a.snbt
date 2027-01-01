@@ -1,0 +1,74 @@
+{
+	title: "老工匠 · 异位",
+	icon: "aoa3:darkly_powder",
+	x: 9.0d,
+	y: 4.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自异位的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "f31cf60d",
+		type: "item",
+		items: [{
+			id: "aoa3:terminator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:squad_gun",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:dustometer",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:odious",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:sabbath",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0cc8bb7d",
+		type: "item",
+		items: [{
+			item: "aoa3:battleborn_helmet"
+		},
+		{
+			item: "aoa3:battleborn_chestplate"
+		},
+		{
+			item: "aoa3:battleborn_legs"
+		},
+		{
+			item: "aoa3:battleborn_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "17f3ee86",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

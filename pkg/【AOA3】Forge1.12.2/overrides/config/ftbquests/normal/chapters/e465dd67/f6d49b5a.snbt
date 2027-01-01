@@ -1,0 +1,29 @@
+{
+	x: -3.0d,
+	y: -1.5d,
+	text: [
+		"较低级的注魔石，从宁静的光中获取。",
+		"这种光会生成在符境、天堂、糖果和塞尔瑞，要求冒险者至少达到20级注魔等级才能从中获取资源。"
+	],
+	dependencies: [
+		"64917d90",
+		"9cfcda97",
+		"b2ad2f8e",
+		"ec254e51",
+		"436f5b8b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "341cc233",
+		type: "item",
+		items: [{
+			item: "aoa3:ambient_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "b748ab73",
+		type: "item",
+		item: "aoa3:ambient_infusion_stone",
+		count: 10
+	}]
+}

@@ -1,0 +1,37 @@
+{
+	title: "寂之月球",
+	icon: "aoa3:lunide_log",
+	x: -3.5d,
+	y: 5.5d,
+	shape: "hexagon",
+	description: "空旷，广袤，宇宙在向你歌唱。",
+	text: [
+		""
+	],
+	dependencies: [
+		"436f5b8b",
+		"03d2d949"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a62bd99e",
+		type: "dimension",
+		dim: 816
+	}],
+	rewards: [{
+		uid: "784839b8",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"月球，月球。广袤的宇宙中我们最熟悉的星球。\\n\\n空旷寂静的宇宙，寥寥几颗，星罗棋布。\\n\\n月球的战士们星际间巡逻，徘徊往复，严阵以待。\\n\\n月球的原住民于此地驻扎，繁衍生息，安居乐业。\"}",
+					"{\"text\":\"还有一位来自虚空的观察者，洞察着整个宇宙。\\n\\n去让他眨下眼吧。\"}"
+				],
+				author: "Unknown",
+				title: "寂之月球"
+			}
+		}
+	}]
+}

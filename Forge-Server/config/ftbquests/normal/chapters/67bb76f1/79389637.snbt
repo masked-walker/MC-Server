@@ -1,0 +1,26 @@
+{
+	x: 20.5d,
+	y: 6.5d,
+	dependencies: [
+		"7e16ba90"
+	],
+	hide: true,
+	tasks: [{
+		uid: "dae8cac4",
+		type: "kill",
+		entity: "aoa3:lightwalker",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "353c4930",
+		type: "item",
+		item: "aoa3:small_skill_crystal",
+		count: 6
+	},
+	{
+		uid: "04b8f310",
+		type: "item",
+		item: "aoa3:energy_rune",
+		count: 64
+	}]
+}

@@ -1,0 +1,31 @@
+{
+	x: 7.5d,
+	y: 9.0d,
+	dependencies: [
+		"cf3c89c0"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e5604f65",
+		type: "kill",
+		entity: "aoa3:amphibior",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "c830db7d",
+		type: "item",
+		item: "aoa3:coral_stone",
+		count: 3
+	},
+	{
+		uid: "7a24cb61",
+		type: "item",
+		item: "aoa3:water_rune",
+		count: 48
+	},
+	{
+		uid: "b2ce568b",
+		type: "xp",
+		xp: 192
+	}]
+}

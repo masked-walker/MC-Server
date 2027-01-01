@@ -1,0 +1,44 @@
+{
+	title: "那些花",
+	x: -5.0d,
+	y: -0.5d,
+	description: "获得任意一种小花瓣",
+	text: [
+		"花园世界的各种植物长着不同颜色的花瓣，击杀他们，你可能会斩获其中的一小片。",
+		"每一片花瓣都蕴含植物王的力量，也许将它们收集起来叠在一起就能最大化其中的力量。"
+	],
+	dependencies: [
+		"487e0557"
+	],
+	hide: true,
+	tasks: [{
+		uid: "31bee980",
+		type: "item",
+		title: "小花瓣",
+		items: [{
+			item: "aoa3:small_blue_petal"
+		},
+		{
+			item: "aoa3:small_green_petal"
+		},
+		{
+			item: "aoa3:small_orange_petal"
+		},
+		{
+			item: "aoa3:small_purple_petal"
+		},
+		{
+			item: "aoa3:small_red_petal"
+		}]
+	}],
+	rewards: [{
+		uid: "8d218d82",
+		type: "loot",
+		table: 1
+	},
+	{
+		uid: "bfa915cb",
+		type: "loot",
+		table: 1
+	}]
+}

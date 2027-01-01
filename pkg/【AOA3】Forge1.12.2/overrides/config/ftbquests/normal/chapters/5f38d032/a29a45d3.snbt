@@ -1,0 +1,19 @@
+{
+	x: 0.0d,
+	y: 5.0d,
+	text: [
+		"唯一一种不同的召唤板。",
+		"冒险者无法制作这种召唤板——这些召唤板会从暴风的生物身上掉落出来。"
+	],
+	dependencies: [
+		"b1b9bb7c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "160c4f7d",
+		type: "item",
+		items: [{
+			item: "aoa3:corby_slab"
+		}]
+	}]
+}

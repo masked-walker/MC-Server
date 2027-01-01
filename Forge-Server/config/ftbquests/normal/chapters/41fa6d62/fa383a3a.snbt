@@ -1,0 +1,40 @@
+{
+	title: "寄巧试炼",
+	icon: "deeperdepths:trial_spawner",
+	x: -2.5d,
+	y: -2.5d,
+	description: "我穿越啦？",
+	text: [
+		"                                    来自未来，地底深处",
+		"                                    试炼地牢，危险无数",
+		"                                    威严肃穆，鬼魂枯骨",
+		"                                    静静等待，勇者征服"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"79e7f54a"
+	],
+	tasks: [{
+		uid: "71cfb84d",
+		type: "kill",
+		entity: "deeperdepths:bogged",
+		value: 4L
+	},
+	{
+		uid: "4742b1cc",
+		type: "kill",
+		entity: "deeperdepths:breeze",
+		value: 4L
+	}],
+	rewards: [{
+		uid: "fe1c4f35",
+		type: "item",
+		item: "aoa3:magic_repair_dust",
+		count: 3
+	},
+	{
+		uid: "8fbc61fc",
+		type: "xp",
+		xp: 250
+	}]
+}

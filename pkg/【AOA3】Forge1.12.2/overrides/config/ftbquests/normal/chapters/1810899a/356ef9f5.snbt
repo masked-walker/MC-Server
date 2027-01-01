@@ -1,0 +1,46 @@
+{
+	x: -4.0d,
+	y: 2.0d,
+	shape: "rsquare",
+	description: "获得神秘镐",
+	text: [
+		"你必须在达到90以上的采掘等级时才有可能获得神秘镐。",
+		"你问我获取方式？当然是继续挖石头啦！"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"8b3cb9f0",
+		"9f2be91e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1f934fa7",
+		type: "item",
+		items: [{
+			item: "aoa3:occult_pickaxe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c713c6ae",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 10
+	},
+	{
+		uid: "13c1acac",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

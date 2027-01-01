@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "inventoryGeneratorID": "Coins",
+  "items": [
+    {
+      "weight": 10.335477828979492,
+      "min": 1,
+      "max": 8,
+      "item": {
+        "id": "aoa3:copper_coin",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0950840711593628,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:silver_coin",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.2900550961494446,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "aoa3:gold_coin",
+        "damage": 0,
+        "count": 1
+      }
+    }
+  ],
+  "dependencyExpression": ""
+}

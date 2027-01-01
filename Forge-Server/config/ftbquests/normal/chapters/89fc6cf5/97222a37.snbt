@@ -1,0 +1,86 @@
+{
+	title: "老工匠 · 黄金",
+	icon: "aoa3:magnet_shard",
+	x: 10.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自黄金的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "fbdc775c",
+		type: "item",
+		items: [{
+			id: "aoa3:vivo",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:iro_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:chain_wrecker",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:missile_maker",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:boom_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:revolution",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:mecha_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "9433c440",
+		type: "item",
+		items: [{
+			item: "aoa3:lyonic_helmet"
+		},
+		{
+			item: "aoa3:lyonic_chestplate"
+		},
+		{
+			item: "aoa3:lyonic_legs"
+		},
+		{
+			item: "aoa3:lyonic_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d248b277",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

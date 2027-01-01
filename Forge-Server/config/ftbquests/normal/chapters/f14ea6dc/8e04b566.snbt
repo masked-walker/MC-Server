@@ -1,0 +1,28 @@
+{
+	title: "这技能书是干嘛的？",
+	x: 2.0d,
+	y: -4.5d,
+	description: "选择你的职业",
+	text: [
+		"使用技能书，选择你的职业",
+		"随后你可以通过将5级经验转化为升级点，升级点用于强化任意一项技能。消耗技能点增加技能等级，降级会返还升级时的全部技能点。",
+		"你初始就会掌握一些技能，掌握的技能种类取决于你最开始选择的职业。",
+		"你选择的职业并不会限制你的技能加点，任意职业都可以习得所有技能。",
+		"如果你想改变你的职业，使用转职之书可以改变你的职业，初始掌握的技能会发生变化，已经习得的技能不会消失。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "8219be30",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "minecraft:diamond_pickaxe"
+	}],
+	rewards: [{
+		uid: "60f38174",
+		type: "item",
+		item: "levelup2:respecbook"
+	}]
+}

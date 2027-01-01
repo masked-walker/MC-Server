@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "inventoryGeneratorID": "Voxponds_loot",
+  "items": [
+    {
+      "weight": 1.5121370553970337,
+      "min": 2,
+      "max": 8,
+      "item": {
+        "id": "aoa3:vox_ponds_tokens",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:toxic_lump",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 2.0475566387176514,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "minecraft:coal",
+        "damage": 1,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.25986868143081665,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "aoa3:apoco_upgrade_kit",
+        "damage": 0,
+        "count": 1
+      }
+    }
+  ],
+  "dependencyExpression": ""
+}

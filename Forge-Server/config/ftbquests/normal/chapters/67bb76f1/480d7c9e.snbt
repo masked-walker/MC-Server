@@ -1,0 +1,20 @@
+{
+	title: "狩猎等级Lv.47 Lv.50 Lv.53",
+	icon: "aoa3:rosite_sword",
+	x: 1.0d,
+	y: 7.5d,
+	shape: "gear",
+	text: [
+		""
+	],
+	dependencies: [
+		"4907b739"
+	],
+	hide: true,
+	tasks: [{
+		uid: "93ff9ff7",
+		type: "kill",
+		entity: "aoa3:cane_bug",
+		value: 1L
+	}]
+}

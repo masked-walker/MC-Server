@@ -1,0 +1,66 @@
+{
+	title: "奥尔特",
+	icon: "aoa3:ornate_goldorth_statue",
+	x: 6.0d,
+	y: -2.0d,
+	shape: "octagon",
+	text: [
+		"奥尔特浑身镶嵌着昂贵的宝石（其实我很好奇为什么奥尔特不用蓝宝石）。",
+		"这些结构特殊的布料刚好用于代替那些华丽的服饰。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "adf60b60",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_goldorth_statue"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "7ced01fa",
+		type: "item",
+		items: [{
+			item: "minecraft:diamond"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "f85a3b5e",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "0de7675d",
+		type: "item",
+		items: [{
+			item: "aoa3:ivory"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "a183d0f8",
+		type: "item",
+		items: [{
+			item: "aoa3:torn_cloth"
+		}],
+		count: 32L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "0b9c5da4",
+		type: "item",
+		item: "aoa3:ornate_goldorth_statue"
+	}]
+}

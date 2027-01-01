@@ -1,0 +1,36 @@
+{
+	title: "暗之异位",
+	icon: "aoa3:dustopia_stone",
+	x: 3.5d,
+	y: 5.5d,
+	shape: "hexagon",
+	description: "黑暗，死寂，非黑即白的世界看不到一丝曙光。",
+	text: [
+		""
+	],
+	dependencies: [
+		"428304f1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5807158b",
+		type: "dimension",
+		dim: 808
+	}],
+	rewards: [{
+		uid: "284a5bad",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"无尽的黑，无垠的白。\\n\\n来自深渊的黑暗层层递进，这里是黑暗的蔓延。\\n\\n最原始的黯淡，最纯粹的黑暗。这里就是异位，黎明前的无尽暗夜。\\n\\n聆听未亡者的哀叹，挑战超凡者的力量。\\n\"}",
+					"{\"text\":\"异位即是黑暗的尽头，拨云见日，我们终将迈向光明。\"}"
+				],
+				author: "Unknown",
+				title: "暗之异位"
+			}
+		}
+	}]
+}

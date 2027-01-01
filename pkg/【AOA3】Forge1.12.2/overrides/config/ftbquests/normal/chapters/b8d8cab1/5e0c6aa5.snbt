@@ -1,0 +1,34 @@
+{
+	title: "暗影的学士",
+	x: 2.5d,
+	y: -1.5d,
+	description: "获得暗影之书",
+	text: [
+		"领略暗影之力的魔法师造访深渊之地，将毕生的学识写进书中。",
+		"书中的暗影不断滋生，成长为了暗影的意志。",
+		"暗影祭坛就地搭建，暗影集结，领主降临。",
+		"黑魔法师们敬仰暗影的领主，领主创造了新的子民。",
+		"时代更迭，领主易位，唯有书中的暗影意志代代相传。",
+		"§c蛛网收割者§r施展着暗影的魔法，§c一片片噩梦§r让它们力量见长。",
+		"以§c附魔之书§r与深渊§c强大的§r魔法师共鸣，铸造暗影的新篇章。§r",
+		"但祭坛依然坐落于深渊的某处，等待着谁去再次唤醒深渊的领主。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"77dde902"
+	],
+	hide: true,
+	tasks: [{
+		uid: "afd7322c",
+		type: "item",
+		items: [{
+			item: "aoa3:book_of_shadows"
+		}]
+	}],
+	rewards: [{
+		uid: "2c6f6652",
+		type: "item",
+		item: "aoa3:book_of_shadows",
+		count: 2
+	}]
+}

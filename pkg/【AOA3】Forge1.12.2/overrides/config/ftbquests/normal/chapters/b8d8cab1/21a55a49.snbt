@@ -1,0 +1,33 @@
+{
+	title: "符能之躯",
+	x: 3.5d,
+	y: -7.5d,
+	description: "获得活跃符石",
+	text: [
+		"符文傀儡们守护着符文之地的安宁，也懂得利用符文的能量保护自身。",
+		"你无法伤及拥有符文护盾的傀儡，你的攻击也只能砍下几颗活跃符石。",
+		"活跃的符石经由符能祭坛的充能，获得的符文炸弹便能打破这护盾。"
+	],
+	dependencies: [
+		"435cd90a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f5e46d47",
+		type: "item",
+		items: [{
+			item: "aoa3:active_rune_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "173c9f51",
+		type: "item",
+		item: {
+			id: "aoa3:runic_bomb",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		count: 4
+	}]
+}

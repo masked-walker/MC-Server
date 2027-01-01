@@ -1,0 +1,27 @@
+{
+	title: "蕴含……能量！",
+	x: -3.5d,
+	y: 2.5d,
+	description: "获得闪耀的能量石",
+	text: [
+		"在从这些“光”当中获取资源时，我偶尔会获得这样一块蕴含大量能量的结晶。",
+		"我也可以在聚合台上直接使用获得的注魔石——它们偶尔会给我一小块这样的能量石。"
+	],
+	dependencies: [
+		"58751bfd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b6e99827",
+		type: "item",
+		items: [{
+			item: "aoa3:glistening_power_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "3c0ffcb3",
+		type: "item",
+		item: "aoa3:glistening_infusion_stone",
+		count: 16
+	}]
+}

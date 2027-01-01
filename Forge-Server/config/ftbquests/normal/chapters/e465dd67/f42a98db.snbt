@@ -1,0 +1,26 @@
+{
+	x: 1.0d,
+	y: -1.5d,
+	text: [
+		"中级的注魔石，从灼热的光中获取。",
+		"这种光会生成在暴风，要求冒险者至少达到40级注魔等级才能从中获取资源。"
+	],
+	dependencies: [
+		"b1b9bb7c",
+		"9cfcda97"
+	],
+	hide: true,
+	tasks: [{
+		uid: "43bbd166",
+		type: "item",
+		items: [{
+			item: "aoa3:glowing_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "3d095d6e",
+		type: "item",
+		item: "aoa3:glowing_infusion_stone",
+		count: 10
+	}]
+}

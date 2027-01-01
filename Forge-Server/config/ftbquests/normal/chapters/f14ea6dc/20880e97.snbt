@@ -1,0 +1,38 @@
+{
+	title: "我的食物怎么不好吃了？！",
+	x: 1.0d,
+	y: -4.0d,
+	description: "多样化的膳食",
+	text: [
+		"总是吃一种食物会让你在这种食物获取的营养价值越来越少，丰富化的膳食会让你的食物保持较高的回复效率。",
+		"部分优质食物的回复量会维持相对较高的水准，如来自虚无世界的食物，各种三明治，金苹果等。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "d2ff1f0c",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "minecraft:bread"
+	}],
+	rewards: [{
+		uid: "813a3d43",
+		type: "item",
+		item: "minecraft:apple",
+		count: 4
+	},
+	{
+		uid: "f3640971",
+		type: "item",
+		item: "minecraft:carrot",
+		count: 4
+	},
+	{
+		uid: "ba78e1b4",
+		type: "item",
+		item: "minecraft:potato",
+		count: 4
+	}]
+}

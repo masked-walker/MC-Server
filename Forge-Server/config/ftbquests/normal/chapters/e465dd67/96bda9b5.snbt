@@ -1,0 +1,24 @@
+{
+	x: -3.0d,
+	y: 0.0d,
+	text: [
+		"冒险者至少要有20级的注魔等级，才能在聚合台上使用宁静的注魔石并获取少量注魔经验。",
+		"这个过程有可能会产出少量宁静的能量石。"
+	],
+	dependencies: [
+		"f6d49b5a"
+	],
+	tasks: [{
+		uid: "8d0c74f4",
+		type: "item",
+		items: [{
+			item: "aoa3:ambient_power_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "b710af75",
+		type: "item",
+		item: "aoa3:ambient_infusion_stone",
+		count: 15
+	}]
+}

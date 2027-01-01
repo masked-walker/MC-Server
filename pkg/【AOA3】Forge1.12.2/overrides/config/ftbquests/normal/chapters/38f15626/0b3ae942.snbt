@@ -1,0 +1,27 @@
+{
+	title: "古老的灯",
+	x: 4.0d,
+	y: 4.0d,
+	description: "找到原始祭坛",
+	text: [
+		"这个祭坛封存着原始五人众的力量。",
+		"无法控制的力量就应当被封存——真是可悲。"
+	],
+	dependencies: [
+		"f04600b0"
+	],
+	hide: true,
+	tasks: [{
+		uid: "42b5c528",
+		type: "observation",
+		icon: "aoa3:dustopian_lamp_off",
+		match_type: "block_id",
+		match: "aoa3:dustopian_lamp_off",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "8f47628f",
+		type: "xp",
+		xp: 100
+	}]
+}

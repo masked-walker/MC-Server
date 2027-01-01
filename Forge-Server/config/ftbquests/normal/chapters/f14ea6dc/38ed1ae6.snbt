@@ -1,0 +1,33 @@
+{
+	title: "自然之露",
+	x: -7.0d,
+	y: 2.5d,
+	description: "获得雨水收集器",
+	text: [
+		"放在露天的地方，雨天会自动收集过滤好的雨水。纯净健康无污染。",
+		"最多收集3瓶纯净水。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7c108c43",
+		type: "item",
+		items: [{
+			item: "toughasnails:rain_collector"
+		}]
+	}],
+	rewards: [{
+		uid: "7496f490",
+		type: "item",
+		item: "toughasnails:rain_collector",
+		count: 3
+	},
+	{
+		uid: "64643ac8",
+		type: "xp",
+		xp: 50
+	}]
+}

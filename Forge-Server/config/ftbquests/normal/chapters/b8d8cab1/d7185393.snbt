@@ -1,0 +1,26 @@
+{
+	title: "派对开始",
+	x: 7.0d,
+	y: -0.5d,
+	description: "获得彩花堆",
+	text: [
+		"每个小丑都渴望一个盛大的派对，尽情享乐，尽情雀跃。它们时刻准备着，就像它们都会随身携带者彩花堆，或是别的什么。"
+	],
+	dependencies: [
+		"03d2d949"
+	],
+	hide: true,
+	tasks: [{
+		uid: "167a37ef",
+		type: "item",
+		items: [{
+			item: "aoa3:confetti_pile"
+		}]
+	}],
+	rewards: [{
+		uid: "4a709e7b",
+		type: "item",
+		item: "aoa3:confetti_pile",
+		count: 8
+	}]
+}

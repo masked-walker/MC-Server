@@ -1,0 +1,26 @@
+{
+	x: 11.5d,
+	y: 9.0d,
+	dependencies: [
+		"8a6d80d1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1752b504",
+		type: "kill",
+		entity: "aoa3:zarg",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "f0e96882",
+		type: "item",
+		item: "aoa3:lunar_ingot",
+		count: 3
+	},
+	{
+		uid: "f05d3def",
+		type: "item",
+		item: "aoa3:twinklestone",
+		count: 6
+	}]
+}

@@ -1,0 +1,171 @@
+{
+	title: "名牌包包",
+	icon: "aoa3:smiley_upgrade_kit",
+	x: -3.0d,
+	y: 8.0d,
+	shape: "rsquare",
+	description: "获得所有的升级包",
+	text: [
+		"部分原版虚无不能获得的升级包可以在部分自然生成的结构中发现"
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "1ad842ec",
+		type: "item",
+		items: [{
+			item: "aoa3:light_upgrade_kit"
+		}]
+	},
+	{
+		uid: "667088a8",
+		type: "item",
+		items: [{
+			item: "aoa3:lunar_upgrade_kit"
+		}]
+	},
+	{
+		uid: "6cb6a352",
+		type: "item",
+		items: [{
+			item: "aoa3:nether_upgrade_kit"
+		}]
+	},
+	{
+		uid: "9d1db25d",
+		type: "item",
+		items: [{
+			item: "aoa3:precasian_upgrade_kit"
+		}]
+	},
+	{
+		uid: "da65491c",
+		type: "item",
+		items: [{
+			item: "aoa3:predator_upgrade_kit"
+		}]
+	},
+	{
+		uid: "359d0c6a",
+		type: "item",
+		items: [{
+			item: "aoa3:rocky_upgrade_kit"
+		}]
+	},
+	{
+		uid: "fff3e5fe",
+		type: "item",
+		items: [{
+			item: "aoa3:runic_upgrade_kit"
+		}]
+	},
+	{
+		uid: "ccb283db",
+		type: "item",
+		items: [{
+			item: "aoa3:seaside_upgrade_kit"
+		}]
+	},
+	{
+		uid: "51a44352",
+		type: "item",
+		items: [{
+			item: "aoa3:smiley_upgrade_kit"
+		}]
+	},
+	{
+		uid: "5162fbed",
+		type: "item",
+		items: [{
+			item: "aoa3:abyssal_upgrade_kit"
+		}]
+	},
+	{
+		uid: "29f2088f",
+		type: "item",
+		items: [{
+			item: "aoa3:ancient_upgrade_kit"
+		}]
+	},
+	{
+		uid: "1859c87f",
+		type: "item",
+		items: [{
+			item: "aoa3:apoco_upgrade_kit"
+		}]
+	},
+	{
+		uid: "561f6678",
+		type: "item",
+		items: [{
+			item: "aoa3:clown_upgrade_kit"
+		}]
+	},
+	{
+		uid: "6abc2810",
+		type: "item",
+		items: [{
+			item: "aoa3:darkly_upgrade_kit"
+		}]
+	},
+	{
+		uid: "d79372c8",
+		type: "item",
+		items: [{
+			item: "aoa3:floro_upgrade_kit"
+		}]
+	},
+	{
+		uid: "9cf663df",
+		type: "item",
+		items: [{
+			item: "aoa3:golden_upgrade_kit"
+		}]
+	},
+	{
+		uid: "1e7e4c2f",
+		type: "item",
+		items: [{
+			item: "aoa3:haunted_upgrade_kit"
+		}]
+	},
+	{
+		uid: "5a4b33f1",
+		type: "item",
+		items: [{
+			item: "aoa3:lelyetian_upgrade_kit"
+		}]
+	},
+	{
+		uid: "714fe4d7",
+		type: "item",
+		items: [{
+			item: "aoa3:weapon_parts"
+		}]
+	}],
+	rewards: [{
+		uid: "a497ee01",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 55
+	},
+	{
+		uid: "157621ce",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	},
+	{
+		uid: "8a8d31a3",
+		type: "xp",
+		xp: 100
+	}]
+}

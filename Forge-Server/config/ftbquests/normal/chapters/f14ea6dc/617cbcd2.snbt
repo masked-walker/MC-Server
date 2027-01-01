@@ -1,0 +1,30 @@
+{
+	title: "天冷了，穿件衣服吧",
+	x: 8.0d,
+	y: 5.5d,
+	description: "制作盔甲组装台",
+	text: [
+		"世界很危险，一套好的盔甲能给你很好的保护，以及心理安慰。"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "20dcf5aa",
+		type: "item",
+		items: [{
+			item: "conarm:armorstation"
+		}]
+	}],
+	rewards: [{
+		uid: "c9688e81",
+		type: "item",
+		item: "conarm:book"
+	},
+	{
+		uid: "f9f27877",
+		type: "xp",
+		xp: 6
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	title: "恶灵退散",
+	x: 3.5d,
+	y: -6.5d,
+	description: "获得尖叫之盾",
+	text: [
+		"在美丽的梦境，也会有梦魇的存在。",
+		"噩梦城堡坐落于秘境的地表，亡灵、巫师、幻影，构造了这场别开生面的梦境。",
+		"击溃不死的巨怪，取得尖叫之盾，抵御女妖的恫吓。"
+	],
+	dependencies: [
+		"435cd90a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "df6c8d37",
+		type: "item",
+		items: [{
+			item: "aoa3:scream_shield"
+		}]
+	}],
+	rewards: [{
+		uid: "4a453f8d",
+		type: "item",
+		item: "minecraft:milk_bucket"
+	}]
+}

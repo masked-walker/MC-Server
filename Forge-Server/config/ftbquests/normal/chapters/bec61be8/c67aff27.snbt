@@ -1,0 +1,120 @@
+{
+	title: "征服 众神的意志",
+	x: -5.5d,
+	y: 0.0d,
+	shape: "gear",
+	description: "战胜众神的护卫，获取众神的战利品。",
+	text: [
+		""
+	],
+	dependencies: [
+		"287ca2ec",
+		"0516dec0",
+		"c12ab44d",
+		"96109bb7"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "6325474e",
+		type: "item",
+		title: "塞里安的挑战者",
+		items: [{
+			item: "aoa3:selyan_scythe"
+		},
+		{
+			id: "aoa3:selyan_stickler",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "1529a12a",
+		type: "item",
+		title: "埃瑞本的挑战者",
+		items: [{
+			item: "aoa3:erebon_scythe"
+		},
+		{
+			id: "aoa3:erebon_stickler",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f05dbc6c",
+		type: "item",
+		title: "卢克森的挑战者",
+		items: [{
+			item: "aoa3:luxon_scythe"
+		},
+		{
+			id: "aoa3:luxon_stickler",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ae01cd0b",
+		type: "item",
+		title: "普洛顿的挑战者",
+		items: [{
+			item: "aoa3:pluton_scythe"
+		},
+		{
+			id: "aoa3:pluton_stickler",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1947fcdc",
+		type: "item",
+		item: "minecraft:golden_apple 1 1",
+		count: 4
+	},
+	{
+		uid: "2fdda233",
+		type: "item",
+		item: "aoa3:magic_repair_dust",
+		count: 12
+	},
+	{
+		uid: "2cf61110",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 4
+	},
+	{
+		uid: "3239d6cb",
+		type: "xp",
+		xp: 85
+	},
+	{
+		uid: "4a89b24c",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

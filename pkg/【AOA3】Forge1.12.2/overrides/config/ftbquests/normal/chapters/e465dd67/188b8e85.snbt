@@ -1,0 +1,26 @@
+{
+	x: 7.0d,
+	y: -1.5d,
+	text: [
+		"最高级的注魔石，从盛开的光中获取。",
+		"这种光会生成在秘境，要求冒险者至少达到81级注魔等级才能从中获取资源。"
+	],
+	dependencies: [
+		"435cd90a",
+		"9cfcda97"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4451bd21",
+		type: "item",
+		items: [{
+			item: "aoa3:blooming_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "56d0b307",
+		type: "item",
+		item: "aoa3:blooming_infusion_stone",
+		count: 10
+	}]
+}

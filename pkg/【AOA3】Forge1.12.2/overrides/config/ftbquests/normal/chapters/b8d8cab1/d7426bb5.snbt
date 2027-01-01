@@ -1,0 +1,28 @@
+{
+	title: "能量之铭刻",
+	x: -3.5d,
+	y: 6.5d,
+	description: "找到能量符文祭台，并注视其符文宝珠。",
+	text: [
+		"长期处于电磁环境之下的黄金，就连其蕴含的电磁能量也被凝聚到了符文宝珠之中。",
+		"放置符文祭坛于此，能量符文宝珠将为符文铭刻以能量。"
+	],
+	dependencies: [
+		"59a5b2d2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6f3faf22",
+		type: "observation",
+		icon: "aoa3:rune_post_energy",
+		match_type: "block_id",
+		match: "aoa3:rune_post_energy",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "862f3f33",
+		type: "item",
+		item: "aoa3:runium_chunk",
+		count: 4
+	}]
+}

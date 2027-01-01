@@ -1,0 +1,52 @@
+{
+	title: "达芬奇的移动小窝",
+	x: -6.0d,
+	y: 10.5d,
+	description: "获得船舵",
+	text: [
+		"想不想拥有一个随意移动的基地呢？我这里有一套方案或许可以帮到你。",
+		"首先，做一个船舵，之后在空中搞出来你的基地骨架。然后把船舵放上去，保持一个开阔的视野（可以用全透明的焦黑玻璃做窗玻璃）。然后组装，然后你就发现需要气球（",
+		"嗷，没气球你怎么飞得起来嘛。就和飞屋环游记那样，你需要足够的气球才能让你的小窝飞起来。",
+		"有了足够的气球后，你就可以把你想要的设备盖到飞船上，什么冶炼炉传送门都没问题！唯一的例外是农田，你需要在起飞前把农田收起来。",
+		"不过，你的飞屋的规模不要太大，不然可能会有申必bug"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	tasks: [{
+		uid: "734ca81e",
+		type: "item",
+		items: [{
+			item: "davincisvessels:marker"
+		}]
+	},
+	{
+		uid: "e1dcabde",
+		type: "item",
+		items: [{
+			item: "davincisvessels:seat"
+		}]
+	},
+	{
+		uid: "29723148",
+		type: "item",
+		items: [{
+			item: "davincisvessels:securedbed"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2a5947b3",
+		type: "item",
+		title: "先送你一点玩玩",
+		item: "davincisvessels:balloon",
+		count: 16
+	},
+	{
+		uid: "0d5a0f3e",
+		type: "xp",
+		xp: 100
+	}]
+}

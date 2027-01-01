@@ -1,0 +1,27 @@
+{
+	title: "天堂的脉搏",
+	x: 3.0d,
+	y: 4.5d,
+	description: "获得天界轰炸者之心",
+	text: [
+		"天堂里的多数生物怀揣着天界轰炸者的心脏，这并非什么怪事。",
+		"长久以来，无数的天界轰炸者在此生生死死，落于大陆的残骸便被这里的生物收集并藏于身。所以获得它们的心脏并不是难事。"
+	],
+	dependencies: [
+		"436f5b8b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6a10a8a9",
+		type: "item",
+		items: [{
+			item: "aoa3:voliant_heart"
+		}]
+	}],
+	rewards: [{
+		uid: "4ea9a58c",
+		type: "item",
+		item: "aoa3:haven_tokens",
+		count: 32
+	}]
+}

@@ -1,0 +1,28 @@
+3{
+  "name": "levelup:scout",
+  "bonus": "levelup:combat_bonus",
+  "localized_name": "侦察兵",
+  "description": "战斗中保持高机动",
+  "skills": [
+    {
+      "name": "levelup:stealth",
+      "level": 1
+    },
+    {
+      "name": "levelup:sprintspeed",
+      "level": 5
+    },
+    {
+      "name": "levelup:fallprotect",
+      "level": 2
+    }
+	{
+      "name": "levelup:bowdraw",
+      "level": 1
+    },
+	{
+      "name": "levelup:sworddamage",
+      "level": 1
+    }
+  ]
+}

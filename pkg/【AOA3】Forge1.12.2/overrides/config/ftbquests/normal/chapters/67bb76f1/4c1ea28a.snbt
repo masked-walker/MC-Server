@@ -1,0 +1,37 @@
+{
+	x: 7.0d,
+	y: 3.0d,
+	dependencies: [
+		"6cd96c14"
+	],
+	hide: true,
+	tasks: [{
+		uid: "39704d69",
+		type: "kill",
+		entity: "aoa3:mushroom_spider",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "bc6884d4",
+		type: "item",
+		item: "minecraft:red_mushroom",
+		count: 3
+	},
+	{
+		uid: "00f5846e",
+		type: "item",
+		item: "minecraft:brown_mushroom",
+		count: 3
+	},
+	{
+		uid: "0dbf8bb1",
+		type: "item",
+		item: "minecraft:web"
+	},
+	{
+		uid: "bcffa84f",
+		type: "item",
+		item: "aoa3:chitin",
+		count: 3
+	}]
+}

@@ -1,0 +1,61 @@
+{
+	title: "古老的故事",
+	x: -1.0d,
+	y: -8.5d,
+	description: "获得危险套装",
+	text: [
+		"蠕变的住民在看到空白纯宝石时，都会说自己想起了什么，但又怎么都想不起来。",
+		"旅者啊！他们缺失的那部分记忆或许对你有用，你应该想法让他们记起那些事。"
+	],
+	dependencies: [
+		"ec876d31"
+	],
+	hide: true,
+	tasks: [{
+		uid: "d0369a3e",
+		type: "item",
+		items: [{
+			item: "aoa3:hazmat_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "58abaa02",
+		type: "item",
+		items: [{
+			item: "aoa3:hazmat_chestplate"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "49038c8d",
+		type: "item",
+		items: [{
+			item: "aoa3:hazmat_legs"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "9bd82d89",
+		type: "item",
+		items: [{
+			item: "aoa3:hazmat_boots"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cf7a6cf7",
+		type: "xp",
+		xp: 100
+	},
+	{
+		uid: "7909fca4",
+		type: "item",
+		item: "aoa3:torn_cloth",
+		count: 16
+	}]
+}

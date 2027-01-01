@@ -1,0 +1,27 @@
+{
+	title: "百万吨",
+	x: 2.5d,
+	y: 1.5d,
+	description: "获得沉重巨石",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"2ddf0d58"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6ef08cec",
+		type: "item",
+		items: [{
+			item: "aoa3:heavy_boulder"
+		}]
+	}],
+	rewards: [{
+		uid: "95877755",
+		type: "item",
+		item: "aoa3:heavy_boulder",
+		count: 2
+	}]
+}

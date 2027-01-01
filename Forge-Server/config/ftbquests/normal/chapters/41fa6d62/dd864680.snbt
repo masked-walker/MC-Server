@@ -1,0 +1,88 @@
+{
+	title: "各种各样的充电器！",
+	icon: "aoa3:raw_charger_shank",
+	x: 6.5d,
+	y: -3.5d,
+	shape: "rsquare",
+	description: "烦人的家伙都去死吧",
+	text: [
+		"这些恼人的袭击者总是让人不爽。得让它们知道我们的厉害！",
+		"§7§o至于为什么我管它们叫充电器……如果你懂英文的话，相信你能弄明白"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"79e7f54a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c7856a70",
+		type: "kill",
+		entity: "aoa3:charger",
+		value: 1L
+	},
+	{
+		uid: "0243965f",
+		type: "kill",
+		entity: "aoa3:desert_charger",
+		value: 1L
+	},
+	{
+		uid: "03285245",
+		type: "kill",
+		entity: "aoa3:hill_charger",
+		value: 1L
+	},
+	{
+		uid: "6891b100",
+		type: "kill",
+		entity: "aoa3:sea_charger",
+		value: 1L
+	},
+	{
+		uid: "78b69720",
+		type: "kill",
+		entity: "aoa3:snow_charger",
+		value: 1L
+	},
+	{
+		uid: "44340889",
+		type: "kill",
+		entity: "aoa3:swamp_charger",
+		value: 1L
+	},
+	{
+		uid: "47588006",
+		type: "kill",
+		entity: "aoa3:king_charger",
+		value: 1L
+	},
+	{
+		uid: "7c84261d",
+		type: "kill",
+		entity: "aoa3:void_charger",
+		value: 1L
+	},
+	{
+		uid: "b86cc091",
+		type: "kill",
+		entity: "aoa3:ghostly_charger",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "a9adf7b4",
+		type: "item",
+		item: "minecraft:diamond",
+		count: 24
+	},
+	{
+		uid: "1cdf76a2",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 16
+	},
+	{
+		uid: "2598e61d",
+		type: "xp",
+		xp: 100
+	}]
+}

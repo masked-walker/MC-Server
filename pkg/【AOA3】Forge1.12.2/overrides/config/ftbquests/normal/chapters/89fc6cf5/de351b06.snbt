@@ -1,0 +1,44 @@
+{
+	title: "饥者歌其食 EX",
+	icon: "minecraft:rabbit_stew",
+	x: 0.0d,
+	y: 8.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"0cadfcec"
+	],
+	tasks: [{
+		uid: "ac5e2c86",
+		type: "item",
+		items: [{
+			item: "aoa3:fiery_chops"
+		}],
+		count: 12L,
+		consume_items: true
+	},
+	{
+		uid: "5148b24e",
+		type: "item",
+		items: [{
+			item: "aoa3:hot_rod"
+		}],
+		count: 12L,
+		consume_items: true
+	},
+	{
+		uid: "d0731541",
+		type: "item",
+		items: [{
+			item: "minecraft:rabbit_stew"
+		}]
+	}],
+	rewards: [{
+		uid: "a7957306",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	}]
+}

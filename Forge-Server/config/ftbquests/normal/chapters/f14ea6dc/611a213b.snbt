@@ -1,0 +1,30 @@
+{
+	title: "尘归尘，土归土",
+	x: -13.0d,
+	y: 4.5d,
+	description: "获得崩解牌",
+	text: [
+		"你可能会在各个遗迹处找到一些稀奇古怪的饰品。你可以将其中你不想要的饰品转化为光淤泥。",
+		"光淤泥可以用来合成一些你想要的饰品。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1c7a3b20",
+		type: "item",
+		items: [{
+			item: "bountifulbaubles:disintegrationtablet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1abb5380",
+		type: "item",
+		item: "bountifulbaubles:spectralsilt",
+		count: 8
+	}]
+}

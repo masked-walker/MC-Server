@@ -1,0 +1,24 @@
+{
+	x: 2.5d,
+	y: 9.0d,
+	dependencies: [
+		"aed141e3"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2ac5fc70",
+		type: "kill",
+		entity: "aoa3:pod_plant",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "57818e7e",
+		type: "loot",
+		table: 1
+	},
+	{
+		uid: "25ef1577",
+		type: "xp",
+		xp: 268
+	}]
+}

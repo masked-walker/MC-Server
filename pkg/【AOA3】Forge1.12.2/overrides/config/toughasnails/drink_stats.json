@@ -1,0 +1,56 @@
+[
+  {
+    "item": {
+      "name": "minecraft:milk_bucket",
+      "metadata": 0
+    },
+    "thirst": 6,
+    "hydration": 0.7,
+    "poisonChance": 0.0
+  },
+  {
+    "item": {
+      "name": "aoa3:tea",
+      "metadata": 0
+    },
+    "thirst": 8,
+    "hydration": 0.7,
+    "poisonChance": 0.0
+  },
+  {
+    "item": {
+      "name": "aoa3:natural_tea",
+      "metadata": 0
+    },
+    "thirst": 10,
+    "hydration": 0.7,
+    "poisonChance": 0.0
+  },
+  {
+    "item": {
+      "name": "aoa3:fungal_tea",
+      "metadata": 0
+    },
+    "thirst": 12,
+    "hydration": 0.7,
+    "poisonChance": 0.0
+  },
+  {
+    "item": {
+      "name": "aoa3:lunarade",
+      "metadata": 0
+    },
+    "thirst": 12,
+    "hydration": 0.7,
+    "poisonChance": 0.0
+  },
+  {
+    "item": {
+      "name": "aoa3:eye_candy",
+      "metadata": 0
+    },
+    "thirst": 4,
+    "hydration": 0.7,
+    "poisonChance": 0.3
+  }
+]

@@ -1,0 +1,64 @@
+{
+	title: "水能龙蜥",
+	icon: "aoa3:ornate_hydrolisk_statue",
+	x: -6.0d,
+	y: -4.0d,
+	shape: "octagon",
+	text: [
+		"珊瑚石的材质与水能龙蜥的外壳材质十分相似，用它来搭建水能龙蜥的雕像简直完美。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3f8c1903",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_hydrolisk_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "14aef299",
+		type: "item",
+		items: [{
+			item: "aoa3:coral_stone"
+		}],
+		count: 16L,
+		consume_items: true
+	},
+	{
+		uid: "bbe5cd9b",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "f2d80035",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 12"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "fb96e4e1",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "e5947712",
+		type: "item",
+		item: "aoa3:ornate_hydrolisk_statue"
+	}]
+}

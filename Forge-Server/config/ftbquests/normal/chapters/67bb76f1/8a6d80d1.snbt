@@ -1,0 +1,20 @@
+{
+	title: "狩猎等级Lv.75 Lv.76",
+	icon: "aoa3:amethyst_sword",
+	x: 11.0d,
+	y: 7.5d,
+	shape: "gear",
+	text: [
+		""
+	],
+	dependencies: [
+		"0161293f"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8d347aa8",
+		type: "kill",
+		entity: "aoa3:zorp",
+		value: 1L
+	}]
+}

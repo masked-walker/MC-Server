@@ -1,0 +1,40 @@
+{
+	title: "凝合之骨",
+	x: 2.0d,
+	y: 6.0d,
+	description: "它吸收了什么？",
+	text: [
+		"我向扎尔村民询问此物，但它们似乎都对此物敬而远之。",
+		"直到我转向那个小孩……哦，天哪，我做了什么？"
+	],
+	dependencies: [
+		"c0503379",
+		"810c9f3a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ba681e1d",
+		type: "item",
+		items: [{
+			id: "aoa3:fleshy_bones",
+			tag: {
+				alien_orb: 1b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "2befb5a0",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

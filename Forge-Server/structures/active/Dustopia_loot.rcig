@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "inventoryGeneratorID": "Dustopia_loot",
+  "items": [
+    {
+      "weight": 1.5121370553970337,
+      "min": 2,
+      "max": 8,
+      "item": {
+        "id": "aoa3:dustopia_tokens",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0,
+      "min": 2,
+      "max": 4,
+      "item": {
+        "id": "aoa3:darkly_powder",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.25986868143081665,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "aoa3:darkly_upgrade_kit",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0,
+      "min": 1,
+      "max": 6,
+      "item": {
+        "id": "futuremc:dye",
+        "damage": 3,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.39763605594635,
+      "min": 1,
+      "max": 6,
+      "item": {
+        "id": "contenttweaker:sparklite_ore",
+        "damage": 0,
+        "count": 1
+      }
+    }
+  ],
+  "dependencyExpression": ""
+}

@@ -1,0 +1,40 @@
+{
+	title: "古老但有效",
+	x: 5.5d,
+	y: 5.5d,
+	description: "获得晾干架",
+	text: [
+		"肉干真是个不错的食物，便于携带，不易腐坏",
+		"当然你也可以晾点别的东西。"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ba93a6ed",
+		type: "item",
+		items: [{
+			id: "tconstruct:rack",
+			Damage: 1s,
+			tag: {
+				textureBlock: {
+					id: "minecraft:wooden_slab",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "a8cf2f63",
+		type: "item",
+		item: "minecraft:rotten_flesh",
+		count: 8
+	},
+	{
+		uid: "a95a874a",
+		type: "xp",
+		xp: 10
+	}]
+}

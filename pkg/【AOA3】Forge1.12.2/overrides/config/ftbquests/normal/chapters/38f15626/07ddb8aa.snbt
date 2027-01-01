@@ -1,0 +1,36 @@
+{
+	title: "诡之格瑞克",
+	icon: "aoa3:greckon_bricks",
+	x: 6.0d,
+	y: -1.0d,
+	shape: "hexagon",
+	description: "诡异，阴森，刺耳的嘶叫回荡在深邃的幽谷。",
+	text: [
+		""
+	],
+	dependencies: [
+		"428304f1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "662af0eb",
+		type: "dimension",
+		dim: 810
+	}],
+	rewards: [{
+		uid: "74a8de81",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"这里的一切的样貌就是如此诡异，恐惧是这里的常态，阴森是这里的颜色。\\n\\n来自深渊的恐惧层层递进，来自你心目中的一切恐惧都汇聚于此。\\n\\n这里汇聚着尘世间所有人的噩梦，是一切恶性情绪的焦点。\"}",
+					"{\"text\":\"因此，在此地幻化出了人们最害怕的一切。\\n\\n恐惧，幻象，笼罩着这片大地。需要有人掀开这层帷幕了，旅者。\"}"
+				],
+				author: "Unknown",
+				title: "诡之格瑞克"
+			}
+		}
+	}]
+}

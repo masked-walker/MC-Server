@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.64 Lv.66",
+	icon: "aoa3:jade_sword",
+	x: 5.0d,
+	y: 7.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"aed141e3"
+	],
+	hide: true,
+	tasks: [{
+		uid: "47e012c5",
+		type: "kill",
+		entity: "aoa3:spectral_wizard",
+		value: 1L
+	}]
+}

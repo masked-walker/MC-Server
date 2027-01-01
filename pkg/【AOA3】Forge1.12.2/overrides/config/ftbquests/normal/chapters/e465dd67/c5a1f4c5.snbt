@@ -1,0 +1,26 @@
+{
+	x: -5.0d,
+	y: -1.5d,
+	text: [
+		"较低级的注魔石，从闪烁的光中获取。",
+		"这种光会生成在符境，要求冒险者至少达到10级注魔等级才能从中获取资源。"
+	],
+	dependencies: [
+		"64917d90",
+		"9cfcda97"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fce61e35",
+		type: "item",
+		items: [{
+			item: "aoa3:gleaming_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "ec0eee41",
+		type: "item",
+		item: "aoa3:gleaming_infusion_stone",
+		count: 10
+	}]
+}

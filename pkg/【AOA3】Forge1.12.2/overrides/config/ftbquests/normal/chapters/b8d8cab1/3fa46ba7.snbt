@@ -1,0 +1,30 @@
+{
+	title: "两级反转",
+	x: 6.0d,
+	y: -6.5d,
+	description: "获得扭曲制品",
+	text: [
+		"旅者，不知你对虚空如何认知？深邃无底，空洞无光，无垠的虚空呼唤着死亡。",
+		"扭曲制品颠覆这虚空与天空，扭曲空间，撕开一条奇妙的时空裂隙，将落入虚空的你拉回现实。",
+		"一切，还有希望挽回。"
+	],
+	dependencies: [
+		"8bf30f28"
+	],
+	hide: true,
+	tasks: [{
+		uid: "bb43d05a",
+		type: "item",
+		items: [{
+			item: "aoa3:distorting_artifact"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9295c74a",
+		type: "item",
+		item: "aoa3:void_scales",
+		count: 4
+	}]
+}

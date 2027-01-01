@@ -1,0 +1,27 @@
+{
+	title: "圣之尘",
+	x: -7.0d,
+	y: -4.0d,
+	description: "获得白色浸染剂",
+	text: [
+		"圣光浸染之下，这个世界的所有物体都被蒙上了淡淡的辉光。",
+		"圣光最终聚集凝结，形成了这些轻飘飘的纯白色尘埃。"
+	],
+	dependencies: [
+		"b2ad2f8e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "413f4ec1",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}]
+	}],
+	rewards: [{
+		uid: "ae0b3724",
+		type: "item",
+		item: "aoa3:whitewashing_solution",
+		count: 4
+	}]
+}

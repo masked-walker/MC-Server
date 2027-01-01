@@ -1,0 +1,26 @@
+{
+	title: "蠕变之日",
+	x: -9.5d,
+	y: -3.0d,
+	dependencies: [
+		"d313244c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "84387e68",
+		type: "kill",
+		entity: "aoa3:host",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "8ff348ac",
+		type: "item",
+		item: "minecraft:gunpowder",
+		count: 3
+	},
+	{
+		uid: "a555c9ea",
+		type: "xp",
+		xp: 32
+	}]
+}

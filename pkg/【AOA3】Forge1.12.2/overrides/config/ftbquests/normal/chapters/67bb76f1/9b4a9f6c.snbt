@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.83 Lv.84 Lv.86",
+	icon: "aoa3:sapphire_sword",
+	x: 17.0d,
+	y: 6.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"51ee124d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "85517355",
+		type: "kill",
+		entity: "aoa3:merkyre",
+		value: 1L
+	}]
+}

@@ -1,0 +1,41 @@
+{
+	title: "狩猎等级Lv.9",
+	icon: "minecraft:wooden_sword",
+	x: -3.0d,
+	y: -4.5d,
+	dependencies: [
+		"37bcd00c"
+	],
+	hide: true,
+	or_tasks: true,
+	tasks: [{
+		uid: "2cdd03bf",
+		type: "kill",
+		entity: "aoa3:ice_giant",
+		value: 1L
+	},
+	{
+		uid: "de6ad199",
+		type: "kill",
+		entity: "aoa3:leafy_giant",
+		value: 1L
+	},
+	{
+		uid: "df28bbd8",
+		type: "kill",
+		entity: "aoa3:sand_giant",
+		value: 1L
+	},
+	{
+		uid: "3cc96676",
+		type: "kill",
+		entity: "aoa3:stone_giant",
+		value: 1L
+	},
+	{
+		uid: "fb3b3578",
+		type: "kill",
+		entity: "aoa3:wood_giant",
+		value: 1L
+	}]
+}

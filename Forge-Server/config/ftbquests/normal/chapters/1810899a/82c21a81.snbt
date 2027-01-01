@@ -1,0 +1,58 @@
+{
+	title: "虐杀者",
+	icon: "aoa3:ornate_klobber_statue",
+	x: -6.0d,
+	y: -2.0d,
+	shape: "octagon",
+	text: [
+		"我将远古套装的四份拆开，分别渲染不同关卡的守护者。",
+		"他们随身携带的令牌能让雕像更加活灵活现。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3ec910bb",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_klobber_statue"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "5cb7cf13",
+		type: "item",
+		items: [{
+			item: "aoa3:archaic_helmet"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b0481ee7",
+		type: "item",
+		items: [{
+			item: "aoa3:dungeon_tokens"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "fe526827",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "2c9aabc3",
+		type: "item",
+		item: "aoa3:ornate_klobber_statue"
+	}]
+}

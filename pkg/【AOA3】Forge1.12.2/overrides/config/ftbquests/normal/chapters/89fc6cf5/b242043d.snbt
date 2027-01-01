@@ -1,0 +1,35 @@
+{
+	title: "怪物猎人 II",
+	icon: "minecraft:stone_sword",
+	x: -1.0d,
+	y: 3.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"920f0c87"
+	],
+	tasks: [{
+		uid: "ed4d35ce",
+		type: "item",
+		items: [{
+			item: "minecraft:gunpowder"
+		}],
+		count: 16L
+	},
+	{
+		uid: "f2d3f78a",
+		type: "item",
+		items: [{
+			item: "minecraft:spider_eye"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "b42c33dd",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 8
+	}]
+}

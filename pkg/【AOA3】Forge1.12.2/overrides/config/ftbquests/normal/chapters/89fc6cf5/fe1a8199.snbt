@@ -1,0 +1,66 @@
+{
+	title: "清道夫 IV",
+	icon: "aoa3:sapphire_sword",
+	x: 3.0d,
+	y: 7.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"54768ef0"
+	],
+	tasks: [{
+		uid: "abf70896",
+		type: "item",
+		items: [{
+			item: "aoa3:ice_crystal"
+		}],
+		count: 6L
+	},
+	{
+		uid: "52eeda7e",
+		type: "item",
+		items: [{
+			item: "aoa3:sticky_slime"
+		}],
+		count: 6L
+	},
+	{
+		uid: "e605dbd1",
+		type: "item",
+		items: [{
+			item: "aoa3:torn_cloth"
+		}],
+		count: 12L
+	},
+	{
+		uid: "14ff64d4",
+		type: "item",
+		items: [{
+			item: "aoa3:copper_coin"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "c93f2154",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	},
+	{
+		uid: "83204a22",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

@@ -1,0 +1,32 @@
+{
+	title: "点亮，重生……",
+	x: 2.5d,
+	y: 1.5d,
+	description: "找到原始祭坛，并注视异位灯",
+	text: [
+		"这些灯有着奇怪的特性——",
+		"将这世上至黑的暗黑粉末涂抹在这灯上反而能使其散发光芒。",
+		"但进行这些操作之前，请务必确保你自己做好了完全的准备——所有八盏灯都别点亮的时刻也会是原始五人众的力量解封的时刻。",
+		"此时再尝试触碰祭坛，就能唤醒他们。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"0b3ae942",
+		"07d02d6f"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0747256d",
+		type: "observation",
+		icon: "aoa3:dustopian_lamp",
+		match_type: "block_id",
+		match: "aoa3:dustopian_lamp",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "a553c4ea",
+		type: "item",
+		item: "aoa3:darkly_powder",
+		count: 16
+	}]
+}

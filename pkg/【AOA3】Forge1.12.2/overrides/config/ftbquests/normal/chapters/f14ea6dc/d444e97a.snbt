@@ -1,0 +1,32 @@
+{
+	title: "考古学家",
+	x: 5.0d,
+	y: -1.0d,
+	description: "获得燧石",
+	text: [
+		"要说有什么东西够硬又够软，大概就是燧石了。",
+		"去刨刨砂砾吧，没什么丢人的。"
+	],
+	dependencies: [
+		"d04a2c75"
+	],
+	hide: true,
+	tasks: [{
+		uid: "da3c22fb",
+		type: "item",
+		items: [{
+			item: "minecraft:flint"
+		}]
+	}],
+	rewards: [{
+		uid: "91458407",
+		type: "item",
+		item: "minecraft:flint",
+		count: 8
+	},
+	{
+		uid: "d628ffca",
+		type: "xp",
+		xp: 10
+	}]
+}

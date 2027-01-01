@@ -1,0 +1,31 @@
+{
+	title: "为啥我这么怕热怕冷？",
+	icon: "toughasnails:ice_cube",
+	x: -0.5d,
+	y: -5.5d,
+	description: "更科学了，不是吗？",
+	text: [
+		"我们要做意志坚定的冒险家！面对严寒和酷暑，我们要想办法克服。",
+		"在温度极端的区域和季节要注意保持温度适宜。§b泡在水里会更凉爽，跑动起来会更温暖。§r",
+		"除此之外，自然还有很多手段，比如能够保暖或者保持凉爽的盔甲，旋管等等。",
+		"总有办法的，我的朋友。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "4e5449ea",
+		type: "checkmark"
+	}],
+	rewards: [{
+		uid: "ac2a0f9d",
+		type: "item",
+		item: "minecraft:ice"
+	},
+	{
+		uid: "7d8488fe",
+		type: "item",
+		item: "minecraft:lava_bucket"
+	}]
+}

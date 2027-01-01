@@ -1,0 +1,48 @@
+{
+	title: "这石头还挺好看",
+	x: 0.0d,
+	y: 0.5d,
+	description: "这些石头上刻着晦涩难懂的符号",
+	text: [
+		"从各种传统遗迹的箱子里翻一翻，应该会找到那个人说的雕符石。",
+		"据说还有谁会卖这种东西，你四处打听打听吧。"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "8e3dca65",
+		type: "item",
+		items: [{
+			item: "aoa3:carved_rune_direction"
+		}]
+	},
+	{
+		uid: "db791f2f",
+		type: "item",
+		items: [{
+			item: "aoa3:carved_rune_reality"
+		}]
+	},
+	{
+		uid: "66ec3ce1",
+		type: "item",
+		items: [{
+			item: "aoa3:carved_rune_space"
+		}]
+	},
+	{
+		uid: "9537d9f0",
+		type: "item",
+		items: [{
+			item: "aoa3:carved_rune_travel"
+		}]
+	}],
+	rewards: [{
+		uid: "9b948a81",
+		type: "item",
+		item: "aoa3:silver_coin"
+	}]
+}

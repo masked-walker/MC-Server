@@ -1,0 +1,27 @@
+{
+	title: "天空的水晶",
+	x: 6.5d,
+	y: 6.5d,
+	description: "获得微晶",
+	text: [
+		"天堂破碎的地块中，可以发掘出这样的一种水晶。",
+		"淡淡的黄色，隐约还能看见里面流淌的圣光。"
+	],
+	dependencies: [
+		"436f5b8b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "10bf9a74",
+		type: "item",
+		items: [{
+			item: "aoa3:crystallite"
+		}]
+	}],
+	rewards: [{
+		uid: "dd001cef",
+		type: "item",
+		item: "aoa3:crystallite",
+		count: 3
+	}]
+}

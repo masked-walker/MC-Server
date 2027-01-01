@@ -1,0 +1,58 @@
+{
+	title: "搬运工",
+	x: -5.0d,
+	y: 8.5d,
+	description: "获得任意一种搬箱器",
+	text: [
+		"这个东西让你在需要搬家的时候省下不少麻烦。右键箱子可以将整个箱子连带里面的物品放在你身上。",
+		"再次右键可以放在地上。",
+		"可以用来搬运原版刷怪笼。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "bf91dce7",
+		type: "item",
+		title: "搬箱器",
+		icon: {
+			id: "chesttransporter:chesttransporter_iron",
+			tag: {}
+		},
+		items: [{
+			id: "chesttransporter:chesttransporter_iron",
+			tag: {}
+		},
+		{
+			id: "chesttransporter:chesttransporter",
+			tag: {}
+		},
+		{
+			id: "chesttransporter:chesttransporter_gold",
+			tag: {}
+		},
+		{
+			id: "chesttransporter:chesttransporter_diamond",
+			tag: {}
+		},
+		{
+			id: "chesttransporter:chesttransporter_obsidian",
+			tag: {}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8088d1be",
+		type: "item",
+		item: "minecraft:chest",
+		count: 8
+	},
+	{
+		uid: "910371ef",
+		type: "xp",
+		xp: 30
+	}]
+}

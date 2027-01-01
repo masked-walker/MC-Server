@@ -1,0 +1,37 @@
+{
+	title: "地脉的遗馈 IX",
+	icon: "aoa3:gemcracker",
+	x: 9.0d,
+	y: -3.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"ce546a89"
+	],
+	tasks: [{
+		uid: "87c7ab18",
+		type: "item",
+		items: [{
+			item: "aoa3:crystallite"
+		}],
+		count: 48L,
+		consume_items: true
+	},
+	{
+		uid: "681b8bbd",
+		type: "item",
+		items: [{
+			item: "aoa3:bloodstone"
+		}],
+		count: 48L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "d8ab09b0",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	}]
+}

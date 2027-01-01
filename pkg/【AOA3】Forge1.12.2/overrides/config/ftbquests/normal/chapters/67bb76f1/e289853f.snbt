@@ -1,0 +1,20 @@
+{
+	x: -4.5d,
+	y: -6.0d,
+	dependencies: [
+		"37bcd00c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "cd4b06f6",
+		type: "kill",
+		entity: "aoa3:reaper_twins",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "20516ba9",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 3
+	}]
+}

@@ -1,0 +1,94 @@
+{
+	title: "这都啥玩意儿啊都？能吃不？",
+	x: 5.5d,
+	y: 7.5d,
+	shape: "rsquare",
+	description: "获得五种凝液滴",
+	text: [
+		"当你发现晾干架虽然不能晾衣服§m（其实可以）§r，但还是能晾干一些奇妙的东西。",
+		"这些黏糊糊的凝胶状的一坨东西晾干以后，仿佛有了什么不得了的作用。"
+	],
+	dependencies: [
+		"db579b10"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0e11d160",
+		type: "item",
+		items: [{
+			item: "tconstruct:edible 1 30"
+		}]
+	},
+	{
+		uid: "c2e00227",
+		type: "item",
+		items: [{
+			item: "tconstruct:edible 1 31"
+		}]
+	},
+	{
+		uid: "babd64a0",
+		type: "item",
+		items: [{
+			item: "tconstruct:edible 1 32"
+		}]
+	},
+	{
+		uid: "3fcfd739",
+		type: "item",
+		items: [{
+			item: "tconstruct:edible 1 34"
+		}]
+	},
+	{
+		uid: "3b425818",
+		type: "item",
+		items: [{
+			item: "tconstruct:edible 1 33"
+		}]
+	}],
+	rewards: [{
+		uid: "37958f39",
+		type: "item",
+		item: "tconstruct:materials 1 9",
+		count: 2
+	},
+	{
+		uid: "11684393",
+		type: "item",
+		item: "tconstruct:materials 1 10",
+		count: 2
+	},
+	{
+		uid: "62a5e46e",
+		type: "item",
+		item: "tconstruct:materials 1 11",
+		count: 2
+	},
+	{
+		uid: "a516024e",
+		type: "item",
+		item: "tconstruct:ingots 1 3",
+		count: 2
+	},
+	{
+		uid: "7111e379",
+		type: "xp",
+		xp: 50
+	},
+	{
+		uid: "73e0c26a",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

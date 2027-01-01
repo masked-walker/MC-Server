@@ -1,0 +1,53 @@
+{
+	title: "荒地的矿藏",
+	x: -6.5d,
+	y: 1.5d,
+	description: "获得来自爵士的矿石",
+	text: [
+		"荒凉贫瘠之地并非代表一文不值。",
+		"大地的精华就此积淀千年，璀璨的矿脉在此沉睡，正待人将其发掘，还请旅者去探寻瑰宝。"
+	],
+	dependencies: [
+		"ae943c9c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "465d96c1",
+		type: "item",
+		items: [{
+			item: "aoa3:baronyte_ore"
+		}]
+	},
+	{
+		uid: "d0302be9",
+		type: "item",
+		items: [{
+			item: "aoa3:varsium_ore"
+		}]
+	},
+	{
+		uid: "e62dd9e4",
+		type: "item",
+		items: [{
+			item: "aoa3:blazium_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "0386d42d",
+		type: "item",
+		item: "aoa3:baronyte_ore",
+		count: 8
+	},
+	{
+		uid: "82c64a62",
+		type: "item",
+		item: "aoa3:varsium_ore",
+		count: 8
+	},
+	{
+		uid: "ade04fa0",
+		type: "item",
+		item: "aoa3:blazium_ore",
+		count: 8
+	}]
+}

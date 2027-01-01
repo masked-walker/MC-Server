@@ -1,0 +1,26 @@
+{
+	title: "异客拜访之日",
+	x: 3.0d,
+	y: -1.0d,
+	description: "好好“接待”它们",
+	text: [
+		"当奇怪的日子到来，会有一个神秘的声音告知你。",
+		"那些怪物真的很恐怖，我记忆犹新。",
+		"如果想在它们身上捞点好处，请务必小心。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"79e7f54a"
+	],
+	tasks: [{
+		uid: "3cb1c493",
+		type: "checkmark",
+		icon: "minecraft:gunpowder"
+	}],
+	rewards: [{
+		uid: "72a59596",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 8
+	}]
+}

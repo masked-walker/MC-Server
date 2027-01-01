@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "inventoryGeneratorID": "Precasian_loot",
+  "items": [
+    {
+      "weight": 1.5121370553970337,
+      "min": 2,
+      "max": 8,
+      "item": {
+        "id": "aoa3:precasian_tokens",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 1.0068187713623047,
+      "min": 1,
+      "max": 2,
+      "item": {
+        "id": "aoa3:jungle_thorns",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 4.065970420837402,
+      "min": 4,
+      "max": 9,
+      "item": {
+        "id": "aoa3:ivory",
+        "damage": 0,
+        "count": 1
+      }
+    },
+    {
+      "weight": 0.32298368215560913,
+      "min": 1,
+      "max": 1,
+      "item": {
+        "id": "aoa3:precasian_upgrade_kit",
+        "damage": 0,
+        "count": 1
+      }
+    }
+  ],
+  "dependencyExpression": ""
+}

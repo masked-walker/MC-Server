@@ -1,0 +1,47 @@
+[
+  {
+    "names": [
+      "toughasnails:jelled_slime_helmet",
+      "toughasnails:jelled_slime_chestplate",
+      "toughasnails:jelled_slime_leggings",
+      "toughasnails:jelled_slime_boots"
+    ],
+    "modifier": -1
+  },
+  {
+    "names": [
+      "aoa3:ice_helmet",
+      "aoa3:ice_chestplate",
+      "aoa3:ice_legs",
+      "aoa3:ice_boots"
+    ],
+    "modifier": 2
+  },
+  {
+    "names": [
+      "aoa3:infernal_helmet",
+      "aoa3:infernal_chestplate",
+      "aoa3:infernal_legs",
+      "aoa3:infernal_boots"
+    ],
+    "modifier": -2
+  },
+  {
+    "names": [
+      "aoa3:embrodium_helmet",
+      "aoa3:embrodium_chestplate",
+      "aoa3:embrodium_legs",
+      "aoa3:embrodium_boots"
+    ],
+    "modifier": -2
+  },
+  {
+    "names": [
+      "toughasnails:wool_helmet",
+      "toughasnails:wool_chestplate",
+      "toughasnails:wool_leggings",
+      "toughasnails:wool_boots"
+    ],
+    "modifier": 1
+  }
+]

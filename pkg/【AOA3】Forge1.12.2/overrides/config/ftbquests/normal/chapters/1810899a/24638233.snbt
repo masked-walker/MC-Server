@@ -1,0 +1,44 @@
+{
+	title: "隐藏的奖励",
+	icon: {
+		id: "aoa3:colour_cannon",
+		tag: {
+			HideFlags: 2b
+		}
+	},
+	x: 4.5d,
+	y: 0.5d,
+	shape: "rsquare",
+	description: "最稀有的物品之一",
+	text: [
+		"我并不知道在你看到这里之前你是否已经拿到了这样物品。",
+		"“彩虹加农”是稀有战利品表中最稀有的物品，没有之一。",
+		"它稀有到什么程度呢？大概是，乐透图腾中奖大约两千次才能出现一个。",
+		"为了满足你们的收藏癖，这里只要1024个图腾就能买到它了！(这真的不贵！)"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"5c640ada",
+		"b2ad2f8e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1d80f536",
+		type: "item",
+		items: [{
+			item: "aoa3:lotto_totem"
+		}],
+		count: 1024L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "bbcb606b",
+		type: "item",
+		item: {
+			id: "aoa3:colour_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		}
+	}]
+}

@@ -1,0 +1,32 @@
+{
+	title: "瓦特的智慧结晶",
+	x: -6.0d,
+	y: 12.5d,
+	description: "获得蒸汽引擎",
+	text: [
+		"当你跨上飞船的驾驶位，满怀激动地高喊“前进四”之时，你发现这玩意速度和老太太遛弯差不多，特别是气球的量刚刚够你起飞之时。",
+		"这个时候，咱就可以掏出祖传的蒸汽机，来给飞屋好好加个速（"
+	],
+	dependencies: [
+		"2cce8772"
+	],
+	tasks: [{
+		uid: "9e8428b2",
+		type: "item",
+		items: [{
+			item: "davincisvessels:engine"
+		}]
+	}],
+	rewards: [{
+		uid: "b7b774f7",
+		type: "item",
+		title: "给你点柴火烧一烧",
+		item: "chisel:block_coal 1 5",
+		count: 7
+	},
+	{
+		uid: "cf7031f1",
+		type: "xp",
+		xp: 100
+	}]
+}

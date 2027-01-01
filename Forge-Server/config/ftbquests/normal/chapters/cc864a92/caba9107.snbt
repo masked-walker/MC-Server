@@ -1,0 +1,29 @@
+{
+	title: "圣之戒",
+	x: -1.0d,
+	y: -2.5d,
+	description: "获得古老的戒指",
+	text: [
+		"这是远古战神留下的王者之戒。",
+		"王朝更迭，帝王陨落。不屈的王魂安眠于此，遗留的王戒流落凡间。",
+		"塞尔瑞的弓箭手拾得此物，为曾经的帝王寻得下一位勇士。",
+		"啊，旅者，如果你有勇气，敬请承接此戒，抬头望向高耸入云的高塔，那里遗留着帝王的祭坛。"
+	],
+	dependencies: [
+		"55ab625d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f85141e0",
+		type: "item",
+		items: [{
+			item: "aoa3:ancient_ring"
+		}]
+	}],
+	rewards: [{
+		uid: "e69e2d37",
+		type: "item",
+		item: "aoa3:shyregem",
+		count: 2
+	}]
+}

@@ -1,0 +1,43 @@
+{
+	title: "圣之晶",
+	icon: "aoa3:shyrestone_ore",
+	x: -5.0d,
+	y: -5.0d,
+	description: "获得塞尔瑞宝石",
+	text: [
+		"昔日圣地遗迹深埋地下，圣地的能量向外溢出，凝结在石头的缝隙之间，形成了这些宝藏——",
+		"若能量凝聚的密集坚实，便形成塞尔瑞石。",
+		"能量凝聚的略松散，则变成塞尔瑞宝石。",
+		"太过松散的能量都会继续扩散，最终消逝在圣光之下。"
+	],
+	dependencies: [
+		"b2ad2f8e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "d51bd9ae",
+		type: "item",
+		items: [{
+			item: "aoa3:shyregem"
+		}]
+	},
+	{
+		uid: "ed16529e",
+		type: "item",
+		items: [{
+			item: "aoa3:shyrestone_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "eb05fd0e",
+		type: "item",
+		item: "aoa3:shyregem",
+		count: 3
+	},
+	{
+		uid: "7515e0d0",
+		type: "item",
+		item: "aoa3:shyrestone_ingot",
+		count: 3
+	}]
+}

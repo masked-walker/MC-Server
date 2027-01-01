@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.35 Lv.39",
+	icon: "minecraft:diamond_sword",
+	x: -0.5d,
+	y: 2.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"8223e199"
+	],
+	hide: true,
+	tasks: [{
+		uid: "af47d015",
+		type: "kill",
+		entity: "aoa3:dawnlight",
+		value: 1L
+	}]
+}

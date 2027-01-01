@@ -1,0 +1,85 @@
+{
+	title: "鸟枪换炮",
+	x: -3.0d,
+	y: 8.5d,
+	description: "获得更高级的熔炉和箱子",
+	text: [
+		"原版的箱子储存的东西还是太少，原版的熔炉烧东西还要苦等。",
+		"给他们升个级吧！不要让这些后勤小事让你的冒险历程受阻。",
+		"别忘了你的潜影盒也可以照此升级。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8e958334",
+		type: "item",
+		title: "高级箱子",
+		icon: "ironchest:iron_chest",
+		items: [{
+			item: "ironchest:iron_chest"
+		},
+		{
+			item: "ironchest:iron_chest 1 1"
+		},
+		{
+			item: "ironchest:iron_chest 1 2"
+		},
+		{
+			item: "ironchest:iron_chest 1 5"
+		},
+		{
+			item: "ironchest:iron_chest 1 6"
+		}]
+	},
+	{
+		uid: "b2b24cd2",
+		type: "item",
+		title: "高级熔炉",
+		icon: "ironfurnaces:iron_furnace_idle",
+		items: [{
+			item: "ironfurnaces:iron_furnace_idle"
+		},
+		{
+			item: "ironfurnaces:gold_furnace_idle"
+		},
+		{
+			item: "ironfurnaces:diamond_furnace_idle"
+		},
+		{
+			item: "ironfurnaces:glass_furnace_idle"
+		},
+		{
+			item: "ironfurnaces:obsidian_furnace_idle"
+		}]
+	}],
+	rewards: [{
+		uid: "608e9e95",
+		type: "item",
+		item: "ironchest:wood_iron_chest_upgrade",
+		count: 2
+	},
+	{
+		uid: "8fb7224f",
+		type: "item",
+		item: "ironchest:iron_gold_chest_upgrade",
+		count: 2
+	},
+	{
+		uid: "89f90b3a",
+		type: "item",
+		item: "ironchest:gold_diamond_chest_upgrade"
+	},
+	{
+		uid: "12681c00",
+		type: "item",
+		item: "ironchest:diamond_obsidian_chest_upgrade"
+	},
+	{
+		uid: "72610d5d",
+		type: "xp",
+		xp: 50
+	}]
+}

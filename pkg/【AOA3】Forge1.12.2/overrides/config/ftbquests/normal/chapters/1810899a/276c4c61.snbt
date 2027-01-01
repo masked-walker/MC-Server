@@ -1,0 +1,65 @@
+{
+	title: "巨树人",
+	icon: "aoa3:ornate_coniferon_statue",
+	x: 1.5d,
+	y: -2.0d,
+	shape: "octagon",
+	text: [
+		"巨树人似乎曾经是传说的生物——组成巨树人的原木材质简直和传说的野生树木一模一样。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "69da377b",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_coniferon_statue"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "b943e3af",
+		type: "item",
+		items: [{
+			item: "minecraft:golden_apple"
+		}],
+		count: 16L,
+		consume_items: true
+	},
+	{
+		uid: "5936a29a",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "b38c79b3",
+		type: "item",
+		items: [{
+			item: "aoa3:stranglewood_log"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "c1c7d181",
+		type: "item",
+		items: [{
+			item: "aoa3:lucalus_leaves"
+		}],
+		count: 32L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "a58c269a",
+		type: "item",
+		item: "aoa3:ornate_coniferon_statue"
+	}]
+}

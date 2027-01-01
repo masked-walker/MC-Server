@@ -1,0 +1,31 @@
+{
+	title: "甜蜜的馈赠",
+	x: -2.5d,
+	y: -1.5d,
+	description: "获得糖果袋",
+	text: [
+		"但这实际上并不是什么馈赠。",
+		"尝试在糖果打开这个可能装有各种糖果的甜蜜糖果袋只会引来贪吃的糖果巨人，这家伙不仅贪吃而且十分粘人，甚至粘到能档下一切物理攻击。",
+		"或许你只能尝试对它使用法术攻击，但也请注意——它的脚会暴露它的缺点。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e02ab72f",
+		"e4153730"
+	],
+	hide: true,
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "8c5c2458",
+		type: "item",
+		items: [{
+			item: "aoa3:treat_bag"
+		}]
+	}],
+	rewards: [{
+		uid: "6a5b2a9c",
+		type: "item",
+		item: "aoa3:sour_gummy",
+		count: 32
+	}]
+}

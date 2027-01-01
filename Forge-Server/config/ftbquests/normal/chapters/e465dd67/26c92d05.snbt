@@ -1,0 +1,25 @@
+{
+	x: 1.0d,
+	y: 1.5d,
+	text: [
+		"符文块结合红石与钻石的力量，制作出这种特殊的增强器。",
+		"钻石的魔力能显著提升武器的伤害，倘若用于盔甲，则会为其附加反伤的能力。"
+	],
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	tasks: [{
+		uid: "9b157865",
+		type: "item",
+		items: [{
+			item: "aoa3:damage_enhancer"
+		}]
+	}],
+	rewards: [{
+		uid: "c83de175",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 64
+	}]
+}

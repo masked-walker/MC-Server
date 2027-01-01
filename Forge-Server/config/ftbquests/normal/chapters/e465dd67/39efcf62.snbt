@@ -1,0 +1,25 @@
+{
+	x: 3.0d,
+	y: 1.5d,
+	text: [
+		"符文块结合红石与兔子脚的力量，制作出这种特殊的增强器。",
+		"兔子脚的魔力能为武器和工具带来“幸运”。"
+	],
+	dependencies: [
+		"bc3beb49"
+	],
+	hide: true,
+	tasks: [{
+		uid: "913f77de",
+		type: "item",
+		items: [{
+			item: "aoa3:luck_enhancer"
+		}]
+	}],
+	rewards: [{
+		uid: "e454b402",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 64
+	}]
+}

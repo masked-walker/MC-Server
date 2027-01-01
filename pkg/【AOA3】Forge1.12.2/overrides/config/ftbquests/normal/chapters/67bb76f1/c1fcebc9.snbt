@@ -1,0 +1,31 @@
+{
+	x: 6.5d,
+	y: 9.0d,
+	dependencies: [
+		"cf3c89c0"
+	],
+	hide: true,
+	tasks: [{
+		uid: "aeb2e614",
+		type: "kill",
+		entity: "aoa3:mermage",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "d0684cb6",
+		type: "item",
+		item: "aoa3:water_rune",
+		count: 48
+	},
+	{
+		uid: "8f47f85a",
+		type: "item",
+		item: "minecraft:prismarine_shard",
+		count: 12
+	},
+	{
+		uid: "0fe290c8",
+		type: "item",
+		item: "aoa3:magic_repair_dust"
+	}]
+}

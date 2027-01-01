@@ -1,0 +1,21 @@
+{
+	title: "生存指北",
+	icon: "minecraft:compass",
+	x: 4.0d,
+	y: 0.5d,
+	description: "两手空空的生存之道",
+	text: [
+		"忘记你空手撼大树的本领吧，这个世界的东西没那么好对付。",
+		"去随处找找有什么东西你能用的。"
+	],
+	dependencies: [
+		"c3513e5f"
+	],
+	size: 1.25d,
+	rewards: [{
+		uid: "66660ad3",
+		type: "item",
+		item: "minecraft:torch",
+		count: 16
+	}]
+}

@@ -1,0 +1,48 @@
+{
+	title: "§6§l§o小朋友你是否有很多问号？",
+	icon: "minecraft:redstone_torch",
+	x: -0.5d,
+	y: -4.0d,
+	description: "关于世界的奇奇怪怪的机制",
+	text: [
+		"这个分支将有助于你理解这个世界会令你感到惊喜的奇妙机制。",
+		"",
+		"内容有点多，会花你一点时间。但是，我想对于你漫漫的探险长路，这点时间根本不算什么，对吧？                （・ω <） ~ ☆",
+		"",
+		"或者等到你感到迷惑的时候再来看。",
+		"",
+		"§b§lps：看到白色的对勾图标点一下，求求了QAQ"
+	],
+	dependencies: [
+		"c3513e5f"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "81483a7c",
+		type: "checkmark",
+		title: "求你了，看到我点一下好不好~"
+	}],
+	rewards: [{
+		uid: "dbc3c1a3",
+		type: "item",
+		item: "minecraft:golden_apple",
+		count: 2
+	},
+	{
+		uid: "a5278e6c",
+		type: "item",
+		title: "你真棒！奖励你一朵小红花",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

@@ -1,0 +1,68 @@
+{
+	title: "炼金术士 V",
+	icon: "contenttweaker:nightmare_gel",
+	x: 7.0d,
+	y: -1.0d,
+	shape: "diamond",
+	dependencies: [
+		"b0ac3830"
+	],
+	tasks: [{
+		uid: "c1c103c9",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:strong_diamond_skin"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "6f328cfd",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:long_extension"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "a9a938e4",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:long_purity"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "a7d29a28",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:strong_magic_focus"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7bf37c81",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 7
+	}]
+}

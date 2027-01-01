@@ -1,0 +1,29 @@
+{
+	title: "雷鸣之铭刻",
+	x: 4.5d,
+	y: 6.5d,
+	description: "找到雷鸣符文祭台，并注视其符文宝珠。",
+	text: [
+		"位于上天的维度，承担起为凡间降下落雷的职责。",
+		"雷鸣符文祭台将游离的一缕缕雷击的魔力聚集起来。",
+		"放置符文祭坛于此，雷鸣符文宝珠将为符文铭刻以雷鸣。"
+	],
+	dependencies: [
+		"436f5b8b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8dceaadb",
+		type: "observation",
+		icon: "aoa3:rune_post_strike",
+		match_type: "block_id",
+		match: "aoa3:rune_post_strike",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "7ccf77ec",
+		type: "item",
+		item: "aoa3:runium_chunk",
+		count: 4
+	}]
+}

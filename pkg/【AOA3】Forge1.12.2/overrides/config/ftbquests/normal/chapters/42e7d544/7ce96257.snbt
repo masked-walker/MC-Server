@@ -1,0 +1,28 @@
+{
+	title: "火之铭刻",
+	x: 6.5d,
+	y: -5.5d,
+	description: "找到火焰符文祭台，并注释其符文宝珠",
+	text: [
+		"巨大热量中的魔力潜移默化地影响着下界，造就了这般奇异的熔岩洞穴。",
+		"放置符文祭坛于此，火焰符文宝珠将为符文铭刻以火。"
+	],
+	dependencies: [
+		"63185448"
+	],
+	hide: true,
+	tasks: [{
+		uid: "29b65034",
+		type: "observation",
+		icon: "aoa3:rune_post_fire",
+		match_type: "block_id",
+		match: "aoa3:rune_post_fire",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "060d3ca1",
+		type: "item",
+		item: "aoa3:runium_chunk",
+		count: 4
+	}]
+}

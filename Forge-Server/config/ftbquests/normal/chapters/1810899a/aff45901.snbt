@@ -1,0 +1,68 @@
+{
+	title: "疯狂爬行者",
+	icon: "aoa3:ornate_creep_statue",
+	x: 0.0d,
+	y: -10.0d,
+	shape: "octagon",
+	text: [
+		"一手一个大法杖，这看起来真带劲。",
+		"再用苦力怕的头颅——哦，你问这个头怎么来？或许你该去看看匠魂的劈刀。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "dd100e12",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_creep_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "a3bade53",
+		type: "item",
+		items: [{
+			item: "aoa3:concussion_staff"
+		}],
+		count: 2L,
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "450219a8",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "ae70405e",
+		type: "item",
+		items: [{
+			item: "minecraft:skull 1 4"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "0f25d268",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 10"
+		}],
+		count: 2L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "ee8283ec",
+		type: "item",
+		item: "aoa3:ornate_creep_statue"
+	}]
+}

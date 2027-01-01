@@ -1,0 +1,37 @@
+{
+	title: "重之黄金",
+	icon: "aoa3:iromine_grass",
+	x: -4.0d,
+	y: 5.0d,
+	shape: "hexagon",
+	description: "喧嚣，聒噪，铿铿的金属碰撞声不绝于耳",
+	text: [
+		""
+	],
+	dependencies: [
+		"ae943c9c"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "fd7ca016",
+		type: "dimension",
+		dim: 813
+	}],
+	rewards: [{
+		uid: "e5e89299",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"其实这片土地在异变以前就是如此的嘈杂，我当真不喜欢这里。\\n\\n博学多才的教授在这里大肆展开自己的研究，随地处置自己的研究成果，不论成功与失败。\\n\\n突如其来的混乱之风并没有让教授离开此地，不知这般更加混乱无章的场景是否如他所愿。\"}",
+					"{\"text\":\"或许你可以去跟他好好交流一下，前提是活着见到他。\\n\\n然后将他最得意的两个作品击溃。\"}"
+				],
+				author: "Unknown",
+				title: "重之黄金"
+			}
+		}
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: -3.0d,
+	y: 1.5d,
+	text: [
+		"符文块结合红石与铁的力量，制作出这种特殊的增强器。",
+		"铁锭的魔力能为盔甲提供更深一层的保护力，若是与其他种类的增强器结合则会为盔甲附着不同类型的保护。"
+	],
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	tasks: [{
+		uid: "70d24278",
+		type: "item",
+		items: [{
+			item: "aoa3:resistance_enhancer"
+		}]
+	}],
+	rewards: [{
+		uid: "28317877",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 64
+	}]
+}

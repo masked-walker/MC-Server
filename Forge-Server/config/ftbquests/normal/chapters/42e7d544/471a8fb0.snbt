@@ -1,0 +1,27 @@
+{
+	title: "寒凉涌泉",
+	x: 0.5d,
+	y: 4.5d,
+	description: "获得充能祭坛",
+	text: [
+		"深层的岩间蕴含着独特的能量，借此充能祭坛，聚集、升华，攒聚成一股能量流缓缓涌动。",
+		"这个祭坛善于聚集能量，将其取下，去尝试让其发挥更大的作用吧。"
+	],
+	dependencies: [
+		"d6c2b2f2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fee59b81",
+		type: "item",
+		items: [{
+			item: "aoa3:charging_table"
+		}]
+	}],
+	rewards: [{
+		uid: "171f575b",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 12
+	}]
+}

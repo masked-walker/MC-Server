@@ -1,0 +1,20 @@
+{
+	x: -1.5d,
+	y: 1.0d,
+	dependencies: [
+		"78c8303e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4b602844",
+		type: "kill",
+		entity: "aoa3:dawnlight",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "dfb1fc34",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 21
+	}]
+}

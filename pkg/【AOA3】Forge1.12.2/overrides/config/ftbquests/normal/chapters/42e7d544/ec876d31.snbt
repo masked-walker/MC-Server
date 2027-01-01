@@ -1,0 +1,35 @@
+{
+	title: "扭之蠕变",
+	icon: "aoa3:creep_crystal",
+	x: 0.0d,
+	y: -6.0d,
+	shape: "hexagon",
+	description: "爆裂，疯狂，嘶嘶的引信声响彻山谷",
+	text: [
+		""
+	],
+	dependencies: [
+		"269d24b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b04993f9",
+		type: "dimension",
+		dim: 805
+	}],
+	rewards: [{
+		uid: "372dc329",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"爬行者的世界。不知道你是否喜欢这里。\\n\\n你熟悉的爬行者在这片不稳定的沃土，繁衍生息，异变，进化。\\n\\n久而久之，诞生了一位爆破的君王。\\n\\n去拜访他的总部，轰炸他吧。\"}"
+				],
+				author: "Unknown",
+				title: "扭之蠕变"
+			}
+		}
+	}]
+}

@@ -1,0 +1,16 @@
+{
+	title: "狩猎等级Lv.13",
+	icon: "minecraft:stone_sword",
+	x: 1.0d,
+	y: -4.5d,
+	dependencies: [
+		"e694e5bb"
+	],
+	hide: true,
+	tasks: [{
+		uid: "00a6f2e4",
+		type: "kill",
+		entity: "aoa3:skeletal_cowman",
+		value: 1L
+	}]
+}

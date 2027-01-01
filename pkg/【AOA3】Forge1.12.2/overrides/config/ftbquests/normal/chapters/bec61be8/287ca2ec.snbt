@@ -1,0 +1,28 @@
+{
+	title: "普洛顿的守护神",
+	x: -8.0d,
+	y: 2.5d,
+	description: "击败奥尔特",
+	text: [
+		"只有对采掘足够了解的人，才有机会接受普洛顿的挑战。",
+		"在此地猎杀那些蜘蛛以获取塞里安的肯定——达到某一程度后，普洛顿自然会接受你的挑战。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b8bdc470"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3957e863",
+		type: "kill",
+		icon: "aoa3:ornate_goldorth_statue",
+		entity: "aoa3:goldorth",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "e4ae128e",
+		type: "item",
+		item: "aoa3:lunaver_coin",
+		count: 2
+	}]
+}

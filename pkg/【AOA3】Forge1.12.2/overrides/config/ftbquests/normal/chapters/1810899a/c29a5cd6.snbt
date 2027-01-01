@@ -1,0 +1,43 @@
+{
+	title: "蜡像馆",
+	icon: "futureminecraf:browndye",
+	x: 0.0d,
+	y: -1.5d,
+	shape: "gear",
+	description: "烨熠雕像的获取方式",
+	text: [
+		"虽然你已懂得将石质雕像九合一变成金质雕像，但如果你想给这些雕像涂上颜色，似乎完全行不通。",
+		"事实上，利用白色浸染剂可以激发雕像与其他材料的相容性，为雕像染色提供可能。",
+		"而我并不满足于仅仅染色，加入一些其他材料能让雕像更加活灵活现——嗯，我称之为“蜡像”。",
+		"我在这里留下了一些配方——专门提供给那些需要收藏的冒险者们。",
+		"啊，对了，对雕像的染色有时需要一些更纯净的染料，我在这里给你留了一些。"
+	],
+	dependencies: [
+		"cf0605e1"
+	],
+	hide: true,
+	rewards: [{
+		uid: "70f8131e",
+		type: "item",
+		item: "futuremc:dye 1 2",
+		count: 4
+	},
+	{
+		uid: "4606cfbe",
+		type: "item",
+		item: "futuremc:dye",
+		count: 4
+	},
+	{
+		uid: "439560aa",
+		type: "item",
+		item: "futuremc:dye 1 1",
+		count: 4
+	},
+	{
+		uid: "41b3e770",
+		type: "item",
+		item: "futuremc:dye 1 3",
+		count: 4
+	}]
+}

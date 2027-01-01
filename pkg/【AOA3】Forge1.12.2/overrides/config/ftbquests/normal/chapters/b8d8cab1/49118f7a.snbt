@@ -1,0 +1,28 @@
+{
+	title: "凋零之铭刻",
+	x: 4.0d,
+	y: -4.0d,
+	description: "找到凋零符文祭台，并注视其宝珠。",
+	text: [
+		"无尽的深渊，有限的命数。一朵朵生命在此殒没消散。",
+		"放置符文祭坛于此，凋零符文宝珠将为充能符文铭刻以凋零。"
+	],
+	dependencies: [
+		"428304f1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e32d6453",
+		type: "observation",
+		icon: "aoa3:rune_post_wither",
+		match_type: "block_id",
+		match: "aoa3:rune_post_wither",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "7f1fa3de",
+		type: "item",
+		item: "aoa3:runium_chunk",
+		count: 4
+	}]
+}

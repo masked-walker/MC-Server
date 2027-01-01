@@ -1,0 +1,41 @@
+{
+	title: "清道夫 I",
+	icon: "aoa3:limonite_sword",
+	x: 3.0d,
+	y: 1.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "e7a6a1b2",
+		type: "item",
+		items: [{
+			item: "aoa3:void_scales"
+		}],
+		count: 6L
+	},
+	{
+		uid: "0f90b7fe",
+		type: "item",
+		items: [{
+			item: "aoa3:chitin"
+		}],
+		count: 6L
+	},
+	{
+		uid: "84e20f68",
+		type: "item",
+		items: [{
+			item: "aoa3:copper_coin"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "bc40382a",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 8
+	}]
+}

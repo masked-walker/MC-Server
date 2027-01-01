@@ -1,0 +1,28 @@
+{
+	title: "愿风神护佑你",
+	x: 1.5d,
+	y: -1.5d,
+	description: "开启你的跑图之旅",
+	text: [
+		"“远征”是一个根据玩家的疾跑时间来增加经验的技能，会给玩家提供额外的摔落伤害减免。",
+		"除此之外，可以在技能页面中点击远征技能右上角的小图标切换附属技能。",
+		"三个技能分别会随机给予玩家（突然的）速度提升；恢复饱食度；在水下恢复氧气。概率随远征技能等级提升。",
+		"那就定个小目标吧，先跑三千格。"
+	],
+	dependencies: [
+		"ec7e0ecd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "398b37a4",
+		type: "stat",
+		icon: "minecraft:diamond_boots",
+		stat: "stat.sprintOneCm",
+		value: 3000
+	}],
+	rewards: [{
+		uid: "a974b2b2",
+		type: "item",
+		item: "aoa3:small_skill_crystal"
+	}]
+}

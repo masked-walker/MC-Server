@@ -1,0 +1,86 @@
+{
+	title: "老工匠 · 深层",
+	icon: "aoa3:dense_rock",
+	x: 13.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自深层的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "ab574584",
+		type: "item",
+		items: [{
+			id: "aoa3:viper1",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:destruction_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:jack_rocker",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "dcd0757e",
+		type: "item",
+		items: [{
+			item: "aoa3:exoplate_helmet"
+		},
+		{
+			item: "aoa3:exoplate_chestplate"
+		},
+		{
+			item: "aoa3:exoplate_legs"
+		},
+		{
+			item: "aoa3:exoplate_boots"
+		},
+		{
+			item: "aoa3:rockbone_helmet"
+		},
+		{
+			item: "aoa3:rockbone_chestplate"
+		},
+		{
+			item: "aoa3:rockbone_legs"
+		},
+		{
+			item: "aoa3:rockbone_boots"
+		},
+		{
+			item: "aoa3:subterranean_helmet"
+		},
+		{
+			item: "aoa3:subterranean_chestplate"
+		},
+		{
+			item: "aoa3:subterranean_legs"
+		},
+		{
+			item: "aoa3:subterranean_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "caa15412",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

@@ -1,0 +1,40 @@
+{
+	title: "子沙",
+	x: -11.0d,
+	y: 2.5d,
+	description: "获得子沙",
+	text: [
+		"。别区大太有没观外子沙与块方种这",
+		"。长生速加会物植的面上在长生",
+		"§7§m§o。友朋的我，惑困到感你让有没这望希§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "10c2f5ed",
+		type: "item",
+		items: [{
+			item: "snad:snad"
+		}]
+	}],
+	rewards: [{
+		uid: "f885a55c",
+		type: "item",
+		item: "minecraft:sand",
+		count: 64
+	},
+	{
+		uid: "c787c88b",
+		type: "item",
+		item: "minecraft:sand 1 1",
+		count: 64
+	},
+	{
+		uid: "95c00c1d",
+		type: "xp",
+		xp: 25
+	}]
+}

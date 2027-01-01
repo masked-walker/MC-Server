@@ -1,0 +1,34 @@
+{
+	title: "天热了，多穿衣服",
+	x: -3.0d,
+	y: 4.5d,
+	description: "获得冻结史莱姆",
+	text: [
+		"用于制作冻结史莱姆装备。轻快凉爽，适合避暑。",
+		"下界旅游之必备。不过不是很结实，尽量要避免与当地居民发生冲突。",
+		"所以建议作为匠魂盔甲的部件起到同样的效果。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "326c7128",
+		type: "item",
+		items: [{
+			item: "toughasnails:jelled_slime"
+		}]
+	}],
+	rewards: [{
+		uid: "5c5ee3a5",
+		type: "item",
+		item: "toughasnails:jelled_slime",
+		count: 9
+	},
+	{
+		uid: "3075f476",
+		type: "xp",
+		xp: 60
+	}]
+}

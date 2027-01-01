@@ -1,0 +1,261 @@
+{
+	title: "来一次绚丽的升级吧！",
+	icon: {
+		id: "conarm:armorforge",
+		tag: {
+			textureBlock: {
+				id: "minecraft:iron_block",
+				Count: 1b,
+				Damage: 0s
+			}
+		}
+	},
+	x: 10.0d,
+	y: 5.5d,
+	description: "获得任意一种盔甲装配台",
+	text: [
+		"你了解到你的组装台满足不了一些强大的装备和强化的需求，看来需要做点什么来改进这一切了"
+	],
+	dependencies: [
+		"96ae3516",
+		"617cbcd2"
+	],
+	tasks: [{
+		uid: "c70b0f44",
+		type: "item",
+		title: "盔甲锻造台",
+		items: [{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "minecraft:iron_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "tconstruct:metal",
+					Count: 1b,
+					Damage: 4s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "tconstruct:metal",
+					Count: 1b,
+					Damage: 3s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "chisel:blockcobalt",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "tconstruct:metal",
+					Count: 1b,
+					Damage: 1s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "tconstruct:metal",
+					Count: 1b,
+					Damage: 2s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "minecraft:gold_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:baronyte_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:blazium_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:elecanium_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:emberstone_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:ghastly_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:ghoulish_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:limonite_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:lunar_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:lyon_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:mystite_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:rosite_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:shyrestone_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:skeletal_ingot_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:varsium_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "98cd3f51",
+		type: "item",
+		item: "minecraft:iron_ingot",
+		count: 16
+	},
+	{
+		uid: "80ad960b",
+		type: "item",
+		item: "minecraft:gold_ingot",
+		count: 8
+	},
+	{
+		uid: "3df98d21",
+		type: "item",
+		item: "minecraft:emerald"
+	},
+	{
+		uid: "ba3ca518",
+		type: "xp",
+		xp: 45
+	}]
+}

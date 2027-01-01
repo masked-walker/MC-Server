@@ -1,0 +1,43 @@
+{
+	title: "末地的指路者",
+	x: -11.0d,
+	y: 6.5d,
+	description: "获得末影罗盘",
+	text: [
+		"帮助你找要塞的奇妙道具。",
+		"能相对省一点末影珍珠。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "209d848b",
+		type: "item",
+		items: [{
+			item: "endercompass:ender_compass"
+		}]
+	}],
+	rewards: [{
+		uid: "9e826819",
+		type: "item",
+		item: "minecraft:ender_pearl",
+		count: 16
+	},
+	{
+		uid: "fa90e994",
+		type: "item",
+		item: {
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:strong_swiftness"
+			}
+		}
+	},
+	{
+		uid: "1984263c",
+		type: "xp",
+		xp: 100
+	}]
+}

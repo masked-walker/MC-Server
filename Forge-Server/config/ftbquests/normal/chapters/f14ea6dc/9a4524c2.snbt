@@ -1,0 +1,32 @@
+{
+	title: "它实在是太大了",
+	x: 6.0d,
+	y: -1.5d,
+	description: "获得燧石碎片",
+	text: [
+		"整块的燧石对现在的你而言还是有点难办。",
+		"找块石头，拿起燧石往上敲(右键)，应该能打破燧石并获得一些小块碎片。"
+	],
+	dependencies: [
+		"d444e97a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1426eae9",
+		type: "item",
+		items: [{
+			item: "tinkersurvival:flint_shard"
+		}]
+	}],
+	rewards: [{
+		uid: "3c53506a",
+		type: "item",
+		item: "tinkersurvival:flint_shard",
+		count: 2
+	},
+	{
+		uid: "57571cf1",
+		type: "xp",
+		xp: 5
+	}]
+}

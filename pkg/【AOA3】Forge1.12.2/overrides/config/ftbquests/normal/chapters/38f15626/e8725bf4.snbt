@@ -1,0 +1,25 @@
+{
+	title: "紫色小花",
+	x: 7.0d,
+	y: 1.5d,
+	description: "获得鬼魅花",
+	text: [
+		"这朵花充满着格瑞克的气息，但……你更应该注意它与空白纯宝石有所反应。"
+	],
+	dependencies: [
+		"07ddb8aa"
+	],
+	hide: true,
+	tasks: [{
+		uid: "34ab7388",
+		type: "item",
+		items: [{
+			item: "aoa3:haunted_flower"
+		}]
+	}],
+	rewards: [{
+		uid: "dd8e8d76",
+		type: "xp",
+		xp: 25
+	}]
+}

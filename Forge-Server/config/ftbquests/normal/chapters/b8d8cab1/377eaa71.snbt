@@ -1,0 +1,26 @@
+{
+	title: "危险的光",
+	x: 1.0d,
+	y: -7.5d,
+	description: "获得未知灯",
+	text: [
+		"旅者，也许你已经深入未知的地下层一探究竟了。",
+		"未知的灯发出黯淡的红光预示着危险，诡异的光景令人不寒而栗。"
+	],
+	dependencies: [
+		"743e0821"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b690a8f1",
+		type: "item",
+		items: [{
+			item: "aoa3:vox_light"
+		}]
+	}],
+	rewards: [{
+		uid: "c78fe1ca",
+		type: "xp",
+		xp: 100
+	}]
+}

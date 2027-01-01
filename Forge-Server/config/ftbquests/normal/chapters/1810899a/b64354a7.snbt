@@ -1,0 +1,107 @@
+{
+	title: "稀有战利品表",
+	x: 3.0d,
+	y: -0.5d,
+	description: "1/200？",
+	text: [
+		"可能你已经遭遇了这里我要提到的情况……但也可能没有：",
+		"某天你击杀了一只草原上的袭击者，突然发现它掉了一颗下界之星。",
+		"是的，没错，虚无世界的所有怪物被击杀时都有千分之五的概率触发一次“稀有战利品表”(幸运可以提升这个概率)。",
+		"这个“稀有战利品表”中常见的有钻石绿宝石，不常见的有下界之星附魔金苹果等等。",
+		"看到这个任务的图标吗，那就是这张表中可能出现的所有道具。§7§o§m也有可能roll空什么都没有"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"7f475abc"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ede29f9c",
+		type: "checkmark",
+		title: "这是个点击完成哦",
+		icon: "minecraft:diamond"
+	},
+	{
+		uid: "91484b52",
+		type: "checkmark",
+		title: "这也是个点击完成哦",
+		icon: "minecraft:emerald"
+	},
+	{
+		uid: "5eb0439c",
+		type: "checkmark",
+		title: "为什么要加这么多点击完成呢",
+		icon: "aoa3:small_skill_crystal"
+	},
+	{
+		uid: "b64e140e",
+		type: "checkmark",
+		title: "因为如果不这样的话",
+		icon: "aoa3:medium_skill_crystal"
+	},
+	{
+		uid: "236ed936",
+		type: "checkmark",
+		title: "会展示不全所有的十三种战利品",
+		icon: "aoa3:large_skill_crystal"
+	},
+	{
+		uid: "dda6561b",
+		type: "checkmark",
+		title: "毕竟十三种说少也不少",
+		icon: "aoa3:giant_skill_crystal"
+	},
+	{
+		uid: "95c99e5b",
+		type: "checkmark",
+		title: "所以这还是个点击以完成",
+		icon: "minecraft:ghast_tear"
+	},
+	{
+		uid: "c741ec27",
+		type: "checkmark",
+		title: "没办法唷，总不能让你去收集所有战利品吧",
+		icon: "minecraft:nether_star"
+	},
+	{
+		uid: "fc75598d",
+		type: "checkmark",
+		title: "十三个也没那么多啦，你看，这就快完成了",
+		icon: "aoa3:magic_repair_dust"
+	},
+	{
+		uid: "9d977692",
+		type: "checkmark",
+		title: "加油，马上就点完了",
+		icon: "minecraft:experience_bottle"
+	},
+	{
+		uid: "d506ef51",
+		type: "checkmark",
+		title: "还剩最后两个咯，继续继续",
+		icon: "minecraft:golden_apple 1 1"
+	},
+	{
+		uid: "19782c43",
+		type: "checkmark",
+		title: "对了，别忘了看图标",
+		icon: "aoa3:golden_upgrade_kit"
+	},
+	{
+		uid: "3f6947b0",
+		type: "checkmark",
+		title: "所有十三个可能出现的战利品都在图标里",
+		icon: {
+			id: "aoa3:colour_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		}
+	}],
+	rewards: [{
+		uid: "3e5d4020",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 3
+	}]
+}

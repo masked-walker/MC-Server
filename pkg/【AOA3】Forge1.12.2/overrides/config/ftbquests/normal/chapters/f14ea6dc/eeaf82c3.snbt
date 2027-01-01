@@ -1,0 +1,32 @@
+{
+	title: "啊，我倒下了",
+	icon: "bountifulbaubles:trinketbrokenheart",
+	x: -3.0d,
+	y: -3.0d,
+	description: "拉一下，我还有救！",
+	text: [
+		"多人游戏的时候，如果你受到致命伤害，不会立即死亡，而是倒地并进入一分钟的濒死时间。",
+		"这段时间你的队友可以过来将你救起（右键倒地的队友以实施救援）。",
+		"点击放弃则会立即死亡，并进行重生。",
+		"§7§o不推荐去救援掉入虚空的队友§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "1fbc9a2a",
+		type: "checkmark",
+		title: "点击以完成"
+	}],
+	rewards: [{
+		uid: "c4f913cd",
+		type: "item",
+		item: {
+			id: "minecraft:splash_potion",
+			tag: {
+				Potion: "minecraft:regeneration"
+			}
+		}
+	}]
+}

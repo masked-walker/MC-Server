@@ -1,0 +1,24 @@
+{
+  "name": "levelup:farmer",
+  "bonus": "levelup:craft_bonus",
+  "localized_name": "农夫",
+  "description": "做农活会更高效",
+  "skills": [
+    {
+      "name": "levelup:cropgrowth",
+      "level": 5
+    },
+    {
+      "name": "levelup:harvestbonus",
+      "level": 2
+    },
+    {
+      "name": "levelup:fishbonus",
+      "level": 1
+    },
+    {
+      "name": "levelup:woodcutting",
+      "level": 1
+    }
+  ]
+}

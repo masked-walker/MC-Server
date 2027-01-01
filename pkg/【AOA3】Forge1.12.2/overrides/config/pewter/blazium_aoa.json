@@ -1,0 +1,131 @@
+{
+  "name": "blazium_aoa",
+  "tool": {
+    "bow": {
+      "speed": 1.67,
+      "range": 1.2,
+      "bonusDamage": 3.5
+    },
+    "fletching": {
+      "accuracy": 0.5,
+      "modifier": 0.0
+    },
+    "head": {
+      "attackDamage": 4.2,
+      "speed": 4.5,
+      "durability": 600,
+      "harvestLevel": 4
+    },
+    "handle": {
+      "modifier": 1.1,
+      "durability": 60
+    },
+    "arrowShaft": {
+      "modifier": 1.1,
+      "bonusAmmo": 5
+    },
+    "bowstring": {
+      "modifier": 1.1
+    },
+    "extra": {
+      "durability": 70
+    }
+  },
+  "color": "#dc8a17",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 875,
+  "looks": {
+    "shininess": 0.25,
+    "brightness": 0.25,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": [
+    "HEAD",
+    "HANDLE",
+    "EXTRA",
+    "BOW",
+    "PROJECTILE",
+    "CORE",
+    "PLATES",
+    "TRIM"
+  ],
+  "nameLocales": {
+    "en_us": "Blazium",
+    "zh_cn":"烈焰"
+  },
+  "smeltingItems": {
+    "ingot": [
+      "aoa3:blazium_ingot"
+    ],
+    "block": [
+      "aoa3:blazium_block"
+    ],
+    "nugget": [
+      "aoa3:blazium_nugget"
+    ],
+    "ore": [
+      "aoa3:blazium_ore"
+    ],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "armor": {
+    "core": {
+      "durability": 18,
+      "defense": 20
+    },
+    "plates": {
+      "modifier": 0.8,
+      "durability": 9.0,
+      "toughness": 1.0
+    },
+    "trim": {
+      "extraDurability": 3.5
+    }
+  },
+  "specificTraits": {
+    "EXTRA": [
+      "flaming_fury","heavy"
+    ],
+    "HEAD": [
+      "infernal_energy","heavy"
+    ],
+    "HANDLE": [
+      "flaming_fury","heavy"
+    ],
+    "BOW": [
+      "flaming_fury","heavy"
+    ],
+    "PROJECTILE": [
+      "flaming_fury","heavy"
+    ],
+    "CORE": [
+      "autoforge_armor","insulated_armor"
+    ],
+    "PLATES": [
+      "heavy_armor","insulated_armor"
+    ],
+    "TRIM": [
+      "heavy_armor","insulated_armor"
+    ]
+  }
+}

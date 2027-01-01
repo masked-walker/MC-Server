@@ -1,0 +1,32 @@
+{
+	title: "莫待无花堪折枝",
+	x: 6.0d,
+	y: 0.5d,
+	description: "获得木棍",
+	text: [
+		"树干搞不懂，搞断树枝的还是没啥问题的。",
+		"撸点树叶，总会弄到能用的木棍的。"
+	],
+	dependencies: [
+		"d04a2c75"
+	],
+	hide: true,
+	tasks: [{
+		uid: "cc4973e9",
+		type: "item",
+		items: [{
+			item: "minecraft:stick"
+		}]
+	}],
+	rewards: [{
+		uid: "9753e616",
+		type: "item",
+		item: "minecraft:stick",
+		count: 32
+	},
+	{
+		uid: "49f17015",
+		type: "xp",
+		xp: 5
+	}]
+}

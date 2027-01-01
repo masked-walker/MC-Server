@@ -1,0 +1,38 @@
+{
+	title: "盆栽艺术",
+	x: -11.0d,
+	y: 8.5d,
+	description: "获得盆栽盆",
+	text: [
+		"能够在你的家里种一颗树作为装饰岂不美哉？",
+		"有了它，你或许就可以不用翻山越岭地去砍树了，是不是很棒？",
+		"如果加装了漏斗，树木产出的物品就会进入连通的箱子里。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8d2449a4",
+		type: "item",
+		items: [{
+			item: "bonsaitrees:bonsaipot"
+		}]
+	}],
+	rewards: [{
+		uid: "ec851d73",
+		type: "item",
+		item: {
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:strong_strength"
+			}
+		}
+	},
+	{
+		uid: "69b14f46",
+		type: "xp",
+		xp: 50
+	}]
+}

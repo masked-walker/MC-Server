@@ -1,0 +1,29 @@
+{
+	title: "远古遗迹",
+	x: -4.0d,
+	y: -2.0d,
+	description: "发现骷髅砖块",
+	text: [
+		"传说世界远古的守护者在此地留下了诸多遗迹。",
+		"有些深藏地下，有些依旧在地表显露。",
+		"这种残留的灰绿色砖块，便是他们存在过的最好证明。"
+	],
+	dependencies: [
+		"7d26857b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8d43e48e",
+		type: "observation",
+		icon: "aoa3:skeletal_bricks",
+		match_type: "block_id",
+		match: "aoa3:skeletal_bricks",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "3121c6ae",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 12
+	}]
+}

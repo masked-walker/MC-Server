@@ -1,0 +1,36 @@
+{
+	title: "原始村落",
+	x: 4.0d,
+	y: 7.0d,
+	description: "与原始导游交流",
+	text: [
+		"这也曾是埃瑞本掌管的维度。",
+		"你应当问问这里的原住民——他们对这个维度有更深的了解。"
+	],
+	dependencies: [
+		"f04600b0"
+	],
+	hide: true,
+	tasks: [{
+		uid: "66ad26b5",
+		type: "observation",
+		title: "与原始导游交流",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "aoa3:primordial_guide"
+				}
+			}
+		},
+		match_type: "entity_id",
+		match: "aoa3:primordial_guide",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "b39eb8f9",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 8
+	}]
+}

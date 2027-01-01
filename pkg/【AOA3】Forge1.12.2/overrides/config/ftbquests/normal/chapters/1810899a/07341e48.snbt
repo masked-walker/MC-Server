@@ -1,0 +1,74 @@
+{
+	title: "原始武士",
+	icon: "aoa3:ornate_okazor_statue",
+	x: 6.0d,
+	y: -6.0d,
+	shape: "octagon",
+	text: [
+		"原始五人众——",
+		"他们从暗黑中来，又被封印到黑暗中去。",
+		"他们都身着同样的暗灰色的斗篷，但都使用不同的武器。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "81e4b7b2",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_okazor_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "4fcdfbc0",
+		type: "item",
+		items: [{
+			item: "aoa3:darkly_powder"
+		}],
+		count: 16L,
+		consume_items: true
+	},
+	{
+		uid: "178c4d94",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "2b483b68",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "7302cd1b",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 11"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "b45b1dc3",
+		type: "item",
+		items: [{
+			item: "futureminecraf:whitedye"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "b137088e",
+		type: "item",
+		item: "aoa3:ornate_okazor_statue"
+	}]
+}

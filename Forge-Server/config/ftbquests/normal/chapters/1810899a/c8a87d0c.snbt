@@ -1,0 +1,31 @@
+{
+	title: "传送门的选址",
+	icon: "aoa3:carved_rune_power",
+	x: -3.0d,
+	y: 0.5d,
+	description: "在合适的位置开启传送门",
+	text: [
+		"看来我的老伙计Sag并没有告诉你这些情况。",
+		"你唯一需要注意的一点是，你在主世界开启的传送门所在的高度与异世界对应的传送门高度基本相同。",
+		"§7§l如果你不希望自己的传送门被卡在地下那你必须注意这一点§r",
+		"啊对了，还有一点，你可以在任意维度搭建并开启任意维度的传送门……但我劝你不要这么做。",
+		"§7§o§m除非你希望传送门之间的关系变得混乱"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"5c640ada"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f7cc14bb",
+		type: "checkmark",
+		title: "点击即可完成"
+	}],
+	rewards: [{
+		uid: "20b4f394",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 3
+	}]
+}

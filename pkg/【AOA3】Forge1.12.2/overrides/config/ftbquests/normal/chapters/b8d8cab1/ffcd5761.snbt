@@ -1,0 +1,59 @@
+{
+	title: "结晶",
+	x: 1.5d,
+	y: 6.5d,
+	description: "触碰精华祭坛",
+	text: [
+		"这是一个奇特的转化——",
+		"将六种不同颜色的晶簇组合成彩虹晶簇，用于制作巨型水晶的核心。",
+		"把大量水晶丢在精华祭坛附近，再在精华祭坛上使用彩虹晶簇，祭坛会吸收周围的水晶并将其结晶在彩虹晶簇上，形成一块尺寸夸张的巨型水晶。",
+		"祭坛只会吸收一定量的水晶，但水晶数量不足可能导致你白白浪费拿到的水晶——旅者，请确保你准备了足量的水晶。"
+	],
+	dependencies: [
+		"c5264060"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4baa40fe",
+		type: "interaction",
+		icon: "aoa3:crystal_extension_shrine",
+		match_type: "block_id",
+		match: "aoa3:crystal_extension_shrine"
+	}],
+	rewards: [{
+		uid: "7e7d3920",
+		type: "item",
+		item: "aoa3:blue_crystal",
+		count: 2
+	},
+	{
+		uid: "556cd877",
+		type: "item",
+		item: "aoa3:green_crystal",
+		count: 2
+	},
+	{
+		uid: "c80a8a4b",
+		type: "item",
+		item: "aoa3:purple_crystal",
+		count: 2
+	},
+	{
+		uid: "e3f406bf",
+		type: "item",
+		item: "aoa3:red_crystal",
+		count: 2
+	},
+	{
+		uid: "8010b1d5",
+		type: "item",
+		item: "aoa3:white_crystal",
+		count: 2
+	},
+	{
+		uid: "44435ec8",
+		type: "item",
+		item: "aoa3:yellow_crystal",
+		count: 2
+	}]
+}

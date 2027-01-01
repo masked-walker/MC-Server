@@ -1,0 +1,66 @@
+{
+	title: "监管者",
+	icon: "aoa3:ornate_guardian_statue",
+	x: -6.0d,
+	y: -8.0d,
+	shape: "octagon",
+	text: [
+		"使用生命符文重构监管者的形象，然后……无论尝试什么方式，都只能将红色渲染到监管者雕像上。",
+		"因此这种闪耀的“蜡像”只能是红色的了。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b4100a60",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_guardian_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "3b532e67",
+		type: "item",
+		items: [{
+			item: "aoa3:life_rune"
+		}],
+		count: 16L,
+		consume_items: true
+	},
+	{
+		uid: "67ab2a9a",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "c1db451b",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 8"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "9430a1fc",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}],
+		count: 2L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "fdb80fd9",
+		type: "item",
+		item: "aoa3:ornate_guardian_statue"
+	}]
+}

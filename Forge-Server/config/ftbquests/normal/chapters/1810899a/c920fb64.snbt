@@ -1,0 +1,64 @@
+{
+	title: "石巨人",
+	icon: "aoa3:ornate_kror_statue",
+	x: -2.0d,
+	y: -12.0d,
+	shape: "octagon",
+	text: [
+		"用深层那些致密岩心构建石巨人的身体，再用染料处理细节——这就完成了。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "095698ec",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_kror_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "d3f4ce2f",
+		type: "item",
+		items: [{
+			item: "aoa3:dense_rock"
+		}],
+		count: 32L,
+		consume_items: true
+	},
+	{
+		uid: "d84e1c2d",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "6afa6b0a",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 8"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "22cb99d8",
+		type: "item",
+		items: [{
+			item: "futuremc:dye 1 3"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "d5f248a4",
+		type: "item",
+		item: "aoa3:ornate_kror_statue"
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.56 Lv.59",
+	icon: "aoa3:rosite_sword",
+	x: 3.0d,
+	y: 7.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"480d7c9e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e2aaee0a",
+		type: "kill",
+		entity: "aoa3:pod_plant",
+		value: 1L
+	}]
+}

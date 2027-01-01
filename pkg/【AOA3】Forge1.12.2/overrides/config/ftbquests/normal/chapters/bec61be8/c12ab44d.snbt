@@ -1,0 +1,28 @@
+{
+	title: "卢克森的守护神",
+	x: -8.0d,
+	y: -2.5d,
+	description: "击败荣誉者",
+	text: [
+		"只有对魔力足够了解的人，才有机会接受卢克森的挑战。",
+		"在此地猎杀那些骸骨天使以获取卢克森的肯定——达到某一程度后，卢克森自然会接受你的挑战。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b8bdc470"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8d151f97",
+		type: "kill",
+		icon: "aoa3:ornate_horon_statue",
+		entity: "aoa3:horon",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "b6ed4286",
+		type: "item",
+		item: "aoa3:lunaver_coin",
+		count: 2
+	}]
+}

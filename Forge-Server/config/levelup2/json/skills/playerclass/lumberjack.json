@@ -1,0 +1,24 @@
+{
+  "name": "levelup:lumberjack",
+  "bonus": "levelup:craft_bonus",
+  "localized_name": "樵夫",
+  "description": "熊大，光头强又来砍树啦",
+  "skills": [
+    {
+      "name": "levelup:woodcutting",
+      "level": 5
+    },
+    {
+      "name": "levelup:lumbering",
+      "level": 2
+    },
+    {
+      "name": "levelup:naturalarmor",
+      "level": 1
+    },
+    {
+      "name": "levelup:fallprotect",
+      "level": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+	title: "知识之海的钓者",
+	icon: {
+		id: "minecraft:skull",
+		Damage: 3s,
+		tag: {
+			SkullOwner: {
+				Name: "Lost_Professor"
+			}
+		}
+	},
+	x: -6.0d,
+	y: 1.0d,
+	shape: "octagon",
+	description: "叙述着流淌的知识",
+	text: [
+		""
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"a4b306a9"
+	],
+	tasks: [{
+		uid: "c0311ebb",
+		type: "item",
+		items: [{
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}]
+	},
+	{
+		uid: "d90d8447",
+		type: "item",
+		items: [{
+			item: "minecraft:milk_bucket"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ba7b9aa6",
+		type: "item",
+		items: [{
+			item: "futuremc:dye 1 1"
+		}]
+	},
+	{
+		uid: "f885df2c",
+		type: "item",
+		title: "怪物的头",
+		items: [{
+			item: "minecraft:skull"
+		},
+		{
+			item: "minecraft:skull 1 1"
+		},
+		{
+			item: "minecraft:skull 1 2"
+		},
+		{
+			item: "minecraft:skull 1 4"
+		}]
+	},
+	{
+		uid: "ef5bf5c4",
+		type: "item",
+		items: [{
+			item: "minecraft:mushroom_stew"
+		}]
+	}],
+	rewards: [{
+		uid: "a608fb9d",
+		type: "item",
+		item: {
+			id: "minecraft:skull",
+			Damage: 3s,
+			tag: {
+				SkullOwner: {
+					Name: "Lost_Professor"
+				}
+			}
+		}
+	}]
+}

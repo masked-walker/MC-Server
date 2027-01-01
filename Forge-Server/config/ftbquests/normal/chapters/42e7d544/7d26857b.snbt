@@ -1,0 +1,35 @@
+{
+	title: "华之传说",
+	icon: "aoa3:precasia_grass",
+	x: -5.5d,
+	y: -3.0d,
+	shape: "hexagon",
+	description: "悠远，沧桑，来自古老的原始丛林的嗥叫",
+	text: [
+		""
+	],
+	dependencies: [
+		"269d24b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f1e254f9",
+		type: "dimension",
+		dim: 818
+	}],
+	rewards: [{
+		uid: "d40c21ec",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"我想你注意到了，旅者。这里是一片原始丛林。\\n\\n是的，原始而纯粹的丛林。\\n\\n这里的动物还保留着纯粹的野性，它们对入侵者的怒意丝毫不减。\\n\\n白骨大军的试炼，震撼大地的恐龙，都是你征服这片土地的挑战。\\n\\n去平息丛林之怒吧。\"}"
+				],
+				author: "Unknown",
+				title: "华之传说"
+			}
+		}
+	}]
+}

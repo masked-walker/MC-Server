@@ -1,0 +1,27 @@
+{
+	title: "美丽而致命",
+	x: 1.5d,
+	y: -4.5d,
+	description: "获得蘑菇孢子",
+	text: [
+		"不同于赫尔维蒂的孢子，这里的孢子色彩更艳丽。",
+		"从那些同样色彩艳丽的生物身上获得它吧。"
+	],
+	dependencies: [
+		"435cd90a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1331b2de",
+		type: "item",
+		items: [{
+			item: "aoa3:mushroom_spores"
+		}]
+	}],
+	rewards: [{
+		uid: "386be80b",
+		type: "item",
+		item: "aoa3:mushroom_spores",
+		count: 4
+	}]
+}

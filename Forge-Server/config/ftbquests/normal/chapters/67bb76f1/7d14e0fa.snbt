@@ -1,0 +1,26 @@
+{
+	x: 12.5d,
+	y: 9.0d,
+	dependencies: [
+		"3fe188ed"
+	],
+	hide: true,
+	tasks: [{
+		uid: "bdb2a68c",
+		type: "kill",
+		entity: "aoa3:refluct",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "53704323",
+		type: "item",
+		item: "aoa3:ivory",
+		count: 15
+	},
+	{
+		uid: "a23ff3c4",
+		type: "item",
+		item: "aoa3:sharp_claw",
+		count: 15
+	}]
+}

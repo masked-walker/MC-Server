@@ -1,0 +1,60 @@
+{
+	title: "看哪，抽屉！",
+	icon: {
+		id: "storagedrawers:basicdrawers",
+		Damage: 1s,
+		tag: {
+			material: "birch"
+		}
+	},
+	x: -3.0d,
+	y: 6.5d,
+	description: "获得任意一种基础抽屉",
+	text: [
+		"抽屉可以大量储存同一种东西，每一个格子可以储存一种。",
+		"抽屉可以插入升级，抽屉可以插入各种升级来提升容量或者更加智能化。",
+		"抽屉管理器可以帮助你更舒服地进行存储。",
+		"可以接入存储网络。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "9245621b",
+		type: "item",
+		title: "任意基础抽屉",
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "drawerBasic"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "f491fea4",
+		type: "item",
+		item: "minecraft:log",
+		count: 32
+	},
+	{
+		uid: "24fbfb49",
+		type: "item",
+		item: "storagedrawers:controller"
+	},
+	{
+		uid: "7c786968",
+		type: "item",
+		item: "storagedrawers:upgrade_template",
+		count: 16
+	},
+	{
+		uid: "0333ab02",
+		type: "xp",
+		xp: 25
+	}]
+}

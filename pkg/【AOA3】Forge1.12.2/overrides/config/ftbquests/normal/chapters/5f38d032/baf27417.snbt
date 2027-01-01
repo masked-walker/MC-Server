@@ -1,0 +1,16 @@
+{
+	x: -1.5d,
+	y: 0.0d,
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "5e49b22d",
+		type: "item",
+		items: [{
+			item: "aoa3:penguin_slab"
+		}]
+	}]
+}

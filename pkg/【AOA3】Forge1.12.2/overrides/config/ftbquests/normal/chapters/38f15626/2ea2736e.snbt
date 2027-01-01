@@ -1,0 +1,35 @@
+{
+	title: "宇宙之眼",
+	x: 0.0d,
+	y: 3.0d,
+	description: "获得观察者之眼",
+	text: [
+		"这是一颗“小”眼珠。",
+		"啊，旅者，我希望你注意到了在这片宇宙中漂浮的巨大眼球一样的建筑，去那里使用这颗奇特的眼球，将观察者从他的噩梦中叫醒。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b8f16669",
+		"48a2e21a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "56ad27d5",
+		type: "item",
+		items: [{
+			item: "aoa3:observing_eye"
+		}]
+	}],
+	rewards: [{
+		uid: "f022f9b2",
+		type: "item",
+		item: "aoa3:lunar_orb",
+		count: 2
+	},
+	{
+		uid: "fe8fc496",
+		type: "item",
+		item: "aoa3:moonlight_orb",
+		count: 2
+	}]
+}

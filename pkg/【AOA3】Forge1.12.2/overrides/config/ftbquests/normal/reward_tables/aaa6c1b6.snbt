@@ -1,0 +1,112 @@
+{
+	title: "饰品",
+	icon: "bountifulbaubles:amuletcross",
+	loot_size: 1,
+	rewards: [{
+		item: "bountifulbaubles:trinketballoon"
+	},
+	{
+		item: {
+			id: "bountifulbaubles:shieldcobalt",
+			tag: {
+				HideFlags: 2
+			}
+		}
+	},
+	{
+		item: "bountifulbaubles:trinketobsidianskull"
+	},
+	{
+		item: "bountifulbaubles:trinketapple"
+	},
+	{
+		item: "bountifulbaubles:trinketvitamins"
+	},
+	{
+		item: "bountifulbaubles:ringoverclocking"
+	},
+	{
+		item: "bountifulbaubles:trinketshulkerheart"
+	},
+	{
+		item: "bountifulbaubles:trinketbezoar"
+	},
+	{
+		item: "bountifulbaubles:trinketmagiclenses"
+	},
+	{
+		item: "bountifulbaubles:magicmirror"
+	},
+	{
+		item: "bountifulbaubles:wormholemirror"
+	},
+	{
+		item: "bountifulbaubles:trinketluckyhorseshoe"
+	},
+	{
+		item: "bountifulbaubles:amuletsinempty"
+	},
+	{
+		item: "bountifulbaubles:crowngold"
+	},
+	{
+		item: "bountifulbaubles:trinketbrokenheart"
+	},
+	{
+		item: "bountifulbaubles:amuletcross"
+	},
+	{
+		item: "bountifulbaubles:flaregun"
+	},
+	{
+		item: "artifacts:feral_claws"
+	},
+	{
+		item: "artifacts:bubble_wrap"
+	},
+	{
+		item: "artifacts:lucky_clover"
+	},
+	{
+		item: "artifacts:fire_gauntlet"
+	},
+	{
+		item: "artifacts:power_glove"
+	},
+	{
+		item: "artifacts:mechanical_glove"
+	},
+	{
+		item: "artifacts:antidote_vessel"
+	},
+	{
+		item: "artifacts:pocket_piston"
+	},
+	{
+		item: "artifacts:bottled_cloud"
+	},
+	{
+		item: "artifacts:bottled_fart"
+	},
+	{
+		item: "artifacts:whoopie_cushion"
+	},
+	{
+		item: "artifacts:drinking_hat"
+	},
+	{
+		item: "artifacts:shock_pendant"
+	},
+	{
+		item: "artifacts:flame_pendant"
+	},
+	{
+		item: "artifacts:thorn_pendant"
+	},
+	{
+		item: "artifacts:panic_necklace"
+	},
+	{
+		item: "artifacts:star_cloak"
+	}]
+}

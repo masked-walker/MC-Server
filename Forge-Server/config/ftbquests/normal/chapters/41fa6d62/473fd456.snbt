@@ -1,0 +1,59 @@
+{
+	title: "条条框框",
+	x: -5.5d,
+	y: 0.0d,
+	description: "制作一个框架",
+	text: [
+		"经过某位高人的指点，我知道了这材料可以用于制作“框架”。就类似于匠魂的模具。",
+		"不过一般的工作台还处理不了这堆材料，于是我上个铁斧，拿个剪刀，做一个专门用来处理这东西的框架工作台。",
+		"硬家伙就是好使，效果显著。我也试着做出了我的第一个框架。",
+		"不难的，你也来试试。"
+	],
+	dependencies: [
+		"b95733a6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "eeb62763",
+		type: "item",
+		title: "框架",
+		items: [{
+			item: "aoa3:archergun_frame"
+		},
+		{
+			item: "aoa3:blaster_frame"
+		},
+		{
+			item: "aoa3:boots_frame"
+		},
+		{
+			item: "aoa3:leggings_frame"
+		},
+		{
+			item: "aoa3:chestplate_frame"
+		},
+		{
+			item: "aoa3:helmet_frame"
+		},
+		{
+			item: "aoa3:cannon_frame"
+		},
+		{
+			item: "aoa3:gun_frame"
+		},
+		{
+			item: "aoa3:shotgun_frame"
+		},
+		{
+			item: "aoa3:sniper_frame"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4a017542",
+		type: "item",
+		item: "aoa3:scrap_metal",
+		count: 8
+	}]
+}

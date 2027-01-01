@@ -1,0 +1,65 @@
+{
+	title: "蜂王",
+	icon: "aoa3:ornate_hive_king_statue",
+	disable_toast: true,
+	x: 6.0d,
+	y: -12.0d,
+	shape: "octagon",
+	text: [
+		"蜂王本身就是一大堆蜂巢的集合体。",
+		"好像不太完美……随便染个色就能很像啦。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	tasks: [{
+		uid: "b43800df",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_hive_king_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "e7457ed7",
+		type: "item",
+		items: [{
+			item: "aoa3:hive_egg"
+		}],
+		count: 32L,
+		consume_items: true
+	},
+	{
+		uid: "5f219b01",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "52385e50",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 9"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "ba14e07e",
+		type: "item",
+		items: [{
+			item: "futuremc:dye"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "f5bd39e1",
+		type: "item",
+		item: "aoa3:ornate_hive_king_statue"
+	}]
+}

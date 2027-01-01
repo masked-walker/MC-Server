@@ -1,0 +1,42 @@
+{
+	title: "月之力",
+	x: -7.0d,
+	y: 4.5d,
+	shape: "rsquare",
+	description: "获得其中一件月球套装部件",
+	text: [
+		"是的，旅者，你所拿到的这几种宝珠都曾是某个小星球的一部分。",
+		"在月球发射台上摆放这五种宝珠——月光，黑光，黄昏，烈阳。",
+		"此时激活月球创造祭坛，会将所有宝珠的力量融合起来，产生这种凝结着纯粹的月之力的护甲。",
+		"但融合的结果是随机的，没人知道你会获得哪一部分。"
+	],
+	dependencies: [
+		"af24acf1",
+		"e3238811",
+		"6df07f4b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "72b23931",
+		type: "item",
+		items: [{
+			item: "aoa3:lunar_helmet"
+		},
+		{
+			item: "aoa3:lunar_chestplate"
+		},
+		{
+			item: "aoa3:lunar_legs"
+		},
+		{
+			item: "aoa3:lunar_boots"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2aa54861",
+		type: "item",
+		item: "aoa3:lunaver_coin"
+	}]
+}

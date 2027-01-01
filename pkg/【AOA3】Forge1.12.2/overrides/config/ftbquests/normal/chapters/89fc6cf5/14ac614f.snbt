@@ -1,0 +1,89 @@
+{
+	title: "老工匠 · 未知",
+	icon: "aoa3:toxic_lump",
+	x: 20.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自未知的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "455ebe64",
+		type: "item",
+		items: [{
+			id: "aoa3:sludge_sniper",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:vile_vanquisher",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:hunters_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:toxic_terrorizer",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:eradicator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:viral_archergun",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "90a51211",
+		type: "item",
+		items: [{
+			item: "aoa3:face_mask"
+		},
+		{
+			item: "aoa3:fungal_chestplate"
+		},
+		{
+			item: "aoa3:fungal_legs"
+		},
+		{
+			item: "aoa3:poison_helmet"
+		},
+		{
+			item: "aoa3:poison_chestplate"
+		},
+		{
+			item: "aoa3:poison_legs"
+		},
+		{
+			item: "aoa3:poison_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8f6d3218",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

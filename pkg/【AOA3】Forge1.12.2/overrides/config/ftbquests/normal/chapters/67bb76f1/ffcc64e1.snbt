@@ -1,0 +1,20 @@
+{
+	x: 0.0d,
+	y: 9.0d,
+	dependencies: [
+		"480d7c9e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7782d003",
+		type: "kill",
+		entity: "aoa3:gingerbird",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "09958e20",
+		type: "item",
+		item: "aoa3:gingerbread_wing",
+		count: 12
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	title: "闪耀的矿石",
+	x: 2.0d,
+	y: 6.5d,
+	description: "隐匿在阴暗维度里的闪耀矿石。经过不知多少年的采掘，这种矿石已从地层中永远消失，但是你还是有办法去获得一点的。",
+	dependencies: [
+		"f04600b0"
+	],
+	tasks: [{
+		uid: "28480291",
+		type: "item",
+		items: [{
+			item: "contenttweaker:sparklite_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "4c831c89",
+		type: "item",
+		item: "contenttweaker:sparklite_ore",
+		count: 4
+	}]
+}

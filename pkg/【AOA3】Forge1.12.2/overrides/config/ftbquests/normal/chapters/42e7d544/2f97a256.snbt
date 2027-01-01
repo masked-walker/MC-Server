@@ -1,0 +1,30 @@
+{
+	title: "面对狂轰滥炸",
+	x: 0.0d,
+	y: -3.0d,
+	description: "获得爆炸宝石",
+	text: [
+		"是的，我知道，旅者。这很疯狂。",
+		"三种蠕变宝石与不稳定火药融合成这样一颗巨大的宝石。",
+		"这颗亚稳定态在蠕变祭坛可以完整激发这种宝石的力量，巨大畸形的爬行者便会闻声赶来。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b37093a8",
+		"ec0965f9"
+	],
+	hide: true,
+	tasks: [{
+		uid: "18dfd5c2",
+		type: "item",
+		items: [{
+			item: "aoa3:explosive_gems"
+		}]
+	}],
+	rewards: [{
+		uid: "7d7de76b",
+		type: "item",
+		item: "aoa3:explosive_gems",
+		count: 2
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	x: -1.0d,
+	y: 8.5d,
+	dependencies: [
+		"480d7c9e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8b13d22d",
+		type: "kill",
+		entity: "aoa3:cane_bug",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "fb133f7d",
+		type: "item",
+		item: "aoa3:candy_cane",
+		count: 12
+	}]
+}

@@ -1,0 +1,52 @@
+{
+	title: "喵喵喵喵~",
+	x: -9.0d,
+	y: 12.5d,
+	shape: "rsquare",
+	description: "获得彩虹旅行者背包",
+	text: [
+		"§4喵§6喵§e喵§2喵§3喵§1~§5喵§4喵§6喵§e~§2喵§3喵§1~§5喵§4喵§6喵§e喵§2喵§3喵§1喵§5~§4喵§6喵§e喵§2喵§3喵§1喵§5喵§1喵§6~"
+	],
+	dependencies: [
+		"11b572cb"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0b68b910",
+		type: "item",
+		items: [{
+			item: "travelersbackpack:travelers_backpack 1 57"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "12eeee5f",
+		type: "item",
+		item: "minecraft:jukebox"
+	},
+	{
+		uid: "18843842",
+		type: "item",
+		item: "minecraft:record_cat"
+	},
+	{
+		uid: "808fb582",
+		type: "xp",
+		xp: 233
+	},
+	{
+		uid: "248639e2",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	title: "食堂凶器",
+	x: -7.0d,
+	y: 8.5d,
+	description: "获得硬得难以置信的小麦棒",
+	text: [
+		"虽然它现在这样子，但是经过心灵手巧的你的烹饪，它也能成为一道美味。",
+		"最终的成品比你想象的美味，且耐吃，而且营养丰富，多次食用它也不会感到营养不均衡。",
+		"这东西你只能在各种遗迹中找到。",
+		"§7§o§m废话，没有点年头也不至于硬成这样§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8e2c9b4f",
+		type: "item",
+		items: [{
+			item: "tconstruct:spaghetti"
+		}]
+	}],
+	rewards: [{
+		uid: "0f97c7fc",
+		type: "xp",
+		xp: 100
+	}]
+}

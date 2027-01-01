@@ -1,0 +1,33 @@
+{
+	title: "怪物猎人 I",
+	icon: "minecraft:wooden_sword",
+	x: -1.0d,
+	y: 1.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "d17c9903",
+		type: "item",
+		items: [{
+			item: "minecraft:rotten_flesh"
+		}],
+		count: 32L
+	},
+	{
+		uid: "a23fcc62",
+		type: "item",
+		items: [{
+			item: "minecraft:bone"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "5585fc91",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 6
+	}]
+}

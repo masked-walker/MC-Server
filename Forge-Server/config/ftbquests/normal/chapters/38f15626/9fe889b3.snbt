@@ -1,0 +1,28 @@
+{
+	title: "固体魔力",
+	x: 1.5d,
+	y: -6.0d,
+	description: "获得符文能量",
+	text: [
+		"哦，这确实是魔法。",
+		"符境的空气中都充满魔力的气息，而符境的生物无不利用这些弥散的魔力进行各种活动。",
+		"当这些生物死亡时，其体内蕴含的魔力会凝结成这样固态的一小块。"
+	],
+	dependencies: [
+		"64917d90"
+	],
+	hide: true,
+	tasks: [{
+		uid: "34366573",
+		type: "item",
+		items: [{
+			item: "aoa3:runic_energy"
+		}]
+	}],
+	rewards: [{
+		uid: "0042b852",
+		type: "item",
+		item: "aoa3:runic_energy",
+		count: 4
+	}]
+}

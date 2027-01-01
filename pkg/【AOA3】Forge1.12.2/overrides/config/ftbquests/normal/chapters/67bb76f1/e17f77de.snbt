@@ -1,0 +1,32 @@
+{
+	x: 1.0d,
+	y: -6.0d,
+	dependencies: [
+		"282ba678"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5647d765",
+		type: "kill",
+		entity: "aoa3:skeletal_cowman",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "4e0ec74d",
+		type: "item",
+		item: "minecraft:bone",
+		count: 3
+	},
+	{
+		uid: "d1378d5e",
+		type: "item",
+		item: "aoa3:holly_arrow",
+		count: 8
+	},
+	{
+		uid: "bb697c54",
+		type: "item",
+		item: "minecraft:leather",
+		count: 2
+	}]
+}

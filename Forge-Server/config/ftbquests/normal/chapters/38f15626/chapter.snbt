@@ -1,0 +1,7 @@
+{
+	title: "第三层级",
+	icon: "aoa3:shadow_sword",
+	always_invisible: false,
+	group: 1106931042,
+	default_quest_shape: ""
+}

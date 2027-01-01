@@ -1,0 +1,27 @@
+{
+	title: "符文的力量",
+	x: 0.0d,
+	y: 2.0d,
+	description: "制作符文，涉猎魔力",
+	text: [
+		"你应该去寻找“符文祭坛”这样东西。",
+		"利用符文祭坛制作符文能让你获得魔力经验，你必须积攒经验才能制作更高级的符文。",
+		"你必须达到70级魔力等级才能挑战荣誉者……话说回来，符文的获取方式实在太多了，也许亲手制作符文才是最不值得的那个……"
+	],
+	dependencies: [
+		"ec7e0ecd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a787402e",
+		type: "item",
+		items: [{
+			item: "aoa3:unpowered_rune"
+		}]
+	}],
+	rewards: [{
+		uid: "ff56a6d4",
+		type: "item",
+		item: "aoa3:small_skill_crystal"
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.71",
+	icon: "aoa3:jade_sword",
+	x: 9.0d,
+	y: 7.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"cf3c89c0"
+	],
+	hide: true,
+	tasks: [{
+		uid: "77267651",
+		type: "kill",
+		entity: "aoa3:faceless_floater",
+		value: 1L
+	}]
+}

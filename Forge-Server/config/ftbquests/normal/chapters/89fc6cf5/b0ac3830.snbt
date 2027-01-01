@@ -1,0 +1,86 @@
+{
+	title: "炼金术士 IV",
+	icon: "quark:golden_frog_leg",
+	x: 6.0d,
+	y: 0.0d,
+	shape: "diamond",
+	dependencies: [
+		"073f6c63"
+	],
+	tasks: [{
+		uid: "8ad9f737",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:strong_repair"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ff7843e9",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:strong_iron_skin"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "12a2bebc",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:long_step_up"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f214a861",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:long_reach"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "5a67ea90",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:long_climb"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "29c665b7",
+		type: "item",
+		item: "quark:golden_frog_leg"
+	},
+	{
+		uid: "0a9f1930",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 6
+	}]
+}

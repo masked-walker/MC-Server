@@ -1,0 +1,57 @@
+{
+	title: "糖果巨人",
+	icon: "aoa3:ornate_cotton_candor_statue",
+	x: 6.0d,
+	y: -8.0d,
+	shape: "octagon",
+	text: [
+		"巨大蓬松又粘人的身体，这是糖果巨人最大的特点，这些特点与棉花糖完全相同。",
+		"再来一些酸糖作为点缀，一个缩小版的糖果巨人就完成了。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "cf43b2d4",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_cotton_candor_statue"
+		}],
+		count: 4L,
+		consume_items: true
+	},
+	{
+		uid: "11cf463f",
+		type: "item",
+		items: [{
+			item: "aoa3:pink_cotton_candy"
+		}],
+		count: 64L,
+		consume_items: true
+	},
+	{
+		uid: "f2c73a7f",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "0c64482b",
+		type: "item",
+		items: [{
+			item: "aoa3:sour_candy"
+		}],
+		count: 32L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "be1e6052",
+		type: "item",
+		item: "aoa3:ornate_cotton_candor_statue"
+	}]
+}

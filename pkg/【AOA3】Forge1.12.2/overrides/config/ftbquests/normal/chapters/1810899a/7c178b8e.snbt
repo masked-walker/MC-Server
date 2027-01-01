@@ -1,0 +1,67 @@
+{
+	title: "斩首",
+	icon: "aoa3:ornate_clunkhead_statue",
+	x: -2.0d,
+	y: -4.0d,
+	shape: "octagon",
+	text: [
+		"我之前也很好奇这个大家伙的身体究竟是什么材质构成的，后来发现这个家伙身上根本都是蓝宝石和青晶石。",
+		"所以使用昂贵的蓝宝石才能完美展现其原始形态。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "92dfa023",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_clunkhead_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "433ff87f",
+		type: "item",
+		items: [{
+			item: "aoa3:runic_sword"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "79c982c5",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "1b79ff96",
+		type: "item",
+		items: [{
+			item: "aoa3:sapphire"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "ddcf8926",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 4"
+		}],
+		count: 2L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "04845741",
+		type: "item",
+		item: "aoa3:ornate_clunkhead_statue"
+	}]
+}

@@ -1,0 +1,59 @@
+{
+	title: "饥者歌其食 II",
+	icon: "minecraft:apple",
+	x: 1.0d,
+	y: 3.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"169f81d4"
+	],
+	tasks: [{
+		uid: "7fff1134",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_chicken"
+		}],
+		count: 24L
+	},
+	{
+		uid: "562b4855",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_porkchop"
+		}],
+		count: 24L
+	},
+	{
+		uid: "e3a15c03",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_beef"
+		}],
+		count: 24L
+	},
+	{
+		uid: "cd684840",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_mutton"
+		}],
+		count: 24L
+	},
+	{
+		uid: "fba44c31",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_rabbit"
+		}],
+		count: 12L
+	}],
+	rewards: [{
+		uid: "03178ce2",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	}]
+}

@@ -1,0 +1,37 @@
+{
+	title: "娱之玩具",
+	icon: "aoa3:celeve_stem",
+	x: 6.5d,
+	y: 1.5d,
+	shape: "hexagon",
+	description: "混乱，疯狂，欢迎来到这个娱乐至死的世代。",
+	text: [
+		""
+	],
+	dependencies: [
+		"bf850f9a"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "cb54629f",
+		type: "dimension",
+		dim: 804
+	}],
+	rewards: [{
+		uid: "704a8bae",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"普洛顿这个家伙总是喜欢搞一些奇怪的玩意儿。正因为他百无聊赖，这个维度就此诞生。\\n\\n各式各样的小丑尽情表演，意图取悦这位无聊的神祇。\\n\\n他们尽忠尽职，毫无怨言。日复一日，年复一年。\\n\\n但是，多么能隐忍的人，也会有失去耐心的一天。\"}",
+					"{\"text\":\"旅者，来到这里就不要惦记着娱乐了。这些失去理智的演员还需要有人平复他们躁动的情绪。\"}"
+				],
+				author: "Unknown",
+				title: "娱之玩具"
+			}
+		}
+	}]
+}

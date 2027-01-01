@@ -1,0 +1,27 @@
+{
+	title: "矿工的使命",
+	x: -2.0d,
+	y: 0.0d,
+	description: "石头中的发现",
+	text: [
+		"如果你第一次在挖矿时听到“叮”的一声，你一定会被吓一跳。",
+		"所以提前在这里告诉你让你有个心理准备。",
+		"顺带一提，小心地下的怪物。"
+	],
+	dependencies: [
+		"ec7e0ecd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a0394427",
+		type: "interaction",
+		icon: "minecraft:stone",
+		match_type: "block_id",
+		match: "minecraft:stone"
+	}],
+	rewards: [{
+		uid: "40b63036",
+		type: "item",
+		item: "aoa3:small_skill_crystal"
+	}]
+}

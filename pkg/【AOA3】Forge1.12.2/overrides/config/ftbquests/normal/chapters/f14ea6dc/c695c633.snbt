@@ -1,0 +1,58 @@
+{
+	title: "狗狗之家",
+	icon: {
+		id: "doggytalents:dog_bed",
+		tag: {
+			doggytalents: {
+				casingId: "minecraft:planks.0",
+				beddingId: "minecraft:wool.0"
+			}
+		}
+	},
+	x: 7.0d,
+	y: 10.5d,
+	description: "给你的狗狗准备一个家",
+	text: [
+		"人不能居无定所，四处漂泊。狗也一样。",
+		"给它一个温馨的小家，正如你要给自己搭窝一样。"
+	],
+	dependencies: [
+		"3ed1ff5b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e75d7454",
+		type: "item",
+		items: [{
+			item: "doggytalents:food_bowl"
+		}]
+	},
+	{
+		uid: "8da8e6f8",
+		type: "item",
+		items: [{
+			item: "doggytalents:dog_bath"
+		}]
+	},
+	{
+		uid: "64c4af24",
+		type: "item",
+		title: "狗窝(任意一种)",
+		items: [{
+			id: "doggytalents:dog_bed",
+			tag: {
+				doggytalents: {
+					casingId: "minecraft:planks.2",
+					beddingId: "minecraft:wool.10"
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d81e2c7d",
+		type: "item",
+		item: "doggytalents:training_treat",
+		count: 4
+	}]
+}

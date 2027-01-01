@@ -1,0 +1,27 @@
+{
+	x: -6.0d,
+	y: -3.0d,
+	dependencies: [
+		"d313244c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8267c878",
+		type: "kill",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "aoa3:void_walker"
+				}
+			}
+		},
+		entity: "aoa3:void_walker",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "00c8b43a",
+		type: "xp",
+		xp: 16
+	}]
+}

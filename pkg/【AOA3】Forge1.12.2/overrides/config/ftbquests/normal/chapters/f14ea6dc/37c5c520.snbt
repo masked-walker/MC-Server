@@ -1,0 +1,28 @@
+{
+	title: "甜品可以抚平一切伤口",
+	x: 4.5d,
+	y: 10.5d,
+	description: "获得蛋糕，可以用来治愈重伤的狗狗",
+	text: [
+		"你的狗狗饱经战乱，拖着伤痕累累的身躯，尽忠尽职。",
+		"坚强的它不甘死去，但还是希望得到你的抚慰。",
+		"记得给它些好吃的，它一定会开心得活蹦乱跳的。"
+	],
+	dependencies: [
+		"3ed1ff5b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c54ba830",
+		type: "item",
+		items: [{
+			item: "minecraft:cake"
+		}]
+	}],
+	rewards: [{
+		uid: "95318585",
+		type: "item",
+		item: "doggytalents:training_treat",
+		count: 4
+	}]
+}

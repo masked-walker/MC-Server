@@ -1,0 +1,55 @@
+{
+	title: "老工匠 · 秘境",
+	icon: "aoa3:mushroom_spores",
+	x: 22.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自秘境的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "e6c5cdce",
+		type: "item",
+		items: [{
+			id: "aoa3:bayonette_sr",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:krilinator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:poison_plunger",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "8d5498bc",
+		type: "item",
+		items: [{
+			item: "aoa3:fungal_helmet"
+		},
+		{
+			item: "aoa3:fungal_boots"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a242b2ae",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

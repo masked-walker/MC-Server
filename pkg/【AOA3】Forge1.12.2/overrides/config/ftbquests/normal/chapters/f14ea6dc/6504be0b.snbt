@@ -1,0 +1,38 @@
+{
+	title: "滑翔，好耶！",
+	x: -9.0d,
+	y: 8.5d,
+	description: "获得滑翔翼",
+	text: [
+		"在你拥有鞘翅之前，你可以利用这个来进行一些“滑翔”一类的操作。",
+		"虽然并不能像鞘翅那样利用烟花火箭到处乱飞，但最起码可以为你提供一点便利……还有从高处跌落时的防护。",
+		"在空中手持滑翔翼右键即可展开滑翔翼进行滑翔。将快捷栏切换到其他格子会立刻停止滑翔。",
+		"建议配合史莱姆弹弓。",
+		"§7§m§o你感受到了动能§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2a65ef58",
+		type: "item",
+		items: [{
+			item: "openglider:hang_glider_basic"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4ea2a624",
+		type: "item",
+		item: "minecraft:iron_ingot",
+		count: 2
+	},
+	{
+		uid: "16dc2f2e",
+		type: "xp",
+		xp: 60
+	}]
+}

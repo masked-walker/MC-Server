@@ -1,0 +1,85 @@
+{
+	title: "超大的浴池",
+	icon: "tconstruct:smeltery_controller",
+	x: 9.0d,
+	y: 4.5d,
+	description: "获得冶炼炉相关的物品",
+	text: [
+		"你发现了金属材料的性能要明显好于木头和石头，为了能使用强大的金属，你需要想办法让坚硬的金属变得柔软可塑。",
+		"那就让它们泡个热水澡吧！",
+		"不是很推荐自己亲身体验该热水澡。",
+		"§7§o§m不过可以让别人试一试。§r"
+	],
+	dependencies: [
+		"d49b89e6",
+		"617cbcd2"
+	],
+	tasks: [{
+		uid: "d1bc26bb",
+		type: "item",
+		items: [{
+			item: "tconstruct:smeltery_controller"
+		}]
+	},
+	{
+		uid: "8b2ffae1",
+		type: "item",
+		items: [{
+			item: "tconstruct:seared_tank 1 1"
+		}]
+	},
+	{
+		uid: "f50bddbb",
+		type: "item",
+		items: [{
+			item: "tconstruct:seared 1 3"
+		}],
+		count: 4L
+	},
+	{
+		uid: "b6755a4b",
+		type: "item",
+		items: [{
+			item: "tconstruct:casting 1 1"
+		}]
+	},
+	{
+		uid: "346da6e0",
+		type: "item",
+		items: [{
+			item: "tconstruct:casting"
+		}]
+	},
+	{
+		uid: "46b2c2d6",
+		type: "item",
+		items: [{
+			item: "tconstruct:faucet"
+		}],
+		count: 2L
+	},
+	{
+		uid: "fa337859",
+		type: "item",
+		items: [{
+			item: "tconstruct:smeltery_io"
+		}]
+	}],
+	rewards: [{
+		uid: "83955d31",
+		type: "item",
+		item: "tconstruct:materials",
+		count: 64
+	},
+	{
+		uid: "cb5c9cb2",
+		type: "item",
+		item: "tconstruct:seared 1 3",
+		count: 32
+	},
+	{
+		uid: "81c715e7",
+		type: "xp",
+		xp: 100
+	}]
+}

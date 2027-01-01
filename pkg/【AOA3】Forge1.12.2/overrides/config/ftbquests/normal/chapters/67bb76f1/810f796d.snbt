@@ -1,0 +1,32 @@
+{
+	x: 3.0d,
+	y: 0.0d,
+	dependencies: [
+		"c4a94e7a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "08a6af9a",
+		type: "kill",
+		entity: "aoa3:jawe",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "7a160406",
+		type: "item",
+		item: "aoa3:sharp_claw",
+		count: 3
+	},
+	{
+		uid: "a635b2a1",
+		type: "item",
+		item: "aoa3:ivory",
+		count: 3
+	},
+	{
+		uid: "ee63c439",
+		type: "item",
+		item: "aoa3:bloodstone",
+		count: 3
+	}]
+}

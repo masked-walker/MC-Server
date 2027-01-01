@@ -1,0 +1,20 @@
+{
+	x: 9.0d,
+	y: 6.0d,
+	dependencies: [
+		"0161293f"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c9d65bac",
+		type: "kill",
+		entity: "aoa3:faceless_floater",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "6b259db7",
+		type: "item",
+		item: "aoa3:ghoulish_ingot",
+		count: 6
+	}]
+}

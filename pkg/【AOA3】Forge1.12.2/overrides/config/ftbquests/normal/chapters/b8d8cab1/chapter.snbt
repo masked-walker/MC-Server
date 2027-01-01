@@ -1,0 +1,7 @@
+{
+	title: "第二层级",
+	icon: "aoa3:crystallite_sword",
+	always_invisible: false,
+	group: 1106931042,
+	default_quest_shape: ""
+}

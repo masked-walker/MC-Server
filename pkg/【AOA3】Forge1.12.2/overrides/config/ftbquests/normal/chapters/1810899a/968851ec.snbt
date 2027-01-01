@@ -1,0 +1,47 @@
+{
+	title: "欧皇的最终梦想",
+	x: -6.0d,
+	y: 6.0d,
+	shape: "rsquare",
+	description: "嵌！宝！乐！透！旗！帜！",
+	text: [
+		"每次乐透中奖时，你都会获得一个乐透旗帜。",
+		"九个旗帜合成镀金旗帜。",
+		"九个镀金旗帜合成镶钻旗帜。",
+		"九个镶钻旗帜合成嵌宝旗帜。",
+		"如果你是欧皇……嗯……如果你是，那你一定能拿到它。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"5c640ada"
+	],
+	tasks: [{
+		uid: "321929f9",
+		type: "item",
+		items: [{
+			item: "aoa3:bejewelled_lotto_banner"
+		}]
+	}],
+	rewards: [{
+		uid: "7f63e59d",
+		type: "item",
+		item: "aoa3:lunaver_coin",
+		count: 4
+	},
+	{
+		uid: "e7046013",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

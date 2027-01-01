@@ -1,0 +1,16 @@
+{
+	x: -1.5d,
+	y: 10.5d,
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "5f6f8ad2",
+		type: "item",
+		items: [{
+			item: "aoa3:goofer_slab"
+		}]
+	}]
+}

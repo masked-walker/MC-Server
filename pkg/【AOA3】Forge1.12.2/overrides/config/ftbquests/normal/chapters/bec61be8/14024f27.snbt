@@ -1,0 +1,27 @@
+{
+	title: "屠戮",
+	x: 4.0d,
+	y: 0.0d,
+	description: "击败虐杀者",
+	text: [
+		"不朽之地的强者之一。",
+		"他的强力的气场可以霸蛮地将你拖拽至他的身边，请小心，旅者。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"1f78dac8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e2a7bb7a",
+		type: "kill",
+		icon: "aoa3:ornate_klobber_statue",
+		entity: "aoa3:klobber",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "0783eb85",
+		type: "xp",
+		xp: 40
+	}]
+}

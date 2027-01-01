@@ -1,0 +1,47 @@
+{
+	x: -2.0d,
+	y: 2.0d,
+	shape: "rsquare",
+	description: "获得神秘斧",
+	text: [
+		"你必须在达到95以上的砍伐等级时才有可能获得神秘斧。",
+		"你问我获取方式？当然是继续砍树啦！",
+		"ADD：这把斧子的效果多数情况下可以被匠魂的伐木斧所替代(但是它的挖掘速度实在快)。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"5848c751"
+	],
+	hide: true,
+	tasks: [{
+		uid: "63c6c68f",
+		type: "item",
+		items: [{
+			item: "aoa3:occult_axe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8ae5da73",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 10
+	},
+	{
+		uid: "477f46bc",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

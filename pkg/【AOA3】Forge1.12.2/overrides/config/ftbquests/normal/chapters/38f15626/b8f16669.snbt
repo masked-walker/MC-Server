@@ -1,0 +1,41 @@
+{
+	title: "月球之核",
+	x: -3.5d,
+	y: 3.5d,
+	description: "在月球的某个星球中心发现月光宝珠",
+	text: [
+		"并非每个星球都是这样。",
+		"只有那些拥有巨大质量的致密星球才会在中心产生这样的核心——这很少见，但它们与一般的星球在外表上看起来都差不多。",
+		"这些特殊的核心蕴含着召唤观察者的强大能量，旅者，如果你在挖开某颗星球时意外看见了它们，请务必采掘下来。"
+	],
+	dependencies: [
+		"c0503379"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1fa84b24",
+		type: "item",
+		items: [{
+			item: "aoa3:lunar_orb"
+		}]
+	},
+	{
+		uid: "1e673144",
+		type: "item",
+		items: [{
+			item: "aoa3:moonlight_orb"
+		}]
+	}],
+	rewards: [{
+		uid: "23efc13e",
+		type: "item",
+		item: "aoa3:lunar_orb",
+		count: 4
+	},
+	{
+		uid: "d4efb6bf",
+		type: "item",
+		item: "aoa3:moonlight_orb",
+		count: 4
+	}]
+}

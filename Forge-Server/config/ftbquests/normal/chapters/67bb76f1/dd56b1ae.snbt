@@ -1,0 +1,25 @@
+{
+	x: 9.5d,
+	y: -2.0d,
+	dependencies: [
+		"b36395a7"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8247691d",
+		type: "kill",
+		entity: "aoa3:diocus",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "81038bfa",
+		type: "xp",
+		xp: 192
+	},
+	{
+		uid: "b441d7e9",
+		type: "item",
+		item: "minecraft:string",
+		count: 9
+	}]
+}

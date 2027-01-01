@@ -1,0 +1,65 @@
+{
+	title: "粉碎",
+	icon: "aoa3:ornate_smash_statue",
+	x: -6.0d,
+	y: -12.0d,
+	shape: "octagon",
+	text: [
+		"一把粉碎曾经使用的武器，这足以让原本的雕像变得火灵活现，再将雕像涂上粉碎的颜色，完美。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8c953f89",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_smash_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "ddc80f44",
+		type: "item",
+		items: [{
+			item: "aoa3:troll_basher_axe"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "89ce8056",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "cb1dcc6b",
+		type: "item",
+		items: [{
+			item: "futuremc:dye 1 2"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "eade4598",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 2"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "7e0f6a69",
+		type: "item",
+		item: "aoa3:ornate_smash_statue"
+	}]
+}

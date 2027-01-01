@@ -1,0 +1,35 @@
+{
+	title: "月之意志",
+	x: -1.5d,
+	y: 6.0d,
+	description: "在扎尔村找到扎尔赋灵师，并与其交流。",
+	text: [
+		"作为扎尔村中最年长的住民之一，扎尔赋灵师了解很多关于这个世界的事。",
+		"旅者，你应该试着跟他交谈。"
+	],
+	dependencies: [
+		"c0503379"
+	],
+	hide: true,
+	tasks: [{
+		uid: "19fd0578",
+		type: "interaction",
+		title: "与扎尔赋灵师交谈",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "aoa3:zal_spellbinder"
+				}
+			}
+		},
+		match_type: "entity_id",
+		match: "aoa3:zal_spellbinder"
+	}],
+	rewards: [{
+		uid: "ede12aab",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 8
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	title: "我不怕你！",
+	x: -0.5d,
+	y: 5.5d,
+	description: "杀死一个敌对生物",
+	text: [
+		"这个世界的危险不能只靠逃避解决，也要学会给它们一拳。或者，好几拳。"
+	],
+	dependencies: [
+		"c3513e5f"
+	],
+	tasks: [{
+		uid: "5a05c830",
+		type: "advancement",
+		advancement: "minecraft:adventure/kill_a_mob",
+		criterion: ""
+	}]
+}

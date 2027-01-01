@@ -1,0 +1,26 @@
+{
+	title: "稳固",
+	x: 8.0d,
+	y: -4.0d,
+	description: "击败抵御者",
+	text: [
+		"不朽之地的强者之一。",
+		"他会将敌人对他造成的伤害如数奉还。"
+	],
+	dependencies: [
+		"14024f27"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c9cde3e5",
+		type: "kill",
+		icon: "aoa3:ornate_proshield_statue",
+		entity: "aoa3:proshield",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "21da69b5",
+		type: "xp",
+		xp: 40
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	title: "坐下来喝杯茶吧！",
+	icon: "aoa3:tea",
+	x: -1.5d,
+	y: 0.5d,
+	description: "你该试试自己亲手泡茶",
+	text: [
+		"考虑到你可能在获得茶台之前就拿到了不知道从哪里来的茶，我没有将茶台作为这个任务的前置(doge)。",
+		"在茶台中用桶放入水，在身上有茶叶的情况下用空杯右键即可为你自己泡一杯茶。",
+		"往茶里加入天然西瓜或者神秘菇会给茶添加特别的功效。",
+		"还有一件事，喝茶消食这件事不是没有道理的。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "909a07b9",
+		type: "checkmark",
+		title: "点击即可完成"
+	}],
+	rewards: [{
+		uid: "18ca5ac1",
+		type: "item",
+		item: "aoa3:cup",
+		count: 6
+	}]
+}

@@ -1,0 +1,138 @@
+{
+	title: "项圈",
+	loot_size: 1,
+	rewards: [{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 16383998
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 16351261
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 13061821
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 3847130
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 16701501
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 8439583
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 15961002
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 4673362
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 10329495
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 1481884
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 8991416
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 3949738
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 8606770
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 6192150
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 11546150
+			}
+		}
+	},
+	{
+		item: {
+			id: "doggytalents:wool_collar",
+			tag: {
+				collar_colour: 1908001
+			}
+		}
+	},
+	{
+		item: "doggytalents:spotted_collar"
+	},
+	{
+		item: "doggytalents:multicoloured_collar"
+	}]
+}

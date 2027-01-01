@@ -1,0 +1,24 @@
+{
+	title: "唤起童年",
+	x: 3.0d,
+	y: 0.0d,
+	description: "获得玩具飞机",
+	text: [
+		"玩具世界有一位老牌演员。时隔千年，陀螺仪还是尽职地开着自己的飞机四处翻飞炫技，取悦观众。",
+		"如果你想观赏表演，拿着他最喜欢的玩具飞机叫他来吧。但他最近脾气不太好，你可要小心一点。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"1cea3ed1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3055f9b9",
+		type: "item",
+		items: [{
+			item: "aoa3:toy_gyrocopter"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

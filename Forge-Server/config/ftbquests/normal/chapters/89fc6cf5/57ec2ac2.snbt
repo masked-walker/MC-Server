@@ -1,0 +1,101 @@
+{
+	title: "老工匠 · 二阶",
+	icon: {
+		id: "tconstruct:hammer",
+		tag: {
+			TinkerData: {
+				Materials: [
+					"mystite",
+					"mystite",
+					"mystite",
+					"mystite"
+				],
+				Modifiers: []
+			},
+			Stats: {
+				FreeModifiers: 3,
+				MiningSpeed: 8.7f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 4.3f,
+				Durability: 2782
+			},
+			Special: {
+				Categories: [
+					"tool",
+					"weapon",
+					"aoe",
+					"harvest"
+				]
+			},
+			Modifiers: [{
+				identifier: "laced",
+				color: -9699394,
+				level: 1
+			},
+			{
+				identifier: "global",
+				color: -9699394,
+				level: 1
+			},
+			{
+				identifier: "toxic",
+				color: -9699394,
+				level: 1
+			}],
+			StatsOriginal: {
+				FreeModifiers: 3,
+				MiningSpeed: 8.7f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 4.3f,
+				Durability: 2782
+			},
+			Traits: [
+				"laced",
+				"global",
+				"toxic"
+			]
+		}
+	},
+	x: 6.0d,
+	y: 2.5d,
+	shape: "hexagon",
+	description: "完成二阶维度所有的工匠任务",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"25110b00",
+		"14ac614f",
+		"cb98b05c",
+		"02d6e4f2",
+		"97222a37",
+		"29649a33",
+		"658e2236",
+		"605abaf3"
+	],
+	size: 1.25d,
+	rewards: [{
+		uid: "c0021d92",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	},
+	{
+		uid: "d4fed47f",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

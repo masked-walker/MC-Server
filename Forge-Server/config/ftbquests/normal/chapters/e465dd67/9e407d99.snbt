@@ -1,0 +1,27 @@
+{
+	x: -5.0d,
+	y: 1.5d,
+	text: [
+		"符文块结合红石与海晶碎片的力量，制作出这种特殊的增强器。",
+		"海晶碎片的魔力能使工具的挖掘速度获得显著提升，同时能使武器变得更加“轻盈”。",
+		"若是用于靴子，则可以增强穿着者在水下移动的能力。",
+		"若是用于鱼竿，则能提升其对于鱼群的吸引效果。"
+	],
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	tasks: [{
+		uid: "84ba1836",
+		type: "item",
+		items: [{
+			item: "aoa3:speed_enhancer"
+		}]
+	}],
+	rewards: [{
+		uid: "f9d5eb36",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 64
+	}]
+}

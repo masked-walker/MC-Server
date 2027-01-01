@@ -1,0 +1,42 @@
+{
+	title: "芜湖~起飞",
+	x: -9.0d,
+	y: 2.5d,
+	description: "获得任意一种史莱姆弹弓",
+	text: [
+		"手持并长按右键，将你大力地弹向反方向。",
+		"赶路会比较好用。",
+		"建议配合滑翔翼",
+		"§7§m§o你从高处摔了下来§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "28f3f10b",
+		type: "item",
+		items: [{
+			item: "tconstruct:slimesling"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d8e135b4",
+		type: "item",
+		item: "minecraft:feather",
+		count: 6
+	},
+	{
+		uid: "c0e823f2",
+		type: "item",
+		item: "minecraft:ender_pearl",
+		count: 2
+	},
+	{
+		uid: "4da52769",
+		type: "xp",
+		xp: 100
+	}]
+}

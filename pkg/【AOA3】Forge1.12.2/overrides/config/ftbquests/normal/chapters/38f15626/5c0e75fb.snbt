@@ -1,0 +1,28 @@
+{
+	title: "魂魄",
+	x: 7.0d,
+	y: -4.0d,
+	description: "触碰鬼影祭坛",
+	text: [
+		"这个祭坛被藏在格瑞克那诡异的迷宫之中，上面凝聚着幽魂之力。",
+		"这也没有那么可怕，旅者，你应当尝试利用它的力量。"
+	],
+	dependencies: [
+		"b9ddf08d"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4f6e9eb0",
+		type: "interaction",
+		title: "触碰鬼影祭坛",
+		icon: "aoa3:haunting_table",
+		match_type: "block_id",
+		match: "aoa3:haunting_table"
+	}],
+	rewards: [{
+		uid: "9b9a5bf8",
+		type: "item",
+		item: "aoa3:ghoulasm",
+		count: 8
+	}]
+}

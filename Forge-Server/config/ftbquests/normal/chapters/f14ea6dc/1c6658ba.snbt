@@ -1,0 +1,211 @@
+{
+	title: "来一次华丽的升级吧！",
+	icon: {
+		id: "tconstruct:toolforge",
+		tag: {
+			textureBlock: {
+				id: "minecraft:iron_block",
+				Count: 1b,
+				Damage: 0s
+			}
+		}
+	},
+	x: 10.0d,
+	y: 3.5d,
+	description: "获得任意一种工具锻造台",
+	text: [
+		"你了解到你的装配台满足不了一些强大的装备和强化的需求，看来需要做点什么来改进这一切了"
+	],
+	dependencies: [
+		"96ae3516",
+		"d49b89e6"
+	],
+	tasks: [{
+		uid: "d754a648",
+		type: "item",
+		title: "工具锻造台",
+		items: [{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "minecraft:iron_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "tconstruct:metal",
+					Count: 1b,
+					Damage: 4s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "tconstruct:metal",
+					Count: 1b,
+					Damage: 1s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "tconstruct:metal",
+					Count: 1b,
+					Damage: 3s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "chisel:blockcobalt",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "tconstruct:metal",
+					Count: 1b,
+					Damage: 2s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:baronyte_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:blazium_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:elecanium_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:skeletal_ingot_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:varsium_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:emberstone_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:ghastly_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:ghoulish_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:limonite_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		},
+		{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "aoa3:lunar_block",
+					Count: 1b,
+					Damage: 0s
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4c51ccd4",
+		type: "item",
+		item: "minecraft:iron_ingot",
+		count: 16
+	},
+	{
+		uid: "880b29dd",
+		type: "item",
+		item: "minecraft:gold_ingot",
+		count: 8
+	},
+	{
+		uid: "992def26",
+		type: "item",
+		item: "minecraft:diamond"
+	},
+	{
+		uid: "67e28bdb",
+		type: "xp",
+		xp: 45
+	}]
+}

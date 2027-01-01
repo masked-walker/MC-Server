@@ -1,0 +1,33 @@
+{
+	title: "黑又硬！",
+	x: -9.0d,
+	y: 6.5d,
+	description: "获得下界合金锭",
+	text: [
+		"还是那个远古残骸，还是那个下界合金——只是版本不同。",
+		"你依旧可以利用锻造台将你的钻石装备升级为下界合金装备——这些装备就不会那么笨拙了！"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "cbffdc12",
+		type: "item",
+		items: [{
+			item: "futuremc:netherite_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "1fedc5b4",
+		type: "xp",
+		xp: 100
+	},
+	{
+		uid: "26ca9077",
+		type: "item",
+		item: "futureminecraf:netheritescrap",
+		count: 4
+	}]
+}

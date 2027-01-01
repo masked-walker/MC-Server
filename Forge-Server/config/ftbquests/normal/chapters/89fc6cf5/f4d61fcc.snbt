@@ -1,0 +1,104 @@
+{
+	title: "老工匠 · 格瑞克",
+	icon: "aoa3:ghoulasm",
+	x: 17.0d,
+	y: 4.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自格瑞克的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "4caf3989",
+		type: "item",
+		items: [{
+			id: "aoa3:sabbath",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:abominator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:ghoul_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:ghast_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:soul_storm",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:ghoul_gasser",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "2c1d895d",
+		type: "item",
+		items: [{
+			item: "aoa3:nightmare_helmet"
+		},
+		{
+			item: "aoa3:nightmare_chestplate"
+		},
+		{
+			item: "aoa3:nightmare_legs"
+		},
+		{
+			item: "aoa3:nightmare_boots"
+		},
+		{
+			item: "aoa3:ghoulish_helmet"
+		},
+		{
+			item: "aoa3:ghoulish_chestplate"
+		},
+		{
+			item: "aoa3:ghoulish_legs"
+		},
+		{
+			item: "aoa3:ghoulish_boots"
+		},
+		{
+			item: "aoa3:ghastly_helmet"
+		},
+		{
+			item: "aoa3:ghastly_chestplate"
+		},
+		{
+			item: "aoa3:ghastly_legs"
+		},
+		{
+			item: "aoa3:ghastly_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "64dc7893",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

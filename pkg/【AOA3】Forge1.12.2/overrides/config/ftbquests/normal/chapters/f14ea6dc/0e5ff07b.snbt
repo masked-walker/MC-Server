@@ -1,0 +1,33 @@
+{
+	title: "被重力势能支配的“逆天”存在",
+	x: -6.0d,
+	y: 5.5d,
+	shape: "rsquare",
+	description: "获得重锤",
+	text: [
+		"已知玩家及其他物品的质量为M，重锤的质量为m，设重力加速度为g，下坠高度为h，玩家在命中目标时重锤与目标接触时间为1 tick，命中后玩家弹起时速度为v，试求目标的平均受力大小____________"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	tasks: [{
+		uid: "21afd5de",
+		type: "item",
+		items: [{
+			item: "deeperdepths:mace"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8361d8c2",
+		type: "item",
+		item: "deeperdepths:heavy_core"
+	},
+	{
+		uid: "17476f47",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

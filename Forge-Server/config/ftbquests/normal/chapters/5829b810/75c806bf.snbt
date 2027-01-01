@@ -1,0 +1,28 @@
+{
+	title: "熔岩中的发现",
+	x: 2.0d,
+	y: 0.0d,
+	description: "滤去杂质",
+	text: [
+		"将熔岩注入萃取装置，再用石碗将其过滤",
+		"如果你从中发现了什么有价值的东西，你就会获得一定量的精炼经验。",
+		"这个经验的量与获得的物品无关，只与冒险者的萃取等级有关。"
+	],
+	dependencies: [
+		"ec7e0ecd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "50fbddc9",
+		type: "interaction",
+		title: "使用萃取装置",
+		icon: "aoa3:extraction_device",
+		match_type: "block_id",
+		match: "aoa3:extraction_device"
+	}],
+	rewards: [{
+		uid: "ecf73b6e",
+		type: "item",
+		item: "aoa3:small_skill_crystal"
+	}]
+}

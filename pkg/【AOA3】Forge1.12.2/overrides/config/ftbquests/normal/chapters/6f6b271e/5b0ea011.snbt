@@ -1,0 +1,61 @@
+{
+	title: "天空之赐",
+	icon: "minecraft:elytra",
+	x: 1.5d,
+	y: 3.5d,
+	shape: "octagon",
+	description: "翱翔于天际间的妙具",
+	text: [
+		""
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"a4b306a9"
+	],
+	tasks: [{
+		uid: "c14a37a7",
+		type: "item",
+		items: [{
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}],
+		count: 2L
+	},
+	{
+		uid: "093bd61e",
+		type: "item",
+		items: [{
+			item: "aoa3:rammerhead_hide"
+		}],
+		count: 12L
+	},
+	{
+		uid: "4a902576",
+		type: "item",
+		items: [{
+			item: "aoa3:urka_hide"
+		}],
+		count: 4L
+	},
+	{
+		uid: "63b0110c",
+		type: "item",
+		items: [{
+			item: "aoa3:opteryx_feather"
+		}],
+		count: 12L
+	}],
+	rewards: [{
+		uid: "b11a84c2",
+		type: "item",
+		item: "minecraft:elytra"
+	}]
+}

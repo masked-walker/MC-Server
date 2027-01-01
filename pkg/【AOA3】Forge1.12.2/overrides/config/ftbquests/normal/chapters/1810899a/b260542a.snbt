@@ -1,0 +1,56 @@
+{
+	title: "植物王",
+	icon: "aoa3:ornate_vinocorne_statue",
+	x: 2.0d,
+	y: -10.0d,
+	shape: "octagon",
+	text: [
+		"利用花园特有的茎构建植物王的身体加以特殊的花卉作为点缀，重新构建植物王的模样。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f0e47367",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_vinocorne_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "0c204a0d",
+		type: "item",
+		items: [{
+			item: "aoa3:plant_stem"
+		}],
+		count: 32L,
+		consume_items: true
+	},
+	{
+		uid: "d532b007",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "03b34b7f",
+		type: "item",
+		items: [{
+			item: "minecraft:red_flower 1 8"
+		}],
+		count: 4L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "7cc811cd",
+		type: "item",
+		item: "aoa3:ornate_vinocorne_statue"
+	}]
+}

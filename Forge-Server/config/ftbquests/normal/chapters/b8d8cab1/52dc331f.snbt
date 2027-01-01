@@ -1,0 +1,38 @@
+{
+	title: "虚幻梦魇",
+	icon: "aoa3:illusion_altar",
+	x: 6.5d,
+	y: -2.0d,
+	description: "携带空白纯宝石对虚影使用噩梦薄片",
+	text: [
+		"紫红色的薄片刻写着惧意，飘忽不定的虚影演绎着全新的梦魇。",
+		"你身上的空白纯宝石呼应着亮起了恐惧的颜色。",
+		"旅者，你将打开更深一层的恐惧的大门。"
+	],
+	dependencies: [
+		"77dde902"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1e20b2b2",
+		type: "interaction",
+		title: "尝试直接触碰虚影",
+		icon: "aoa3:ornate_elusive_statue",
+		match_type: "entity_id",
+		match: "aoa3:elusive"
+	},
+	{
+		uid: "a6145a74",
+		type: "item",
+		items: [{
+			item: "aoa3:greckon_realmstone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8a03cf37",
+		type: "xp",
+		xp: 100
+	}]
+}

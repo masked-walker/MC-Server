@@ -1,0 +1,54 @@
+{
+	title: "破碎，重组",
+	x: -1.5d,
+	y: -6.0d,
+	description: "获得其中一种超级符文碎片",
+	text: [
+		"卢克森曾经掌管这里，现在，他早已将过载的超级符文破碎成四块，分别封印在四种符文神殿之中。",
+		"这些神殿年代久远，早已被埋藏在符境的地下……旅者啊，你想找到它们可能得花些时日。"
+	],
+	dependencies: [
+		"64917d90"
+	],
+	hide: true,
+	tasks: [{
+		uid: "20ef6a2e",
+		type: "item",
+		items: [{
+			item: "aoa3:mega_rune_fragment_blue"
+		},
+		{
+			item: "aoa3:mega_rune_fragment_green"
+		},
+		{
+			item: "aoa3:mega_rune_fragment_red"
+		},
+		{
+			item: "aoa3:mega_rune_fragment_yellow"
+		}]
+	}],
+	rewards: [{
+		uid: "03b533a9",
+		type: "item",
+		item: "aoa3:fire_rune",
+		count: 4
+	},
+	{
+		uid: "af5cea98",
+		type: "item",
+		item: "aoa3:water_rune",
+		count: 4
+	},
+	{
+		uid: "a9cd4659",
+		type: "item",
+		item: "aoa3:energy_rune",
+		count: 4
+	},
+	{
+		uid: "357bde53",
+		type: "item",
+		item: "aoa3:life_rune",
+		count: 4
+	}]
+}

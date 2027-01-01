@@ -1,0 +1,28 @@
+{
+	title: "小心心",
+	x: -3.0d,
+	y: 2.5d,
+	description: "获得心之容器",
+	text: [
+		"很遗憾它不能像它所描述的那样为你提供更多的血上限。（没错我干的）",
+		"不过它还是可以为你回复一些生命值。",
+		"§7§o§m也可以送给你喜欢的主播§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "bb9a3cfa",
+		type: "item",
+		items: [{
+			item: "scalinghealth:heartcontainer"
+		}]
+	}],
+	rewards: [{
+		uid: "a8850768",
+		type: "xp",
+		xp: 50
+	}]
+}

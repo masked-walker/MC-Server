@@ -1,0 +1,26 @@
+{
+	x: 5.0d,
+	y: -1.5d,
+	text: [
+		"较高级的注魔石，从照耀的光中获取。",
+		"这种光会生成在异位，要求冒险者至少达到72级注魔等级才能从中获取资源。"
+	],
+	dependencies: [
+		"f04600b0",
+		"9cfcda97"
+	],
+	hide: true,
+	tasks: [{
+		uid: "34ffc176",
+		type: "item",
+		items: [{
+			item: "aoa3:radiant_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "646f832b",
+		type: "item",
+		item: "aoa3:radiant_infusion_stone",
+		count: 10
+	}]
+}

@@ -1,0 +1,72 @@
+{
+	title: "怪物猎人 IV",
+	icon: "minecraft:golden_sword",
+	x: -1.0d,
+	y: 7.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"98ef6bf4"
+	],
+	tasks: [{
+		uid: "3d152a4f",
+		type: "item",
+		title: "Any boneWithered",
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "boneWithered"
+				}
+			}
+		}],
+		count: 8L
+	},
+	{
+		uid: "8cd12c02",
+		type: "item",
+		items: [{
+			item: "minecraft:skull 1 1"
+		}]
+	},
+	{
+		uid: "73534067",
+		type: "item",
+		items: [{
+			item: "minecraft:prismarine_shard"
+		}],
+		count: 12L
+	},
+	{
+		uid: "25b1b871",
+		type: "item",
+		items: [{
+			item: "minecraft:blaze_rod"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "bc911f67",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	},
+	{
+		uid: "ba64cbb1",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

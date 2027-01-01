@@ -1,0 +1,24 @@
+{
+	x: 3.0d,
+	y: 0.0d,
+	text: [
+		"冒险者至少要有60级的注魔等级，才能在聚合台上使用华丽的注魔石并获取少量注魔经验。",
+		"这个过程有可能会产出少量华丽的能量石。"
+	],
+	dependencies: [
+		"d547daf0"
+	],
+	tasks: [{
+		uid: "88ed1ca1",
+		type: "item",
+		items: [{
+			item: "aoa3:shining_power_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "e2d388dc",
+		type: "item",
+		item: "aoa3:shining_infusion_stone",
+		count: 15
+	}]
+}

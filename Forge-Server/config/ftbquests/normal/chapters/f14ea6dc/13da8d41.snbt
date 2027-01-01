@@ -1,0 +1,49 @@
+{
+	title: "高级珍珠",
+	x: -12.0d,
+	y: 11.5d,
+	description: "获得传送晶簇",
+	text: [
+		"有了传送书以后，还需要一些其他的过程才能瞬移到其他地方。传送晶簇是给予你这种能力的基础。",
+		"用它酿造成药水，这瓶药水便可以作为一个一次性的传送手段。",
+		"手持未绑定的传送药水，右键将绑定至你当前所在地点，任何地方使用后会传送到这个位置。",
+		"Shift+右键将绑定至你自己，其他玩家使用时将会传送到你的位置。"
+	],
+	dependencies: [
+		"f919be2c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "65d869f6",
+		type: "item",
+		items: [{
+			item: "warpbook:warpcluster"
+		}]
+	}],
+	rewards: [{
+		uid: "a3d166de",
+		type: "item",
+		item: "minecraft:glass_bottle",
+		count: 12
+	},
+	{
+		uid: "4c9d6287",
+		type: "xp",
+		xp: 25
+	},
+	{
+		uid: "6765c882",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

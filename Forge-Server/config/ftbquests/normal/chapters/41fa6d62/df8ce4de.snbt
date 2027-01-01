@@ -1,0 +1,21 @@
+{
+	title: "可爱玩偶",
+	x: 4.5d,
+	y: 1.5d,
+	description: "获得巨怪人偶",
+	text: [
+		"用一些简单材料就能做成的玩偶，能帮你在夜晚有个好梦。（我瞎说的）",
+		"可小心点，别掉地上。"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f98ffaa5",
+		type: "item",
+		items: [{
+			item: "aoa3:troll_idol"
+		}]
+	}]
+}

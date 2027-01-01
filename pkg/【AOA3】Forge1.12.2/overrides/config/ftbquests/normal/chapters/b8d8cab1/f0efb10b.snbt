@@ -1,0 +1,36 @@
+{
+	title: "猎杀考验",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "aoa3:construct_flight"
+			}
+		}
+	},
+	x: 2.0d,
+	y: 8.0d,
+	description: "获得远古纯宝石",
+	text: [
+		"这算是对你的挑战之一。",
+		"空白纯宝石会吸收你所猎杀的概念晶体的能量，积攒足够的能量就能使之发生变化，小心，这种能量只能保存30秒。"
+	],
+	dependencies: [
+		"c5264060"
+	],
+	hide: true,
+	tasks: [{
+		uid: "23f9a437",
+		type: "item",
+		items: [{
+			item: "aoa3:ancient_cavern_realmstone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "28dc974e",
+		type: "xp",
+		xp: 100
+	}]
+}

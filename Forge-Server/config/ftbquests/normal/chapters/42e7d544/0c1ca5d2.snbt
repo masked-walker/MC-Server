@@ -1,0 +1,28 @@
+{
+	title: "纳德吉克意志",
+	x: 2.0d,
+	y: -2.5d,
+	description: "获得纳德吉克召唤石",
+	text: [
+		"将易燃尘涂敷纳德吉克兽，你将得到纳德吉克召唤石。",
+		"旅者，这个世界危在旦夕，去征服纳德吉克的意志，去平息纳德吉克的怒火吧。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"f616c86e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "cdd1d11c",
+		type: "item",
+		items: [{
+			item: "aoa3:nethengeic_callstone"
+		}]
+	}],
+	rewards: [{
+		uid: "9bb5849d",
+		type: "item",
+		item: "aoa3:nethengeic_callstone",
+		count: 2
+	}]
+}

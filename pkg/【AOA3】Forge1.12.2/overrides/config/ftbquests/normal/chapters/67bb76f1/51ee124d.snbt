@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.81",
+	icon: "aoa3:amethyst_sword",
+	x: 15.0d,
+	y: 7.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"3fe188ed"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6e6cac27",
+		type: "kill",
+		entity: "aoa3:inmate_x",
+		value: 1L
+	}]
+}

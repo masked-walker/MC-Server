@@ -1,0 +1,82 @@
+{
+	title: "炼金术士 II",
+	icon: "minecraft:brewing_stand",
+	disable_toast: true,
+	x: 3.0d,
+	y: -1.0d,
+	shape: "diamond",
+	dependencies: [
+		"ca83545a"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "0e1eaa65",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_invisibility"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "947c95b3",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:healing"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "1971f959",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_leaping"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ffc89e2f",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:strong_absorption"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "aff466fa",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	},
+	{
+		uid: "374562e4",
+		type: "item",
+		item: "minecraft:blaze_powder",
+		count: 9
+	},
+	{
+		uid: "0c1b5b04",
+		type: "item",
+		item: "minecraft:magma_cream",
+		count: 9
+	}]
+}

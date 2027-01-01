@@ -1,0 +1,37 @@
+{
+	title: "恶之未知",
+	icon: "aoa3:toxic_waste",
+	x: -2.0d,
+	y: -6.0d,
+	shape: "hexagon",
+	description: "险恶，剧毒，这里满目疮痍，生灵涂炭。",
+	text: [
+		""
+	],
+	dependencies: [
+		"ec876d31"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "e02a4cad",
+		type: "dimension",
+		dim: 821
+	}],
+	rewards: [{
+		uid: "b065f6c8",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"曾经为幻境的此地，经受异变的影响最为深重。\\n\\n山川河流变成垃圾场和毒池，空气中弥漫着细菌与尘埃。\\n\\n大多数生物灭绝于此，少数幸存者选择与环境融为一体，艰苦生存。\\n\\n我怀念那份美好，也痛恶如今这片恶土。\"}",
+					"{\"text\":\"\\n终结这份末日吧，旅者。这不是这个世界本该有的结果。\"}"
+				],
+				author: "Unknown",
+				title: "恶之未知"
+			}
+		}
+	}]
+}

@@ -1,0 +1,7 @@
+{
+	title: "第一层级",
+	icon: "aoa3:fireborne_sword",
+	always_invisible: false,
+	group: 1106931042,
+	default_quest_shape: ""
+}

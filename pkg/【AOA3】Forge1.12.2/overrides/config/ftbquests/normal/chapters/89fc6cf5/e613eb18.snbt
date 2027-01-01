@@ -1,0 +1,43 @@
+{
+	title: "地脉的遗馈 I",
+	icon: "aoa3:limonite_pickaxe",
+	x: 1.0d,
+	y: -1.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "525f0d2f",
+		type: "item",
+		items: [{
+			item: "aoa3:limonite_ingot"
+		}],
+		count: 32L,
+		consume_items: true
+	},
+	{
+		uid: "49c42a61",
+		type: "item",
+		items: [{
+			item: "aoa3:runium_chunk"
+		}],
+		count: 32L,
+		consume_items: true
+	},
+	{
+		uid: "89327d49",
+		type: "item",
+		items: [{
+			item: "deeperdepths:material"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "e01f0850",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 4
+	}]
+}

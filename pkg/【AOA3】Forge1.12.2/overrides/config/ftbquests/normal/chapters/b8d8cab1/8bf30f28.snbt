@@ -1,0 +1,28 @@
+{
+	title: "血染之石",
+	x: 6.5d,
+	y: -5.0d,
+	description: "获得血之石",
+	text: [
+		"剔透的，带着血色的宝石，作为矿物，埋藏于深渊的地下。",
+		"吮吸这浸染在大地中的鲜血，血之石有着异乎寻常的光泽。",
+		"真美啊，不是吗？"
+	],
+	dependencies: [
+		"428304f1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2a236b4d",
+		type: "item",
+		items: [{
+			item: "aoa3:bloodstone"
+		}]
+	}],
+	rewards: [{
+		uid: "80188b0c",
+		type: "item",
+		item: "aoa3:bloodstone",
+		count: 3
+	}]
+}

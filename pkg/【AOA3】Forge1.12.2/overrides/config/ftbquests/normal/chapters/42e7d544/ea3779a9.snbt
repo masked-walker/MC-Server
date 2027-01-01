@@ -1,0 +1,28 @@
+{
+	title: "爆裂轰鸣",
+	x: 3.0d,
+	y: -0.5d,
+	description: "获得爆裂人偶",
+	text: [
+		"一个小巧的爆裂人偶，聚集着BamBamBam之王爆裂的能量。",
+		"除了通过它的仆从，你或许可以从自制的炸药找找灵感。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"26dbde12"
+	],
+	hide: true,
+	tasks: [{
+		uid: "da15b5f0",
+		type: "item",
+		items: [{
+			item: "aoa3:explosive_idol"
+		}]
+	}],
+	rewards: [{
+		uid: "bda2ce3d",
+		type: "item",
+		item: "aoa3:explosive_idol",
+		count: 2
+	}]
+}

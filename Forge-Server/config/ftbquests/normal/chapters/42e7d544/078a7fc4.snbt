@@ -1,0 +1,29 @@
+{
+	title: "万夫莫开",
+	icon: "aoa3:army_block",
+	x: -3.0d,
+	y: -0.5d,
+	description: "发现骷髅军团祭坛，并击杀一个由它召唤的骷髅长老",
+	text: [
+		"骷髅军团祭坛静静地躺在骷髅竞技场中。丛林的勇士试图展现勇气与实力，天神留下了这枚唤醒亡灵大军的邪恶祭坛。",
+		"年代久远，就连我也忘记了当年有多少勇士与骷髅大军展开角逐。",
+		"有的人击败了首领，有的人倒在了中途，用你的勇气与谋略，证明你也是一个非凡的勇士吧。",
+		"与祭坛交互，唤醒试炼的大军吧。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"4c1766cd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4ad8dfff",
+		type: "kill",
+		entity: "aoa3:skele_elder",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "85bdad25",
+		type: "xp",
+		xp: 200
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	title: "微光",
+	x: 0.0d,
+	y: 9.5d,
+	description: "获得深层水晶",
+	text: [
+		"轻柔地，精巧地挖下这些发光的奇特晶体，轻叩你手中的空白纯宝石，不知你是否聆听到了来自深层更深的回响。"
+	],
+	dependencies: [
+		"d6c2b2f2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b8133ee3",
+		type: "item",
+		items: [{
+			item: "aoa3:deep_crystal"
+		}]
+	}],
+	rewards: [{
+		uid: "e8d85bfd",
+		type: "xp",
+		xp: 100
+	}]
+}

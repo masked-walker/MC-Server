@@ -1,0 +1,44 @@
+{
+	title: "美味的糖果",
+	x: -6.0d,
+	y: -5.5d,
+	description: "从糖果世界的一些生物身上得到他们独有的糖果",
+	text: [
+		"旅者，或许你可以尝试，在你饥肠辘辘的时候从糖果的某颗糖果身上砍下一小块，放进嘴里慢慢品味。",
+		"糖果很甜，但你还是应当小心那些会爆炸的家伙们。",
+		"顺带一提，那些蜗牛是无害的，但它们也会掉落特定的糖果。"
+	],
+	dependencies: [
+		"ec254e51"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7118ca95",
+		type: "item",
+		title: "美味糖果",
+		items: [{
+			item: "aoa3:candy_cane"
+		},
+		{
+			item: "aoa3:candy_corn"
+		},
+		{
+			item: "aoa3:peppermint_candy"
+		},
+		{
+			item: "aoa3:spearmint_candy"
+		},
+		{
+			item: "aoa3:sour_candy"
+		},
+		{
+			item: "aoa3:sour_pop"
+		}]
+	}],
+	rewards: [{
+		uid: "cafac7a6",
+		type: "item",
+		item: "aoa3:candyland_tokens",
+		count: 32
+	}]
+}

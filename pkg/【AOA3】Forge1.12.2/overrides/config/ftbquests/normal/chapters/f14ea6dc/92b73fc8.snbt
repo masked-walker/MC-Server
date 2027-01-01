@@ -1,0 +1,31 @@
+{
+	title: "草，这是真的草。",
+	x: 8.0d,
+	y: 0.5d,
+	description: "获得植物纤维",
+	text: [
+		"利用你的小刀破坏草（一种植物），获得植物纤维"
+	],
+	dependencies: [
+		"64b486c2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1820cfac",
+		type: "item",
+		items: [{
+			item: "tinkersurvival:grass_fiber"
+		}]
+	}],
+	rewards: [{
+		uid: "37720ee2",
+		type: "item",
+		item: "minecraft:tallgrass 1 1",
+		count: 16
+	},
+	{
+		uid: "8223ebcd",
+		type: "xp",
+		xp: 5
+	}]
+}

@@ -1,0 +1,37 @@
+{
+	title: "光之天堂",
+	icon: "aoa3:haven_grass",
+	x: 4.0d,
+	y: 5.0d,
+	shape: "hexagon",
+	description: "崇高，圣洁，飞升者的向往之地。",
+	text: [
+		""
+	],
+	dependencies: [
+		"bf850f9a"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "6745aa38",
+		type: "dimension",
+		dim: 811
+	}],
+	rewards: [{
+		uid: "f3b64a52",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"天堂与虚空，不过一线之隔。这里遍布着虚空之光，奇异的光彩在此散射。\\n\\n漂浮在天空中的土地，轻盈而有秩。\\n\\n漫天的浮游生物是这里千百年来的居民，恭迎前来此地的殉道者。\"}",
+					"{\"text\":\"\\n忠诚的骑士和坚毅的守护者坚守着这片圣光之地，维持着此地的沉寂。\\n\\n旅者，不妨于此掀起风浪，打破旧日病态的安宁罢！\\n\"}"
+				],
+				author: "Unknown",
+				title: "光之天堂"
+			}
+		}
+	}]
+}

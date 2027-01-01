@@ -1,0 +1,45 @@
+{
+	title: "远古战神",
+	icon: "aoa3:ornate_xxeus_statue",
+	x: 6.0d,
+	y: -4.0d,
+	shape: "octagon",
+	text: [
+		"远古战神身上镶嵌着昂贵的塞尔瑞宝石，也只有用这些宝石才能复刻出远古战神的模样——还需要额外的浸染剂才能获得足够的塞尔瑞的气息。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c80e0085",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_xxeus_statue"
+		}],
+		count: 8L
+	},
+	{
+		uid: "857d2e2c",
+		type: "item",
+		items: [{
+			item: "aoa3:shyregem"
+		}],
+		count: 16L
+	},
+	{
+		uid: "5315209b",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "1c9a2261",
+		type: "item",
+		item: "aoa3:ornate_xxeus_statue"
+	}]
+}

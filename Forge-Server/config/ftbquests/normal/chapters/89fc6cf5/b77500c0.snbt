@@ -1,0 +1,180 @@
+{
+	title: "魔法之风",
+	icon: "aoa3:rune_shrine",
+	x: -3.0d,
+	y: 4.0d,
+	shape: "rsquare",
+	description: "啊~符文的魔法气息",
+	text: [
+		"提交所有的非空白符文"
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "a1a61af2",
+		type: "item",
+		items: [{
+			item: "aoa3:unpowered_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "467ff872",
+		type: "item",
+		items: [{
+			item: "aoa3:wind_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "7bafd81e",
+		type: "item",
+		items: [{
+			item: "aoa3:fire_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "99eb701f",
+		type: "item",
+		items: [{
+			item: "aoa3:poison_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "61917c59",
+		type: "item",
+		items: [{
+			item: "aoa3:water_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "24bae1e6",
+		type: "item",
+		items: [{
+			item: "aoa3:wither_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "d6c88218",
+		type: "item",
+		items: [{
+			item: "aoa3:compass_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "574b5183",
+		type: "item",
+		items: [{
+			item: "aoa3:strike_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "69e1bed3",
+		type: "item",
+		items: [{
+			item: "aoa3:charged_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "2f4ac214",
+		type: "item",
+		items: [{
+			item: "aoa3:lunar_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "14e5d5f6",
+		type: "item",
+		items: [{
+			item: "aoa3:kinetic_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "d05d566e",
+		type: "item",
+		items: [{
+			item: "aoa3:storm_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "d6edf7e1",
+		type: "item",
+		items: [{
+			item: "aoa3:power_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "8d86e74a",
+		type: "item",
+		items: [{
+			item: "aoa3:energy_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "29982a97",
+		type: "item",
+		items: [{
+			item: "aoa3:distortion_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	},
+	{
+		uid: "d3a33fcb",
+		type: "item",
+		items: [{
+			item: "aoa3:life_rune"
+		}],
+		count: 44L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "76ebf608",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 44
+	},
+	{
+		uid: "39ba5a21",
+		type: "item",
+		item: "aoa3:rune_box",
+		count: 44
+	},
+	{
+		uid: "5c031a7f",
+		type: "choice",
+		title: "任选初级饰品",
+		icon: "ironchest:iron_chest 1 1",
+		table: 2
+	},
+	{
+		uid: "272b4f88",
+		type: "xp",
+		xp: 44
+	}]
+}

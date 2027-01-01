@@ -1,0 +1,38 @@
+{
+	x: 9.5d,
+	y: 1.0d,
+	dependencies: [
+		"6cd96c14"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0fa12af9",
+		type: "kill",
+		entity: "aoa3:iosaur",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "4253984d",
+		type: "item",
+		item: "aoa3:skullbone_fragment",
+		count: 3
+	},
+	{
+		uid: "6807d3c7",
+		type: "item",
+		item: "aoa3:chestbone_fragment",
+		count: 3
+	},
+	{
+		uid: "bc0280e0",
+		type: "item",
+		item: "aoa3:legbone_fragment",
+		count: 3
+	},
+	{
+		uid: "0cc7d18b",
+		type: "item",
+		item: "aoa3:footbone_fragment",
+		count: 3
+	}]
+}

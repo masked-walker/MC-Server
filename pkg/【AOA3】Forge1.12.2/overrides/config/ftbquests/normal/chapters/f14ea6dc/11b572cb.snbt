@@ -1,0 +1,53 @@
+{
+	title: "探险者必备",
+	icon: "travelersbackpack:travelers_backpack",
+	x: -9.0d,
+	y: 10.5d,
+	description: "制作或者找到一个旅行者背包",
+	text: [
+		"获得皮革，制作一个精致的背包，可以装东西，自带工作台，装饮用水，还能装岩浆（多喝热水）",
+		"可以放置在地上；可以背起（显示在你的背后，不会占用你的任何一个格子，此时用默认用R键打开你的背包）",
+		"当你不小心死掉，它还会乖乖的放置在你死去的地上等你回来。",
+		"不同种类的背包可能会为你提供不同的效果。",
+		"背上你的小背包开始上路吧"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "f75da107",
+		type: "item",
+		title: "背包！",
+		items: [{
+			item: "travelersbackpack:travelers_backpack"
+		},
+		{
+			item: "travelersbackpack:travelers_backpack 1 11"
+		},
+		{
+			item: "travelersbackpack:travelers_backpack 1 71"
+		},
+		{
+			item: "travelersbackpack:travelers_backpack 1 25"
+		},
+		{
+			item: "travelersbackpack:travelers_backpack 1 2"
+		}],
+		ignore_nbt: 1b,
+		only_from_crafting: false
+	}],
+	rewards: [{
+		uid: "44f7e2a9",
+		type: "item",
+		item: "minecraft:leather",
+		count: 16
+	},
+	{
+		uid: "71ef96a8",
+		type: "xp",
+		xp: 75
+	}]
+}

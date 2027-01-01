@@ -1,0 +1,21 @@
+{
+	title: "会呼吸的痛",
+	x: 6.5d,
+	y: 1.5d,
+	description: "获得安佛比亚的肺",
+	text: [
+		"探险的过程中，如果你在海边看到一个奇怪的蓝色结构，你可要小心点。不要让好奇心断了你的探险之路。",
+		"如果你获得了它的肺，小心点不要长时间泡在水里，除非你做好心理准备了。"
+	],
+	dependencies: [
+		"d0734a1e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "bb121cc6",
+		type: "item",
+		items: [{
+			item: "aoa3:amphibiyte_lung"
+		}]
+	}]
+}

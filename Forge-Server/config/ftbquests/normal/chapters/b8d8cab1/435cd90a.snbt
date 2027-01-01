@@ -1,0 +1,37 @@
+{
+	title: "谜之秘境",
+	icon: "aoa3:blue_mushroom_outside",
+	x: 2.0d,
+	y: -6.0d,
+	shape: "hexagon",
+	description: "迷幻，绚烂，艳丽的色彩往往意味着危险。",
+	text: [
+		""
+	],
+	dependencies: [
+		"ec876d31"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "04e4feaf",
+		type: "dimension",
+		dim: 817
+	}],
+	rewards: [{
+		uid: "be40a9b4",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"神秘，艳丽。色彩形状各异的真菌是这里的风景线。\\n\\n漫长的生长与演变，与真菌共生的生物诞生于这片神秘的大陆。\\n\\n但异变还是降临了。原本和平安定的维度，种下了噩梦的种子。\\n\"}",
+					"{\"text\":\"不安的思绪蔓延开来，这些真菌生物害怕奇怪的外来生物，纷纷使用自己的力量保护自己的领土。\\n\\n勇敢的旅者啊，莫要在艳丽的真菌之中混乱迷失。\"}"
+				],
+				author: "Unknown",
+				title: "谜之秘境"
+			}
+		}
+	}]
+}

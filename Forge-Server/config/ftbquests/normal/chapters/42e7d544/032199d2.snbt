@@ -1,0 +1,55 @@
+{
+	title: "剧毒",
+	x: 1.0d,
+	y: -8.5d,
+	description: "获得到目前为止任意一种能施加剧毒的直伤武器",
+	text: [
+		"倘若使用附带剧毒的攻击对付飞翔爬行者，空白纯宝石会感知剧毒的力量，从而转变为另一幅模样。",
+		"旅者，你需要确保对其施加的伤害附加剧毒——剧毒药水的力量不足以激发纯宝石的能力。"
+	],
+	dependencies: [
+		"ec876d31"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6705f118",
+		type: "item",
+		title: "当前阶段任意一种能施加剧毒的武器",
+		items: [{
+			id: "aoa3:viper1",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:chakram",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:legbone_sword"
+		},
+		{
+			item: "aoa3:poison_staff"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f74dd58e",
+		type: "item",
+		item: {
+			id: "aoa3:chakram",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		count: 16
+	},
+	{
+		uid: "5b3fa450",
+		type: "xp",
+		xp: 100
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	title: "反击的号角",
+	x: 0.0d,
+	y: 4.5d,
+	description: "获得浊流之杖",
+	text: [
+		"将增强器的力量注入褐铁棒中，你会获得这样一根奇特的魔杖。",
+		"它能利用仇恨的力量——将攻击者的攻击吸收到杖内，启动复仇之力将其回敬给攻击者。",
+		"当你获得足够的复仇之力时，这股力量会直接显现出来——你会在资源条边上看见浊流标记。",
+		"不朽之地的令牌交易者似乎对这种魔杖有更深的了解，你应该去问问他。"
+	],
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	tasks: [{
+		uid: "77bc72e8",
+		type: "item",
+		items: [{
+			item: "aoa3:vulcane"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7873012e",
+		type: "item",
+		item: "aoa3:gold_coin"
+	}]
+}

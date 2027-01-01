@@ -1,0 +1,56 @@
+{
+	title: "高级末影箱",
+	x: -5.0d,
+	y: 6.5d,
+	description: "获得末影箱子",
+	text: [
+		"与末影箱有类似作用但不同。",
+		"末影箱子上方有三个色块，可以将其色块染色已构建不同的频道。",
+		"使用钻石对准锁头处可以将其变为私人箱子，设定为专属于你的频道。",
+		"世界上所有三个色块的颜色和顺序完全相同且所属玩家相同末影箱子都是同一个储存空间。",
+		"与末影箱不同，这是一个确凿的容器，可以与漏斗或者管道接通进行输入输出。",
+		"使用末影袋子可以访问对应频道的储存空间。手持末影袋子右键末影箱子将其调整为箱子的频道。",
+		"末影储罐与末影箱子是类似的用法，可以储存8桶液体。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "bb67805e",
+		type: "item",
+		items: [{
+			item: "enderstorage:ender_storage"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0d63ba72",
+		type: "item",
+		item: "enderstorage:ender_pouch"
+	},
+	{
+		uid: "2be9a4b2",
+		type: "item",
+		item: "minecraft:dye 1 1",
+		count: 3
+	},
+	{
+		uid: "f4f32a77",
+		type: "item",
+		item: "minecraft:dye 1 4",
+		count: 3
+	},
+	{
+		uid: "d076ea1d",
+		type: "item",
+		item: "minecraft:dye 1 2",
+		count: 3
+	},
+	{
+		uid: "756676d5",
+		type: "xp",
+		xp: 75
+	}]
+}

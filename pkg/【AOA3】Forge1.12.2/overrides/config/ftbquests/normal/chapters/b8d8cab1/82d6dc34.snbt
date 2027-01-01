@@ -1,0 +1,31 @@
+{
+	title: "艳丽的彩石",
+	x: 0.0d,
+	y: -3.0d,
+	description: "获得蘑菇石",
+	text: [
+		"神秘的蘑菇汲取着土壤的养分；",
+		"蘑菇的种子蕴含着繁衍的生机；",
+		"神秘的岩石散发着神秘的气息；",
+		"艳丽的彩石预兆着魔王的归来。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"cec501f6",
+		"bf136580"
+	],
+	hide: true,
+	tasks: [{
+		uid: "48b4669c",
+		type: "item",
+		items: [{
+			item: "aoa3:shroom_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "73caaf6d",
+		type: "item",
+		item: "aoa3:shroom_stone",
+		count: 2
+	}]
+}

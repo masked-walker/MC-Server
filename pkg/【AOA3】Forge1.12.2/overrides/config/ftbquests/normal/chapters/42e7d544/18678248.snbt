@@ -1,0 +1,46 @@
+{
+	title: "岩之王座的霸主",
+	x: 1.0d,
+	y: 3.0d,
+	description: "获得凶猛巨石",
+	text: [
+		"致密的岩之心，唤生的骨之末， 沉睡中的凶猛霸王。",
+		"去找寻石巨人克朗的祭坛，在其上放置充能祭坛，借此将克朗的意志与你的能量灌注于这颗凶猛巨石中。",
+		"霸王苏醒，沉睡已久的巨石舒展它的身躯，目光如炬，注视着前来挑战的勇士。",
+		"去战胜它，旅者。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"bfb7db37",
+		"471a8fb0"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0d41c09a",
+		type: "item",
+		items: [{
+			item: "aoa3:boulder_dash"
+		}]
+	}],
+	rewards: [{
+		uid: "f9757311",
+		type: "item",
+		item: "aoa3:boulder_dash",
+		count: 2
+	},
+	{
+		uid: "9bc7d08c",
+		type: "item",
+		item: {
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:strength"
+			}
+		}
+	},
+	{
+		uid: "d86e899b",
+		type: "xp",
+		xp: 50
+	}]
+}

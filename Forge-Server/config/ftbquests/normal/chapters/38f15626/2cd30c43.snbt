@@ -1,0 +1,34 @@
+{
+	title: "水之铭刻",
+	x: -8.0d,
+	y: -2.0d,
+	description: "发现水之符文祭坛",
+	text: [
+		"利用这蕴含着水能量的符文宝珠，你可以将水之力刻印到手中的符文里。",
+		"但这符文宝珠不同于其他种类的符文宝珠——这种宝珠中蕴含的能量过剩，如果再向其注入更多水能量，极易导致宝珠破碎。",
+		"宝珠破碎后的产物无疑是有用的……但这会消耗宝珠本身。"
+	],
+	dependencies: [
+		"b1b9bb7c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2dec977b",
+		type: "observation",
+		icon: "aoa3:rune_post_water",
+		match_type: "block_id",
+		match: "aoa3:rune_post_water",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "1931a1d1",
+		type: "item",
+		item: "aoa3:runium_chunk",
+		count: 4
+	},
+	{
+		uid: "8644b6d0",
+		type: "item",
+		item: "minecraft:water_bucket"
+	}]
+}

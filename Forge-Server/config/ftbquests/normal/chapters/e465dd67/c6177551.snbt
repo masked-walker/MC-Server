@@ -1,0 +1,26 @@
+{
+	x: -1.0d,
+	y: -1.5d,
+	text: [
+		"较低级的注魔石，从耀眼的光中获取。",
+		"这种光会生成在赫尔维蒂，要求冒险者至少达到25级注魔等级才能从中获取资源。"
+	],
+	dependencies: [
+		"9cfcda97",
+		"bf850f9a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c82b3bb6",
+		type: "item",
+		items: [{
+			item: "aoa3:glaring_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "f8bdd52b",
+		type: "item",
+		item: "aoa3:glaring_infusion_stone",
+		count: 10
+	}]
+}

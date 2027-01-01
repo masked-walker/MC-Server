@@ -1,0 +1,47 @@
+{
+	title: "狩猎等级Lv.3 Lv.5",
+	icon: "minecraft:wooden_sword",
+	x: -5.0d,
+	y: -4.5d,
+	text: [
+		"你需要猎杀这一阶段的生物来开启下一阶段。",
+		"如果一个节点上出现了多个等级，别担心，任务中出现的那个生物代表更低的狩猎等级。"
+	],
+	dependencies: [
+		"d313244c"
+	],
+	hide: true,
+	or_tasks: true,
+	tasks: [{
+		uid: "da762e1f",
+		type: "kill",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "aoa3:death_hunter"
+				}
+			}
+		},
+		entity: "aoa3:death_hunter",
+		value: 1L
+	},
+	{
+		uid: "5b37912c",
+		type: "kill",
+		entity: "aoa3:headless_destroyer",
+		value: 1L
+	},
+	{
+		uid: "13ca50fe",
+		type: "kill",
+		entity: "aoa3:reaper_twins",
+		value: 1L
+	},
+	{
+		uid: "e1effbaf",
+		type: "kill",
+		entity: "aoa3:triclops",
+		value: 1L
+	}]
+}

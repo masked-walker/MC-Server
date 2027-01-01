@@ -1,0 +1,19 @@
+{
+	title: "无相之影",
+	icon: "chisel:antiblock",
+	x: 14.5d,
+	y: 4.0d,
+	shape: "octagon",
+	dependencies: [
+		"c16eb2f6",
+		"8ed9e54d",
+		"0c754979"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "cf54ba2b",
+		type: "xp",
+		xp: 1396
+	}]
+}

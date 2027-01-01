@@ -1,0 +1,25 @@
+{
+	x: -7.0d,
+	y: -1.5d,
+	text: [
+		"最基础的注魔石，从闪耀的光中获取。",
+		"闪耀的光会随机出现在主世界，只需要冒险者有1级的注魔等级即可从中获取资源。"
+	],
+	dependencies: [
+		"9cfcda97"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f8184401",
+		type: "item",
+		items: [{
+			item: "aoa3:glistening_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "d05cfed8",
+		type: "item",
+		item: "aoa3:glistening_infusion_stone",
+		count: 10
+	}]
+}

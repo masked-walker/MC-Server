@@ -1,0 +1,27 @@
+{
+	title: "熠熠生辉",
+	x: 1.5d,
+	y: 6.0d,
+	description: "获得充能符文矿石",
+	text: [
+		"岩间能量跃动，些许与符文矿石交缠，形成了你所见的充能符文矿石。",
+		"希望你了解过魔力领域，这种散发着暗绿色荧光的符文会对你的提升有所帮助，"
+	],
+	dependencies: [
+		"d6c2b2f2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6b50fe28",
+		type: "item",
+		items: [{
+			item: "aoa3:charged_runium_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "b90d13fd",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 12
+	}]
+}

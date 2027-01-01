@@ -1,0 +1,24 @@
+{
+  "name": "levelup:assassin",
+  "bonus": "levelup:combat_bonus",
+  "localized_name": "暗杀者",
+  "description": "潜行的杀手，阴影中的死神",
+  "skills": [
+    {
+      "name": "levelup:stealth",
+      "level": 5
+    },
+    {
+      "name": "levelup:stealthdamage",
+      "level": 2
+    },
+	{
+      "name": "levelup:sprintspeed",
+      "level": 1
+    },
+    {
+      "name": "levelup:fallprotect",
+      "level": 2
+    }
+  ]
+}

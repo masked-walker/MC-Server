@@ -1,0 +1,24 @@
+{
+  "name": "levelup:fisherman",
+  "bonus": "levelup:craft_bonus",
+  "localized_name": "渔夫",
+  "description": "好渔夫，也是好厨子",
+  "skills": [
+    {
+      "name": "levelup:fishbonus",
+      "level": 5
+    },
+    {
+      "name": "levelup:furnacebonus",
+      "level": 2
+    },
+    {
+      "name": "levelup:furnacespeed",
+      "level": 1
+    },
+    {
+      "name": "levelup:lumbering",
+      "level": 1
+    }
+  ]
+}

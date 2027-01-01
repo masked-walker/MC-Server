@@ -1,0 +1,29 @@
+{
+	title: "背个媳妇儿回家",
+	x: -9.0d,
+	y: 4.5d,
+	description: "获得肩托式背包",
+	text: [
+		"有了这个，你可以背起一个生物把它们背到你想要的地方。",
+		"可以一次背三个生物(前提是你操作得当)。",
+		"§7§o你甚至可以背走一只爬行者。不过它们可能会生气§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "734ad4cf",
+		type: "item",
+		items: [{
+			item: "tconstruct:piggybackpack"
+		}]
+	}],
+	rewards: [{
+		uid: "06a2517a",
+		type: "item",
+		item: "tconstruct:piggybackpack",
+		count: 2
+	}]
+}

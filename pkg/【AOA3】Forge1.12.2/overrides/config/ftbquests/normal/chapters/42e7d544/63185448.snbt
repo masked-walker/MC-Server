@@ -1,0 +1,36 @@
+{
+	title: "灼之下界",
+	icon: "minecraft:glowstone",
+	x: 5.5d,
+	y: -3.0d,
+	shape: "hexagon",
+	description: "炽烈，邪恶，烈火与恶魔交织之地",
+	text: [
+		""
+	],
+	dependencies: [
+		"269d24b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "dfe02ff8",
+		type: "dimension",
+		dim: -1
+	}],
+	rewards: [{
+		uid: "8bfe1241",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"燥热的地狱遍布罪恶，无情的烈焰席卷四方。\\n\\n这里对你来说也许是故地重游，不过多了一些新朋友。\\n\\n暗黑之神在此添了些色彩，异变的虚无在此锦上添花。\\n\\n血红的凋灵凝聚了纳德吉克之力，爆破之王饱含着烈焰的怒火。\"}",
+					"{\"text\":\"勇敢的旅者啊，再强大的敌人也非无可匹敌。\\n\\n不要害怕，他们终将倒下。\"}"
+				],
+				author: "Unknown",
+				title: "灼之下界"
+			}
+		}
+	}]
+}

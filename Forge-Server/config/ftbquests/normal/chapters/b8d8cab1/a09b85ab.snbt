@@ -1,0 +1,28 @@
+{
+	title: "剧毒之铭刻",
+	x: -3.0d,
+	y: -7.0d,
+	description: "找到剧毒符文祭台，并注视其符文宝珠",
+	text: [
+		"世界的毒气也浸染了此地的魔力，恶毒的魔法应运而生。",
+		"放置符文祭坛于此，剧毒符文宝珠将为充能符文铭刻以剧毒。"
+	],
+	dependencies: [
+		"743e0821"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1ccbb9ea",
+		type: "observation",
+		icon: "aoa3:rune_post_poison",
+		match_type: "block_id",
+		match: "aoa3:rune_post_poison",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "9d7a6a0f",
+		type: "item",
+		item: "aoa3:runium_chunk",
+		count: 4
+	}]
+}

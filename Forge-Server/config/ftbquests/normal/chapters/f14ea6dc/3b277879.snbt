@@ -1,0 +1,30 @@
+{
+	title: "超究极奉献",
+	x: 2.0d,
+	y: 4.0d,
+	shape: "rsquare",
+	description: "获得一把下界合金锄",
+	text: [
+		"§7§o§m钻石锄什么的还是太弟弟了"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"d04a2c75"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5118da68",
+		type: "item",
+		items: [{
+			item: "futuremc:netherite_hoe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b62792e8",
+		type: "advancement",
+		advancement: "minecraft:husbandry/break_diamond_hoe",
+		criterion: ""
+	}]
+}

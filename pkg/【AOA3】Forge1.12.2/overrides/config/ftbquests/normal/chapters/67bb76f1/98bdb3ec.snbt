@@ -1,0 +1,20 @@
+{
+	x: 8.0d,
+	y: -5.5d,
+	dependencies: [
+		"f5fe3bfe"
+	],
+	hide: true,
+	tasks: [{
+		uid: "464f36ba",
+		type: "kill",
+		entity: "aoa3:nethengeic_beast",
+		value: 8L
+	}],
+	rewards: [{
+		uid: "e8aef124",
+		type: "item",
+		item: "aoa3:emberstone_ingot",
+		count: 9
+	}]
+}

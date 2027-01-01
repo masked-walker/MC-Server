@@ -1,0 +1,29 @@
+{
+	title: "凝结的水能量",
+	x: -2.5d,
+	y: -1.5d,
+	description: "获得纯水石，准备挑战水能龙蜥",
+	text: [
+		"这是纯净的水之能量——或许这对你没什么用，但水能龙蜥绝对不这么想。",
+		"通过水能祭坛，你可以将纯水石献给龙蜥并接受他的挑战。",
+		"加油吧 ，旅者！倘若你完成它对你的挑战，必会得到它丰厚的奖赏。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b1b9bb7c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2e540ca8",
+		type: "item",
+		items: [{
+			item: "aoa3:pure_water_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "cc020362",
+		type: "item",
+		item: "aoa3:pure_water_stone",
+		count: 8
+	}]
+}

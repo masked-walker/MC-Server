@@ -1,0 +1,59 @@
+{
+	title: "饥者歌其食 III",
+	icon: "minecraft:apple",
+	x: 1.0d,
+	y: 5.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"014162fc"
+	],
+	tasks: [{
+		uid: "a1090aa4",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_fish"
+		}],
+		count: 36L
+	},
+	{
+		uid: "8feb3799",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_fish 1 1"
+		}],
+		count: 36L
+	},
+	{
+		uid: "195c1fe9",
+		type: "item",
+		items: [{
+			item: "aoa3:fingerfish"
+		}],
+		count: 36L
+	},
+	{
+		uid: "c4c32483",
+		type: "item",
+		items: [{
+			item: "tconstruct:edible 1 23"
+		}],
+		count: 16L
+	},
+	{
+		uid: "b9f3670a",
+		type: "item",
+		items: [{
+			item: "tconstruct:edible 1 22"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "19756338",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 16
+	}]
+}

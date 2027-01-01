@@ -1,0 +1,68 @@
+{
+	title: "大便当",
+	x: -5.0d,
+	y: 2.5d,
+	description: "获得一个午餐盒",
+	text: [
+		"为了解决营养均衡的问题，你不得不携带着多种食物，还需要经常想着吃哪一种会更好",
+		"把它们放在午餐盒里吧，出门在外，没有什么比一份温暖的便当更让人舒心的了。",
+		"手持Shift+右键打开，打开状态可以直接食用其中营养价值最高的食物，右键一个箱子会自动将食物物替换为箱子中营养价值最高的食物。",
+		"关闭状态可以右键打开查看并可以手动添加食物。",
+		"§7§o建议不要对着箱子食用，你不知道你的午餐盒会装进去些什么东西§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "16b55f09",
+		type: "item",
+		items: [{
+			item: "spiceoflife:lunchbox"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3e1d0c6a",
+		type: "item",
+		item: "minecraft:bread",
+		count: 4
+	},
+	{
+		uid: "017fe4c1",
+		type: "item",
+		item: "minecraft:cooked_beef",
+		count: 4
+	},
+	{
+		uid: "55f5a42a",
+		type: "item",
+		item: "minecraft:cooked_porkchop",
+		count: 4
+	},
+	{
+		uid: "11019bff",
+		type: "item",
+		item: "minecraft:cooked_mutton",
+		count: 4
+	},
+	{
+		uid: "74729185",
+		type: "item",
+		item: "minecraft:cooked_fish",
+		count: 4
+	},
+	{
+		uid: "131e0221",
+		type: "item",
+		item: "minecraft:cooked_chicken",
+		count: 4
+	},
+	{
+		uid: "26c78c28",
+		type: "xp",
+		xp: 50
+	}]
+}

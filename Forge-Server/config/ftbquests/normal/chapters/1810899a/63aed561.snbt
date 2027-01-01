@@ -1,0 +1,42 @@
+{
+	title: "意外来客",
+	x: 7.5d,
+	y: 3.0d,
+	description: "我该试试他说的……",
+	text: [
+		"本来我都快忘了那堆黑色骨头的事，直到我遇到了那个人——",
+		"他带着面罩，身着斗篷，似乎……是个刺客。",
+		"他向我展示他售卖的暗器，但我对那些没有什么兴趣，但他看到了我随意丢在角落的那堆黑色的骨头，他说他愿意用一些特殊的东西跟我交换。",
+		"我想那些破烂骨头对我来说也没什么价值了，便答应了他，他给了我这样一个奇怪的绿色装置。",
+		"临走前，那人告诉我：去岩浆中研究一下那东西。"
+	],
+	dependencies: [
+		"f73eea5c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1dbdfd83",
+		type: "item",
+		items: [{
+			id: "aoa3:millennium_upgrader",
+			tag: {
+				alien_orb: 1b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "cb45e3d6",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

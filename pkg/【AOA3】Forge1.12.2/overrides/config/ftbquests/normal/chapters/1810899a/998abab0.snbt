@@ -1,0 +1,57 @@
+{
+	title: "幽魂",
+	icon: "aoa3:ornate_bane_statue",
+	x: 0.0d,
+	y: -4.0d,
+	shape: "octagon",
+	text: [
+		"幽魂的身体包含紫晶的成分，幽魂法杖蕴含幽魂的力量，这样就能复刻出幽魂的样貌。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "62edbf0f",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_bane_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "6a431235",
+		type: "item",
+		items: [{
+			item: "aoa3:haunters_staff"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "c3aefd8e",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "9e4743ba",
+		type: "item",
+		items: [{
+			item: "aoa3:amethyst"
+		}],
+		count: 4L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "8529964a",
+		type: "item",
+		item: "aoa3:ornate_bane_statue"
+	}]
+}

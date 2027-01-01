@@ -1,0 +1,27 @@
+{
+	title: "伊恩的先祖",
+	x: -7.5d,
+	y: 0.5d,
+	description: "获得蔷薇根",
+	text: [
+		"它们是植物，它们也是动物。",
+		"它们从土地中拔出自己的根须，拥有了自由行动的能力。",
+		"它们的根依旧奇特，旅者，这会对你有所帮助。"
+	],
+	dependencies: [
+		"487e0557"
+	],
+	tasks: [{
+		uid: "bcdc6482",
+		type: "item",
+		items: [{
+			item: "aoa3:rosid_root"
+		}]
+	}],
+	rewards: [{
+		uid: "250a29c4",
+		type: "item",
+		item: "aoa3:rosid_root",
+		count: 4
+	}]
+}

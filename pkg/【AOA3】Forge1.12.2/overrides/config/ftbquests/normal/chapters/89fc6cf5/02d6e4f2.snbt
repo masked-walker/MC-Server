@@ -1,0 +1,80 @@
+{
+	title: "老工匠 · 玩具",
+	icon: "aoa3:hardened_confetti_ball",
+	x: 16.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自玩具的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "5642e912",
+		type: "item",
+		items: [{
+			id: "aoa3:clown_cracker",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:bozo_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:party_popper",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:destruction_shotgun",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:big_top",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:whimsy_winder",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "117c14c1",
+		type: "item",
+		items: [{
+			item: "aoa3:sharpshot_helmet"
+		},
+		{
+			item: "aoa3:sharpshot_chestplate"
+		},
+		{
+			item: "aoa3:sharpshot_legs"
+		},
+		{
+			item: "aoa3:sharpshot_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2bd35d29",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

@@ -1,0 +1,49 @@
+{
+	title: "塞里安的馈赠",
+	x: -6.0d,
+	y: 4.0d,
+	shape: "rsquare",
+	description: "获得园丁",
+	text: [
+		"这是一把使用小麦种子作为子弹的枪。",
+		"当你收获小麦的时候会有非常低的概率获得。",
+		"§7§o辛勤的劳作才能有回报"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e"
+	],
+	tasks: [{
+		uid: "fd964a45",
+		type: "item",
+		items: [{
+			id: "aoa3:gardener",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "31bd82a6",
+		type: "item",
+		item: "minecraft:wheat_seeds",
+		count: 666
+	},
+	{
+		uid: "766241ae",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

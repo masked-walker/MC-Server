@@ -1,0 +1,13 @@
+{
+	title: "狩猎等级Lv.28",
+	icon: "minecraft:iron_sword",
+	x: 8.0d,
+	y: -0.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"b36395a7"
+	],
+	hide: true
+}

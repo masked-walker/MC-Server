@@ -1,0 +1,19 @@
+{
+	x: -2.0d,
+	y: 2.0d,
+	dependencies: [
+		"78c8303e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4069c042",
+		type: "kill",
+		entity: "aoa3:nightwing",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "c0e91f7a",
+		type: "xp",
+		xp: 384
+	}]
+}

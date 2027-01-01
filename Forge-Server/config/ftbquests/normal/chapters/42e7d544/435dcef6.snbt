@@ -1,0 +1,30 @@
+{
+	title: "无主之地",
+	x: 2.5d,
+	y: 1.5d,
+	description: "获得守护者之眼",
+	text: [
+		"这些虫子身上的孢子与格劳祭坛有强烈的共鸣反应，如果将其注入祭坛，会生成一只奇异的生物。",
+		"那只弗莱散发着绿光……是守护者之眼的反应。",
+		"你已经侵犯了他的家园，向格劳祭坛注入这散发微光的眼睛……你会见到他的。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"d0be9973",
+		"22d48b5e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "454bcac7",
+		type: "item",
+		items: [{
+			item: "aoa3:guardians_eye"
+		}]
+	}],
+	rewards: [{
+		uid: "ba092b5d",
+		type: "item",
+		item: "aoa3:guardians_eye",
+		count: 2
+	}]
+}

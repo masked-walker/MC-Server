@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.27",
+	icon: "minecraft:iron_sword",
+	x: 8.0d,
+	y: -2.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"f5fe3bfe"
+	],
+	hide: true,
+	tasks: [{
+		uid: "82df3968",
+		type: "kill",
+		entity: "aoa3:diocus",
+		value: 1L
+	}]
+}

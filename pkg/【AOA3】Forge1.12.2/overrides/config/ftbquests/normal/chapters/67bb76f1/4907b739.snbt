@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.44",
+	icon: "minecraft:diamond_sword",
+	x: -0.5d,
+	y: 6.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"06ce9d49"
+	],
+	hide: true,
+	tasks: [{
+		uid: "495e4b9e",
+		type: "kill",
+		entity: "aoa3:phantom",
+		value: 1L
+	}]
+}

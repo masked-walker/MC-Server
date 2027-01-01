@@ -1,0 +1,53 @@
+{
+	title: "天谴之人",
+	x: -8.0d,
+	y: 11.5d,
+	shape: "rsquare",
+	description: "获得僵尸猪人旅行者背包",
+	text: [
+		"敢问是哪位道友在此渡劫？"
+	],
+	dependencies: [
+		"11b572cb"
+	],
+	tasks: [{
+		uid: "0417f077",
+		type: "item",
+		items: [{
+			item: "travelersbackpack:travelers_backpack 1 51"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "08ffe0a7",
+		type: "item",
+		item: "minecraft:rotten_flesh",
+		count: 32
+	},
+	{
+		uid: "d3320081",
+		type: "item",
+		item: "minecraft:porkchop",
+		count: 32
+	},
+	{
+		uid: "77d31e57",
+		type: "xp",
+		xp: 50
+	},
+	{
+		uid: "62cd2fd8",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

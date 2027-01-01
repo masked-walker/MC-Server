@@ -1,0 +1,56 @@
+{
+	title: "内衣内裤",
+	x: -5.0d,
+	y: 4.5d,
+	description: "合成任意一种盔甲内衬",
+	text: [
+		"匠魂的盔甲可以添加相应的强化材料来抵御严酷的环境，但是常规的盔甲怎么办呢？",
+		"别担心，为你的盔甲套上盔甲内衬，它们便也能为你抵御严寒和酷暑了！"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4bcb08f2",
+		type: "item",
+		title: "任意一种盔甲内衬",
+		items: [{
+			item: "armorunder:cool_helmet_liner"
+		},
+		{
+			item: "armorunder:cool_chestplate_liner"
+		},
+		{
+			item: "armorunder:cool_leggings_liner"
+		},
+		{
+			item: "armorunder:cool_boots_liner"
+		},
+		{
+			item: "armorunder:warm_helmet_liner"
+		},
+		{
+			item: "armorunder:warm_chestplate_liner"
+		},
+		{
+			item: "armorunder:warm_leggings_liner"
+		},
+		{
+			item: "armorunder:warm_boots_liner"
+		}],
+		only_from_crafting: true
+	}],
+	rewards: [{
+		uid: "2f214e9a",
+		type: "item",
+		item: "tconstruct:punji",
+		count: 8
+	},
+	{
+		uid: "2f155e3c",
+		type: "xp",
+		xp: 50
+	}]
+}

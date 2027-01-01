@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.34",
+	icon: "minecraft:diamond_sword",
+	x: 1.0d,
+	y: 1.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"c4a94e7a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "71e0dabe",
+		type: "kill",
+		entity: "aoa3:banshee",
+		value: 1L
+	}]
+}

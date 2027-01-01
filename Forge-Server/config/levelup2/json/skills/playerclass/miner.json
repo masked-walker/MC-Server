@@ -1,0 +1,24 @@
+{
+  "name": "levelup:miner",
+  "bonus": "levelup:mining_bonus",
+  "localized_name": "矿工",
+  "description": "You mine, you craft",
+  "skills": [
+    {
+      "name": "levelup:stonecutting",
+      "level": 5
+    },
+    {
+      "name": "levelup:flintloot",
+      "level": 1
+    },
+    {
+      "name": "levelup:prospecting",
+      "level": 2
+    },
+    {
+      "name": "levelup:furnacespeed",
+      "level": 1
+    }
+  ]
+}

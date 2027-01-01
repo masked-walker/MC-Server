@@ -1,0 +1,26 @@
+{
+	x: 3.0d,
+	y: -1.5d,
+	text: [
+		"中级的注魔石，从闪亮的光中获取。",
+		"这种光会生成在深渊，要求冒险者至少达到60级注魔等级才能从中获取资源。"
+	],
+	dependencies: [
+		"428304f1",
+		"9cfcda97"
+	],
+	hide: true,
+	tasks: [{
+		uid: "44e95659",
+		type: "item",
+		items: [{
+			item: "aoa3:shining_infusion_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "246d98d1",
+		type: "item",
+		item: "aoa3:shining_infusion_stone",
+		count: 10
+	}]
+}

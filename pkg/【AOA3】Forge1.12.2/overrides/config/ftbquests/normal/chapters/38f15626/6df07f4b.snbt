@@ -1,0 +1,29 @@
+{
+	title: "闪耀之核",
+	x: -5.5d,
+	y: 6.0d,
+	description: "从囚犯X身上拿到烈阳宝珠",
+	text: [
+		"这些囚犯是从哪里来的？没人知道。",
+		"但他们身上携带着一些不属于这个世界的东西。",
+		"囚犯X身上带着一颗散发高光的烈阳宝珠，那强烈的光芒明显不属于月球——至少它曾经不属于月球。",
+		"但那些宝珠中依旧蕴藏月球的魔力，旅者，你应该去收集一些。"
+	],
+	dependencies: [
+		"c0503379"
+	],
+	hide: true,
+	tasks: [{
+		uid: "999d2807",
+		type: "item",
+		items: [{
+			item: "aoa3:sunfire_orb"
+		}]
+	}],
+	rewards: [{
+		uid: "dd2ce88c",
+		type: "item",
+		item: "aoa3:sunfire_orb",
+		count: 2
+	}]
+}

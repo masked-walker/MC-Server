@@ -1,0 +1,82 @@
+{
+	title: "老工匠 · 终阶",
+	icon: {
+		id: "tconstruct:hammer",
+		tag: {
+			TinkerData: {
+				Materials: [
+					"shyrestone",
+					"shyrestone",
+					"shyrestone",
+					"shyrestone"
+				],
+				Modifiers: []
+			},
+			Stats: {
+				FreeModifiers: 3,
+				MiningSpeed: 13.0f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 3.6f,
+				Durability: 2777
+			},
+			Special: {
+				Categories: [
+					"tool",
+					"weapon",
+					"aoe",
+					"harvest"
+				]
+			},
+			Modifiers: [{
+				identifier: "shyre_synthesis",
+				color: -16737284,
+				level: 1
+			}],
+			StatsOriginal: {
+				FreeModifiers: 3,
+				MiningSpeed: 13.0f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 3.6f,
+				Durability: 2777
+			},
+			Traits: [
+				"shyre_synthesis"
+			]
+		}
+	},
+	x: 8.0d,
+	y: 5.5d,
+	shape: "hexagon",
+	description: "完成四阶维度所有的工匠任务",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e359370d"
+	],
+	size: 1.25d,
+	rewards: [{
+		uid: "7e99a78e",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 6
+	},
+	{
+		uid: "3f0f4b3d",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

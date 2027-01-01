@@ -1,0 +1,27 @@
+{
+	title: "接上网线",
+	x: -5.0d,
+	y: 10.5d,
+	description: "获得存储线缆",
+	text: [
+		"线缆是将所有的元件连接在一个网络的重要部分。线缆将它们组成一个整体。",
+		"§7§o§m谁拔我网线了§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7642e91f",
+		type: "item",
+		items: [{
+			item: "storagenetwork:kabel"
+		}]
+	}],
+	rewards: [{
+		uid: "81dfe684",
+		type: "xp",
+		xp: 50
+	}]
+}

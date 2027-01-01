@@ -1,0 +1,74 @@
+{
+	title: "原始摧心魔",
+	icon: "aoa3:ornate_raxxan_statue",
+	x: 4.0d,
+	y: -6.0d,
+	shape: "octagon",
+	text: [
+		"原始五人众——",
+		"他们从暗黑中来，又被封印到黑暗中去。",
+		"他们都身着同样的暗灰色的斗篷，但都使用不同的武器。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1d44f035",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_raxxan_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "564b0466",
+		type: "item",
+		items: [{
+			item: "aoa3:darkly_powder"
+		}],
+		count: 16L,
+		consume_items: true
+	},
+	{
+		uid: "5146725f",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "dd4e18e5",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "41cc0068",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 11"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "ebd6341a",
+		type: "item",
+		items: [{
+			item: "futuremc:dye"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "e7c74d45",
+		type: "item",
+		item: "aoa3:ornate_raxxan_statue"
+	}]
+}

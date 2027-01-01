@@ -1,0 +1,54 @@
+{
+	title: "闪亮",
+	x: 1.5d,
+	y: -6.0d,
+	description: "找到奥姆、明珠、冠盟三种宝石",
+	text: [
+		"虽然蠕变的地面看起来没有那么繁荣，但其地下的确蕴含宝物——",
+		"在长期爆破的摧残之下，蠕变的洞穴往往有更大的空间，但岩壁也变得更加坚实，而这些岩壁上存留着在爆破之中磨炼出的奇特宝石——",
+		"奥姆，明珠，冠盟，一共三种，还请旅者自行前往收集。"
+	],
+	dependencies: [
+		"ec876d31"
+	],
+	hide: true,
+	tasks: [{
+		uid: "21d5170a",
+		type: "item",
+		items: [{
+			item: "aoa3:ornamyte"
+		}]
+	},
+	{
+		uid: "35061af3",
+		type: "item",
+		items: [{
+			item: "aoa3:jewelyte"
+		}]
+	},
+	{
+		uid: "f34e49a8",
+		type: "item",
+		items: [{
+			item: "aoa3:gemenyte"
+		}]
+	}],
+	rewards: [{
+		uid: "9397066b",
+		type: "item",
+		item: "aoa3:ornamyte",
+		count: 4
+	},
+	{
+		uid: "643adf24",
+		type: "item",
+		item: "aoa3:jewelyte",
+		count: 2
+	},
+	{
+		uid: "139b6eaa",
+		type: "item",
+		item: "aoa3:gemenyte",
+		count: 2
+	}]
+}

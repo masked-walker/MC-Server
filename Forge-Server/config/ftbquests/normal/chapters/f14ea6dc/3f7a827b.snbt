@@ -1,0 +1,38 @@
+{
+	title: "我与胸甲同存亡",
+	x: -7.0d,
+	y: 6.5d,
+	description: "获得鞘翅（饰品）",
+	text: [
+		"你可能注意到了这个鞘翅的神奇之处。",
+		"它可以放在饰品栏里，提供原本鞘翅的完全相同的作用。",
+		"你也可以将其与胸甲在铁砧上结合。（包括匠魂盔甲）",
+		"注意：鞘翅和盔甲结合后依旧有耐久度限制，将胸甲放在工作台内合成一下即可取下安装的鞘翅。",
+		"依然使用皮革修复。按G键启用/禁用饰品鞘翅"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ac2946a7",
+		type: "item",
+		items: [{
+			item: "colytra:elytra_bauble"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "35706d64",
+		type: "item",
+		item: "minecraft:leather",
+		count: 3
+	},
+	{
+		uid: "8a1f10c1",
+		type: "xp",
+		xp: 100
+	}]
+}

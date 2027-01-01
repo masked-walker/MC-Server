@@ -1,0 +1,36 @@
+{
+	title: "为什么它们血量这么厚？",
+	x: -1.5d,
+	y: -5.0d,
+	description: "这个世界危在旦夕",
+	text: [
+		"世界难度会随着玩家探索的距离，时间的流逝而增加。",
+		"难度会体现在其他生物的强度。高难度下的生物会有更高的生命值，有的时候还会获得随机增益。",
+		"偶尔会生成带有紫色火焰的生物，它们具有更高的伤害以及生命值。击杀它们会获得心之容器。",
+		"每个玩家拥有其个人难度，每个维度的难度单独计算，维度的难度取决于处在这个维度的所有玩家的个人难度。",
+		"个人难度可以使用蕴魔之心和诅咒之心直接改变。",
+		"§7（V键或者Shift+V键可以显示当前难度，数字是当前的世界难度。指示条有时会分为上下两部分，上部细条是个人难度，下部粗条是当前世界难度）"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "81f3c9c6",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "futureminecraf:witherroseplant"
+	}],
+	rewards: [{
+		uid: "e1e5d109",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 4
+	},
+	{
+		uid: "f06d5583",
+		type: "item",
+		item: "scalinghealth:difficultychanger 1 1",
+		count: 4
+	}]
+}

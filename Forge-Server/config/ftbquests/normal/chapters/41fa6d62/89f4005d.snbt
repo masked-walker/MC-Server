@@ -1,0 +1,73 @@
+{
+	title: "哈，它们不过如此嘛！",
+	x: 5.5d,
+	y: 3.5d,
+	shape: "gear",
+	description: "征服主世界的两个Boss，获得它们的战利品",
+	text: [
+		"你也不赖嘛，探险者？我真的想跟你认识认识了。",
+		"这俩大家伙我们可花了点功夫才搞定，虽然是我们自己惹出来的祸。"
+	],
+	dependencies: [
+		"f31d5439",
+		"df8ce4de"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "9d4a5230",
+		type: "item",
+		items: [{
+			item: "aoa3:troll_basher_axe"
+		},
+		{
+			id: "aoa3:trolls_archergun",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "737a0b70",
+		type: "item",
+		items: [{
+			item: "aoa3:coral_staff"
+		},
+		{
+			item: "aoa3:achelos_helmet"
+		},
+		{
+			item: "aoa3:oceanus_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cead00ab",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 6
+	},
+	{
+		uid: "c8dc8c36",
+		type: "xp",
+		xp: 100
+	},
+	{
+		uid: "bc14acae",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

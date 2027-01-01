@@ -1,0 +1,41 @@
+{
+	title: "啾啾",
+	x: 4.5d,
+	y: -3.5d,
+	shape: "rsquare",
+	description: "啾啾啾 啾啾",
+	text: [
+		"啾啾啾啾啾啾啾，啾啾啾啾啾啾啾啾啾啾啾啾啾啾啾，啾啾啾啾！"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"79e7f54a"
+	],
+	tasks: [{
+		uid: "67b2c78e",
+		type: "item",
+		title: "获得一个袭击者的锅盘",
+		items: [{
+			id: "tconstruct:pan_head",
+			tag: {
+				Material: "charger"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "9fb99f43",
+		type: "item",
+		item: {
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "charger",
+				Amount: 1000
+			}
+		}
+	},
+	{
+		uid: "ace6066b",
+		type: "xp",
+		xp: 99
+	}]
+}

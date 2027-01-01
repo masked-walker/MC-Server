@@ -1,0 +1,26 @@
+{
+	x: 6.5d,
+	y: -1.0d,
+	dependencies: [
+		"f0756df8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e0a4fa48",
+		type: "kill",
+		entity: "aoa3:paravite",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "8bf066cc",
+		type: "item",
+		item: "minecraft:string",
+		count: 9
+	},
+	{
+		uid: "08402146",
+		type: "item",
+		item: "aoa3:chitin",
+		count: 6
+	}]
+}

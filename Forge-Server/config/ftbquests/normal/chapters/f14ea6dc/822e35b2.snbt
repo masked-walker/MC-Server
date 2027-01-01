@@ -1,0 +1,38 @@
+{
+	title: "烤肉，好耶！",
+	x: -13.0d,
+	y: 2.5d,
+	description: "获得篝火烧烤架",
+	text: [
+		"在意志坚定模组的篝火上放下烧烤架，你就可以享受野外烧烤的快乐了"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2e1e61a9",
+		type: "item",
+		items: [{
+			item: "tanspit:spit"
+		}]
+	}],
+	rewards: [{
+		uid: "54500913",
+		type: "item",
+		item: "minecraft:beef",
+		count: 4
+	},
+	{
+		uid: "8401d08a",
+		type: "item",
+		item: "minecraft:porkchop",
+		count: 4
+	},
+	{
+		uid: "c477f5a4",
+		type: "xp",
+		xp: 30
+	}]
+}

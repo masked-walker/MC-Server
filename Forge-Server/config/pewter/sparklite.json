@@ -1,0 +1,131 @@
+{
+  "name": "sparklite",
+  "tool": {
+    "bow": {
+      "speed": 1.4,
+      "range": 1.0,
+      "bonusDamage": 2.5
+    },
+    "fletching": {
+      "accuracy": 0.5,
+      "modifier": 0.0
+    },
+    "head": {
+      "attackDamage": 4.5,
+      "speed": 8.4,
+      "durability": 999,
+      "harvestLevel": 5
+    },
+    "handle": {
+      "modifier": 1.05,
+      "durability": 50
+    },
+    "arrowShaft": {
+      "modifier": 1.1,
+      "bonusAmmo": 5
+    },
+    "bowstring": {
+      "modifier": 1.1
+    },
+    "extra": {
+      "durability": 125
+    }
+  },
+  "color": "#eae2da",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 775,
+  "looks": {
+    "shininess": 0.25,
+    "brightness": 0.25,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": [
+    "HEAD",
+    "HANDLE",
+    "EXTRA",
+    "BOW",
+    "PROJECTILE",
+    "CORE",
+    "PLATES",
+    "TRIM"
+  ],
+  "nameLocales": {
+    "en_us": "Sparklite",
+    "zh_cn": "苍熠"
+  },
+  "smeltingItems": {
+    "ingot": [
+      "contenttweaker:sparklite_ingot"
+    ],
+    "block": [
+      "contenttweaker:sparklite_block"
+    ],
+    "nugget": [
+      "contenttweaker:sparklite_nugget"
+    ],
+    "ore": [
+      "contenttweaker:sparklite_ore"
+    ],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "armor": {
+    "core": {
+      "durability": 24.5,
+      "defense": 20.0
+    },
+    "plates": {
+      "modifier": 0.75,
+      "durability": 26.0,
+      "toughness": 10.0
+    },
+    "trim": {
+      "extraDurability": 2.1
+    }
+  },
+  "specificTraits": {
+    "EXTRA": [
+      "tconevo.luminiferous"
+    ],
+    "HEAD": [
+      "shocking","tconevo.luminiferous"
+    ],
+    "HANDLE": [
+      "tconevo.luminiferous"
+    ],
+    "BOW": [
+      "shocking","tconevo.luminiferous"
+    ],
+    "PROJECTILE": [
+      "shocking","tconevo.luminiferous"
+    ],
+    "CORE": [
+      "tconevo.radiant_armor"
+    ],
+    "PLATES": [
+      "tconevo.radiant_armor"
+    ],
+    "TRIM": [
+      "tconevo.radiant_armor"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+	title: "这就是……最终形态？",
+	x: 9.0d,
+	y: -4.0d,
+	description: "古籍中没有它的存在",
+	text: [
+		"我携带这颗石头走遍所有世界企图寻找有用的信息，最终在塞尔瑞，这颗石头和电弧蠕虫产生了某种共鸣。",
+		"当这颗石头接触电弧蠕虫时，这种奇怪的生物会出现漂浮的反应。",
+		"一开始我没有深究这件事，直到某一天我突然奇想——利用这个石头让电弧蠕虫飞出世界会发生什么？",
+		"最终我获得了这把奇怪的武器——是的，就是它，它现在就在我面前。",
+		"古籍中对它没有任何记载……看来我是第一个发现它的？"
+	],
+	dependencies: [
+		"88f035a1",
+		"b2ad2f8e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "1bbc3e43",
+		type: "item",
+		items: [{
+			id: "aoa3:experiment_w801",
+			tag: {
+				HideFlags: 2b,
+				alien_orb: 1b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "e666d31f",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

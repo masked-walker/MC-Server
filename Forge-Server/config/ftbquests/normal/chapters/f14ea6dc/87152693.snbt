@@ -1,0 +1,27 @@
+{
+	title: "古希腊掌管导电的神",
+	x: -8.0d,
+	y: 5.5d,
+	shape: "rsquare",
+	description: "获得铜锭",
+	text: [
+		"可是咱也不搞科技啊（",
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	tasks: [{
+		uid: "5f6ab1db",
+		type: "item",
+		items: [{
+			item: "deeperdepths:material"
+		}]
+	}],
+	rewards: [{
+		uid: "0649165e",
+		type: "xp",
+		xp: 50
+	}]
+}

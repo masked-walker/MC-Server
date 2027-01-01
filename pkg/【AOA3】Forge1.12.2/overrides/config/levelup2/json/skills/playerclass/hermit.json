@@ -1,0 +1,32 @@
+{
+  "name": "levelup:hermit",
+  "bonus": "levelup:craft_bonus",
+  "localized_name": "隐居者",
+  "description": "隐居山林。具有不错的综合生存能力",
+  "skills": [
+    {
+      "name": "levelup:cropgrowth",
+      "level": 2
+    },
+    {
+      "name": "levelup:furnacespeed",
+      "level": 2
+    },
+    {
+      "name": "levelup:stonecutting",
+      "level": 2
+    },
+    {
+      "name": "levelup:fishbonus",
+      "level": 2
+    },
+    {
+      "name": "levelup:woodcutting",
+      "level": 2
+    },
+	{
+      "name": "levelup:stealth",
+      "level": 2
+    }
+  ]
+}

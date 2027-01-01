@@ -1,0 +1,116 @@
+[
+  {
+    "state": {
+      "block": "toughasnails:campfire",
+      "properties": {
+        "burning": "true"
+      }
+    },
+    "temperature": 5.0
+  },
+  {
+    "state": {
+      "block": "minecraft:lit_furnace",
+      "properties": {}
+    },
+    "temperature": 3.0
+  },
+  {
+    "state": {
+      "block": "minecraft:lava",
+      "properties": {}
+    },
+    "temperature": 15.0
+  },
+  {
+    "state": {
+      "block": "minecraft:flowing_lava",
+      "properties": {}
+    },
+    "temperature": 15.0
+  },
+  {
+    "state": {
+      "block": "minecraft:magma",
+      "properties": {}
+    },
+    "temperature": 12.5
+  },
+  {
+    "state": {
+      "block": "aoa3:emberium",
+      "properties": {}
+    },
+    "temperature": 15
+  },
+  {
+    "state": {
+      "block": "minecraft:torch",
+      "properties": {}
+    },
+    "temperature": 2.0
+  },
+  {
+    "state": {
+      "block": "minecraft:redstone_torch",
+      "properties": {}
+    },
+    "temperature": 1.0
+  },
+  {
+    "state": {
+      "block": "tconstruct:stone_torch",
+      "properties": {}
+    },
+    "temperature": 2.0
+  },
+  {
+    "state": {
+      "block": "inspirations:torch_lever",
+      "properties": {}
+    },
+    "temperature": 12.5
+  },
+  {
+    "state": {
+      "block": "futureminecraf:soulfiretorch",
+      "properties": {}
+    },
+    "temperature": -5.0
+  },
+  {
+    "state": {
+      "block": "futureminecraf:wallsoultorch",
+      "properties": {}
+    },
+    "temperature": -5.0
+  },
+  {
+    "state": {
+      "block": "futureminecraf:soulfire",
+      "properties": {}
+    },
+    "temperature": -17.5
+  },
+  {
+    "state": {
+      "block": "futureminecraf:campfire",
+      "properties": {}
+    },
+    "temperature": 5.0
+  },
+  {
+    "state": {
+      "block": "futureminecraf:oldcampfirelit",
+      "properties": {}
+    },
+    "temperature": 5.0
+  },
+  {
+    "state": {
+      "block": "futureminecraf:soulcampfire",
+      "properties": {}
+    },
+    "temperature": -10.0
+  }
+]

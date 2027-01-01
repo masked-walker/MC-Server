@@ -1,0 +1,28 @@
+{
+	title: "生命之铭刻",
+	x: -5.0d,
+	y: -5.5d,
+	description: "找到生命符文祭台，并注视其符文宝珠",
+	text: [
+		"塞里安的魔力潜移默化地影响着传说大地，造就了这一片巨大而古老的森林。",
+		"放置符文祭坛于此，生命符文宝珠将为充能符文铭刻以生命。"
+	],
+	dependencies: [
+		"7d26857b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "68e1e6b3",
+		type: "observation",
+		icon: "aoa3:rune_post_life",
+		match_type: "block_id",
+		match: "aoa3:rune_post_life",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "13d14d81",
+		type: "item",
+		item: "aoa3:charged_runium_chunk",
+		count: 4
+	}]
+}

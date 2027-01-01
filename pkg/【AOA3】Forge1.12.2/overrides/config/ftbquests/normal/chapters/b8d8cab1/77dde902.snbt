@@ -1,0 +1,27 @@
+{
+	title: "噩梦伊始",
+	x: 4.5d,
+	y: -2.0d,
+	description: "获得噩梦薄片",
+	text: [
+		"深渊的噩梦啊，困扰着每一位前来的旅者。",
+		"深渊的生物们为旅者们缔造别开生面的梦，勇敢的人击破恐惧，收获轻薄的噩梦碎片。"
+	],
+	dependencies: [
+		"428304f1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "cfabfe67",
+		type: "item",
+		items: [{
+			item: "aoa3:nightmare_flakes"
+		}]
+	}],
+	rewards: [{
+		uid: "d4dc88b3",
+		type: "item",
+		item: "aoa3:nightmare_flakes",
+		count: 4
+	}]
+}

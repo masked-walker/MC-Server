@@ -1,0 +1,74 @@
+{
+	title: "附录：灵魂石的其他作用",
+	x: 2.5d,
+	y: 2.5d,
+	description: "灵气石板",
+	text: [
+		"将灵魂石蕴含的灵气注入一些其他物品中，就能获得含有这种物品的特性的灵气石板，当冒险者的灵气足够高时即可驾驭这张石板，释放其中的力量。",
+		"但是这个过程会消耗冒险者的“灵魂力”——四种资源中浅蓝色的那一个，这种资源恢复极慢。"
+	],
+	dependencies: [
+		"b1b8c2b3"
+	],
+	tasks: [{
+		uid: "a467823d",
+		type: "item",
+		title: "任意石板",
+		items: [{
+			item: "aoa3:agility_tablet"
+		},
+		{
+			item: "aoa3:awareness_tablet"
+		},
+		{
+			item: "aoa3:breeding_tablet"
+		},
+		{
+			item: "aoa3:cleansing_tablet"
+		},
+		{
+			item: "aoa3:distortion_tablet"
+		},
+		{
+			item: "aoa3:gravity_tablet"
+		},
+		{
+			item: "aoa3:oxygen_tablet"
+		},
+		{
+			item: "aoa3:pressure_tablet"
+		},
+		{
+			item: "aoa3:proficiency_tablet"
+		},
+		{
+			item: "aoa3:resistance_tablet"
+		},
+		{
+			item: "aoa3:sanctity_tablet"
+		},
+		{
+			item: "aoa3:satiation_tablet"
+		},
+		{
+			item: "aoa3:sight_tablet"
+		},
+		{
+			item: "aoa3:strength_tablet"
+		},
+		{
+			item: "aoa3:untiring_tablet"
+		},
+		{
+			item: "aoa3:vitality_tablet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "44bdb429",
+		type: "item",
+		item: "aoa3:fragmented_anima_stone",
+		count: 16
+	}]
+}

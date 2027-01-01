@@ -1,0 +1,28 @@
+{
+	title: "从水中获取更多",
+	x: 0.0d,
+	y: -2.0d,
+	description: "开启你的钓鱼之旅",
+	text: [
+		"尝试制作一把钓竿并用它来钓鱼。",
+		"每一次抛竿，收竿，等待你的都是不一样的惊喜……或者失望。",
+		"但只要这个过程重复的够多，你总能获得有用的东西（指利用钓鱼机挂机）。",
+		"§7（不过我要提醒你另一件事……站立不动时世界难度增长速度更快。）"
+	],
+	dependencies: [
+		"ec7e0ecd"
+	],
+	hide: true,
+	tasks: [{
+		uid: "dd1ca71d",
+		type: "item",
+		items: [{
+			item: "aoa3:raw_fingerfish"
+		}]
+	}],
+	rewards: [{
+		uid: "f7068efc",
+		type: "item",
+		item: "aoa3:small_skill_crystal"
+	}]
+}

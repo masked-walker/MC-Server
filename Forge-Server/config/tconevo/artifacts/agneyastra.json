@@ -1,0 +1,23 @@
+{
+  "weight": 12,
+  "type": "tconevo:tool",
+  "name": "地狱信使",
+  "lore": "来自地狱的使者，来此的目的是来把活不活死不死的鬼请回去的",
+  "tool": "shuriken",
+  "materials": [
+    "baronyte",
+    "bloodwood",
+    "rosite",
+    "firewood"
+  ],
+  "free_mods": 0,
+  "mods": [
+    {
+      "id": "smite",
+      "level": 3
+    },
+    {
+      "id": "emerald"
+    }
+  ]
+}

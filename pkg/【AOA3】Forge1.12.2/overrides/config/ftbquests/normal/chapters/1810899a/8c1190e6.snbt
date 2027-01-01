@@ -1,0 +1,70 @@
+{
+	title: "飞行守护者",
+	icon: "aoa3:ornate_dracyon_statue",
+	x: -4.0d,
+	y: -4.0d,
+	shape: "octagon",
+	text: [
+		"这家伙看起来就是一个巨大的“天龙座”，嗯，所以用天龙座来构建这个雕像，这很棒。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "09d48b06",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_dracyon_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "0d206740",
+		type: "item",
+		items: [{
+			id: "aoa3:draco",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		count: 3L,
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "6af3f115",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "b26ea6a2",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 12"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "bcb7de83",
+		type: "item",
+		items: [{
+			item: "futuremc:dye 1 1"
+		}],
+		count: 2L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "bfea0c4a",
+		type: "item",
+		item: "aoa3:ornate_dracyon_statue"
+	}]
+}

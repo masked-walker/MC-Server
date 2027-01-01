@@ -1,0 +1,43 @@
+{
+	title: "再升个级吧！",
+	x: 12.5d,
+	y: 3.5d,
+	description: "获得任意一种工具箱",
+	text: [
+		"在发展的过程中，我们总会遇到玩家日益增长的强化需要同落后的强化槽数量之间的矛盾。",
+		"于是，工具箱们带着它们的使命降临了。",
+		"将其与匠魂工具在装配台上结合即可获得全新的强化槽，每种工具只能接受每种工具箱各一个。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"c7800450"
+	],
+	hide: true,
+	tasks: [{
+		uid: "dbaf4497",
+		type: "item",
+		title: "任意一种工具箱",
+		items: [{
+			item: "tinkersaddons:modifier_item 1 1"
+		},
+		{
+			item: "tinkersaddons:modifier_item 1 2"
+		},
+		{
+			item: "tinkersaddons:modifier_item 1 3"
+		},
+		{
+			item: "tinkersaddons:modifier_item 1 4"
+		}]
+	}],
+	rewards: [{
+		uid: "8a22301e",
+		type: "item",
+		item: "minecraft:gold_block"
+	},
+	{
+		uid: "6a51f214",
+		type: "xp",
+		xp: 25
+	}]
+}

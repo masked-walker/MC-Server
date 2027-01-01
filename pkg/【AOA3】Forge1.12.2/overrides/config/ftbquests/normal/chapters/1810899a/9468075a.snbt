@@ -1,0 +1,66 @@
+{
+	title: "巨岩骑士",
+	icon: "aoa3:ornate_rockrider_statue",
+	x: -4.0d,
+	y: -8.0d,
+	shape: "octagon",
+	text: [
+		"这些来自天堂的神秘巨石本身就是巨岩骑士的主要构成。",
+		"只要稍微涂抹颜色就能让雕像变得活灵活现。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "98874091",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_rockrider_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "d0b65a6a",
+		type: "item",
+		items: [{
+			item: "aoa3:heavy_boulder"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "5cf1e4ec",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "7791c725",
+		type: "item",
+		items: [{
+			item: "futuremc:dye 1 2"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "d6496271",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 11"
+		}],
+		count: 2L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "b14220f2",
+		type: "item",
+		item: "aoa3:ornate_rockrider_statue"
+	}]
+}

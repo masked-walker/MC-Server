@@ -1,0 +1,29 @@
+{
+	title: "荒芜之地的高阶术士",
+	x: -1.0d,
+	y: 3.0d,
+	description: "获得术士宝石",
+	text: [
+		"蓝宝石和符文，还有爵士特有金属的融合，一颗邪恶的宝石，这确实足以引起他她的注意。",
+		"邪恶的术士施展着强大的黑魔法，充盈着魔法的能量体四处飞行。",
+		"旅者，请确保你做好了面对她的准备。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"69b12570"
+	],
+	hide: true,
+	tasks: [{
+		uid: "15457e09",
+		type: "item",
+		items: [{
+			item: "aoa3:warlock_gem"
+		}]
+	}],
+	rewards: [{
+		uid: "240f7ba4",
+		type: "item",
+		item: "aoa3:warlock_gem",
+		count: 2
+	}]
+}

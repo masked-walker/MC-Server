@@ -1,0 +1,91 @@
+{
+	title: "世道的知者",
+	icon: {
+		id: "minecraft:skull",
+		Damage: 3s,
+		tag: {
+			SkullOwner: {
+				Name: "tankofpacer"
+			}
+		}
+	},
+	x: -4.5d,
+	y: 0.0d,
+	shape: "octagon",
+	description: "讲述着万物的运作",
+	text: [
+		""
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"a4b306a9"
+	],
+	tasks: [{
+		uid: "199a4449",
+		type: "item",
+		items: [{
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}]
+	},
+	{
+		uid: "0c69948a",
+		type: "item",
+		items: [{
+			item: "minecraft:lava_bucket"
+		}]
+	},
+	{
+		uid: "77bacbef",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}]
+	},
+	{
+		uid: "f3cdb074",
+		type: "item",
+		title: "怪物头颅",
+		items: [{
+			item: "minecraft:skull"
+		},
+		{
+			item: "minecraft:skull 1 2"
+		},
+		{
+			item: "minecraft:skull 1 4"
+		},
+		{
+			item: "minecraft:skull 1 1"
+		}]
+	},
+	{
+		uid: "9c6f8420",
+		type: "item",
+		items: [{
+			item: "minecraft:cooked_porkchop"
+		}]
+	}],
+	rewards: [{
+		uid: "0db55639",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:skull",
+			Damage: 3s,
+			tag: {
+				SkullOwner: {
+					Name: "tankofpacer"
+				}
+			}
+		}
+	}]
+}

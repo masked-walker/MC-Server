@@ -1,0 +1,29 @@
+{
+	title: "受过高等教育的书",
+	x: -13.0d,
+	y: 6.5d,
+	description: "获得经验手册",
+	text: [
+		"经验手册可以用于保管你身上的经验。容量虽然不大，但还是管点用的(刚好存满30级)。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a87878b6",
+		type: "item",
+		items: [{
+			item: "xpbook:xp_book 1 1936"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b,
+		only_from_crafting: true
+	}],
+	rewards: [{
+		uid: "9865c8e3",
+		type: "xp",
+		xp: 200
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	title: "动物和怪物都是怎么了？",
+	x: -2.0d,
+	y: -4.0d,
+	description: "怪物，终将崛起！",
+	text: [
+		"这个世界的所有生物都变得更加强大……尤其是智力上。",
+		"比如：僵尸懂得如何破坏方块；骷髅的眼神更好了；爬行者知道搭个伴了。",
+		"就连小动物们也学会反击了。",
+		"而且，因为你太害怕了，所以不能睡觉了。床就只能用于记录重生点。§7§m（或者用于炸龙）§r",
+		"加油，我相信你可以的。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "4357f5f4",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "aoa3:primordial_skull"
+	}],
+	rewards: [{
+		uid: "60262af9",
+		type: "item",
+		title: "并不能用，只有心理安慰效果",
+		item: "minecraft:wooden_sword"
+	}]
+}

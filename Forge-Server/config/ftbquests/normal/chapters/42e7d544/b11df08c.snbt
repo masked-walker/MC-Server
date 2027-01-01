@@ -1,0 +1,71 @@
+{
+	title: "古老的化石",
+	x: -6.5d,
+	y: -1.5d,
+	description: "找到四种不同的骨碎片",
+	text: [
+		"传说世界已经演变了上千年，那些逝去的生命也被深埋地底。",
+		"但它们没有完全消逝——它们化身为坚硬的化石深藏地下，等待旅者的挖掘利用。"
+	],
+	dependencies: [
+		"7d26857b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ab093895",
+		type: "item",
+		items: [{
+			item: "aoa3:skullbone_fragment"
+		}]
+	},
+	{
+		uid: "0567a9b0",
+		type: "item",
+		items: [{
+			item: "aoa3:chestbone_fragment"
+		}]
+	},
+	{
+		uid: "0690a166",
+		type: "item",
+		items: [{
+			item: "aoa3:legbone_fragment"
+		}]
+	},
+	{
+		uid: "444181dc",
+		type: "item",
+		items: [{
+			item: "aoa3:footbone_fragment"
+		}]
+	}],
+	rewards: [{
+		uid: "4d13a0e4",
+		type: "item",
+		item: "aoa3:skullbone_fragment",
+		count: 2
+	},
+	{
+		uid: "6ca9d633",
+		type: "item",
+		item: "aoa3:chestbone_fragment",
+		count: 2
+	},
+	{
+		uid: "df4b0444",
+		type: "item",
+		item: "aoa3:legbone_fragment",
+		count: 2
+	},
+	{
+		uid: "28e03b38",
+		type: "item",
+		item: "aoa3:footbone_fragment",
+		count: 2
+	},
+	{
+		uid: "bf7b66fd",
+		type: "xp",
+		xp: 40
+	}]
+}

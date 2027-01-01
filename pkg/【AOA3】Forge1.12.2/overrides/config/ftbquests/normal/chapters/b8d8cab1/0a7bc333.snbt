@@ -1,0 +1,36 @@
+{
+	title: "过度生长",
+	x: -7.5d,
+	y: -2.0d,
+	description: "获得暴风纯宝石……通过奇怪的途径",
+	text: [
+		"这并不难理解，不是吗？",
+		"植物会吸取水中的养分，而糖果的水中营养过剩，这会使得植物生长更加茁壮。",
+		"花园的生物本质上也是植物——哦，抱歉，旅者，我偏题了。",
+		"把糖果的水带到花园，听听空白纯宝石的声音吧！"
+	],
+	dependencies: [
+		"ec254e51",
+		"487e0557"
+	],
+	hide: true,
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "f7297a20",
+		type: "item",
+		items: [{
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "candied_water",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "05010848",
+		type: "xp",
+		xp: 100
+	}]
+}

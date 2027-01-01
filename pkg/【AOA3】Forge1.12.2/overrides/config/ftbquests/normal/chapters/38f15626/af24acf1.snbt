@@ -1,0 +1,27 @@
+{
+	title: "苍白之核",
+	x: -5.0d,
+	y: 3.5d,
+	description: "在月球的某个星球中心发现更稀有的黑光宝珠",
+	text: [
+		"那些稀有的致密星球会在其中心产生核心，但如果这个星球的质量不足，核心的结构会随之发生变化——",
+		"黑光宝珠比月光宝珠更加稀有，同时，这样的星球仍然无法从外观上找到任何区别——它不再拥有召唤观察者的能力，但有了一些其他的用处。"
+	],
+	dependencies: [
+		"c0503379"
+	],
+	hide: true,
+	tasks: [{
+		uid: "d8e3d540",
+		type: "item",
+		items: [{
+			item: "aoa3:darklight_orb"
+		}]
+	}],
+	rewards: [{
+		uid: "1fa50f55",
+		type: "item",
+		item: "aoa3:darklight_orb",
+		count: 4
+	}]
+}

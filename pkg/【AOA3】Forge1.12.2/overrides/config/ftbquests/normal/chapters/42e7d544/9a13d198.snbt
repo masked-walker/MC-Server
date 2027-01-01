@@ -1,0 +1,27 @@
+{
+	title: "只是些枯树枝罢了",
+	x: -7.0d,
+	y: -4.0d,
+	description: "获得雨林荆棘",
+	text: [
+		"传说的生物穿梭在丛林之中，难免会经常从地上，草丛里沾上点什么 。",
+		"这种传说独有的枝条即使在脱离树干后也能长期保持韧性，是一种不错的材料。"
+	],
+	dependencies: [
+		"7d26857b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c75306dc",
+		type: "item",
+		items: [{
+			item: "aoa3:jungle_thorns"
+		}]
+	}],
+	rewards: [{
+		uid: "f28f01fc",
+		type: "item",
+		item: "aoa3:jungle_thorns",
+		count: 4
+	}]
+}

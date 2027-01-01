@@ -1,0 +1,24 @@
+{
+	title: "死吧，虫子！",
+	icon: "aoa3:lelyetian_stem",
+	x: 5.0d,
+	y: -1.5d,
+	shape: "octagon",
+	text: [
+		""
+	],
+	dependencies: [
+		"ee18a79b",
+		"d63d94f9",
+		"94622547",
+		"72cb4c5d"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "b1c7ac70",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 3
+	}]
+}

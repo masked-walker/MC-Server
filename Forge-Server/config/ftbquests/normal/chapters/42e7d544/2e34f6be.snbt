@@ -1,0 +1,26 @@
+{
+	title: "颠倒的世界",
+	icon: "aoa3:lelyetia_down_grass",
+	x: 5.5d,
+	y: 1.5d,
+	description: "了解赫尔维蒂的地下结构",
+	text: [
+		"赫尔维蒂是个镜像森林。树木，花草，都是镜像生长。",
+		"你应该知道植物的生长方向与引力相反。所以另一边的引力也是镜像的。",
+		"现在你可能没有太好的手段在这里的地下游览。兴许以后会有方法的。"
+	],
+	dependencies: [
+		"bf850f9a"
+	],
+	tasks: [{
+		uid: "35c5030a",
+		type: "checkmark",
+		title: "点击以完成"
+	}],
+	rewards: [{
+		uid: "1ffe1c62",
+		type: "item",
+		item: "minecraft:ender_pearl",
+		count: 4
+	}]
+}

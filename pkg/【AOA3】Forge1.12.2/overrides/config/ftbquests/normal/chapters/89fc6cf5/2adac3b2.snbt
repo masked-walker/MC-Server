@@ -1,0 +1,74 @@
+{
+	title: "老工匠 · 爵士",
+	icon: "aoa3:hive_chunk",
+	x: 9.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自爵士的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "3ecc8b44",
+		type: "item",
+		items: [{
+			id: "aoa3:swarmotron",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:hive_howitzer",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:red_rocket",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:echo_gull",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:baronator",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "fe14818d",
+		type: "item",
+		items: [{
+			item: "aoa3:embrodium_helmet"
+		},
+		{
+			item: "aoa3:embrodium_chestplate"
+		},
+		{
+			item: "aoa3:embrodium_legs"
+		},
+		{
+			item: "aoa3:embrodium_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "99bbdedb",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

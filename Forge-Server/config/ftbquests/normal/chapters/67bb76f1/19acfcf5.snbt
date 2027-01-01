@@ -1,0 +1,28 @@
+{
+	title: "这糖，甜到掉牙了",
+	icon: "aoa3:candycane",
+	x: -1.0d,
+	y: 10.5d,
+	shape: "octagon",
+	text: [
+		""
+	],
+	dependencies: [
+		"485e4ada",
+		"77f5c78d",
+		"ffcc64e1"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "ba7931b6",
+		type: "item",
+		item: "minecraft:cake"
+	},
+	{
+		uid: "7372ad67",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 15
+	}]
+}

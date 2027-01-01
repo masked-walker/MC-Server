@@ -1,0 +1,7 @@
+{
+	title: "狩猎之道",
+	icon: "minecraft:diamond_sword",
+	always_invisible: false,
+	group: 1479129104,
+	default_quest_shape: ""
+}

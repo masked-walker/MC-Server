@@ -1,0 +1,28 @@
+{
+	title: "诡异的蓝色凝胶",
+	x: 7.5d,
+	y: -2.5d,
+	description: "获得恐惧血液",
+	text: [
+		"这个世界的所有生物都通体为蓝紫色。",
+		"这是凝结恐惧的颜色，而这种颜色已经完全渗透到这些家伙的血液当中。",
+		"猎杀一些格瑞克的生物——你可能会见到这些诡异的蓝色胶状液体。"
+	],
+	dependencies: [
+		"07ddb8aa"
+	],
+	hide: true,
+	tasks: [{
+		uid: "797fa796",
+		type: "item",
+		items: [{
+			item: "aoa3:ghoulasm"
+		}]
+	}],
+	rewards: [{
+		uid: "1e3c125c",
+		type: "item",
+		item: "aoa3:ghoulasm",
+		count: 4
+	}]
+}

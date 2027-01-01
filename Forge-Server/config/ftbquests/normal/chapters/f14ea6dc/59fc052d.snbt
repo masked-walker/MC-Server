@@ -1,0 +1,29 @@
+{
+	title: "小队，出击！",
+	icon: "minecraft:boat",
+	x: -1.5d,
+	y: -3.0d,
+	description: "组建你的队伍，乘坐友谊的小船",
+	text: [
+		"在打开物品栏的界面左上角有一些按键。",
+		"“我的组”按键可以帮助你组件你的队伍，并进行相关设置。",
+		"组建队伍以后，任务将以小组的模式完成，即只需队伍中的一人完成，整个队伍都可以领取奖励。",
+		"“声明区块”按键可以让你的小队占领部分区块。你队伍的区块会具有一定权限，并且默认状态下阻止爆炸破坏方块。",
+		"（左键声明，右键取消，Shift+左键点击以声明的区块可以使该区块强制加载）"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	tasks: [{
+		uid: "03321a56",
+		type: "checkmark",
+		title: "点击以完成"
+	}],
+	rewards: [{
+		uid: "7ff2376f",
+		type: "item",
+		item: "minecraft:torch",
+		count: 16
+	}]
+}

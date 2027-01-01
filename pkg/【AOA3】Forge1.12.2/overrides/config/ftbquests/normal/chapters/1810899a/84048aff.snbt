@@ -1,0 +1,77 @@
+{
+	title: "谁会，在战场上，用靴子打架啊？！",
+	x: -2.0d,
+	y: 4.0d,
+	shape: "rsquare",
+	description: "获得掷靴者",
+	text: [
+		"唔……海里能钓上来靴子我懂，但是这个旧靴子真的不对劲。",
+		"为什么它能在聚合台中变成一把枪？为什么甚至这把枪还用靴子打架？",
+		"或许我应该找一只粉碎试试这把枪的威力……总感觉怪怪的。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"613f63b2"
+	],
+	tasks: [{
+		uid: "c7c18ed3",
+		type: "item",
+		items: [{
+			id: "aoa3:shoe_flinger",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "12436bf6",
+		type: "item",
+		item: "minecraft:leather_boots"
+	},
+	{
+		uid: "983187c3",
+		type: "item",
+		item: "minecraft:leather_boots"
+	},
+	{
+		uid: "35230ef6",
+		type: "item",
+		item: "minecraft:leather_boots",
+		count: 4
+	},
+	{
+		uid: "5b7491cf",
+		type: "item",
+		item: "minecraft:leather_boots",
+		count: 5
+	},
+	{
+		uid: "4d07d239",
+		type: "item",
+		item: "minecraft:leather_boots"
+	},
+	{
+		uid: "1ab3c9ac",
+		type: "item",
+		item: "minecraft:leather_boots",
+		count: 4
+	},
+	{
+		uid: "8bc55a21",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

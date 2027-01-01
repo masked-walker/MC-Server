@@ -1,0 +1,19 @@
+{
+	title: "深海少女(男)",
+	icon: "aoa3:ocealites_blue",
+	x: 7.0d,
+	y: 11.0d,
+	shape: "octagon",
+	dependencies: [
+		"c1fcebc9",
+		"4ab35272"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "f3a0af63",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 2
+	}]
+}

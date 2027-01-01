@@ -1,0 +1,28 @@
+{
+	title: "看不到的战利品！",
+	icon: "aoa3:copper_coin",
+	x: 1.5d,
+	y: -0.5d,
+	description: "JER的一些小缺陷",
+	text: [
+		"整合包内整合了JER，是可以直接在游戏内查看所有生物的掉落物。",
+		"然而，因为一些奇怪的原因，你经常会发现很多怪物掉落的东西压根搜不到来源(比如冬青种子)。",
+		"同样，所以出现了一些意料之外的掉落请不要惊讶，这不是bug。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "36b48bed",
+		type: "checkmark",
+		title: "点击即可完成"
+	}],
+	rewards: [{
+		uid: "aeedd557",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 3
+	}]
+}

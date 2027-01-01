@@ -1,0 +1,63 @@
+{
+	title: "百鬼夜行",
+	x: -7.0d,
+	y: 0.0d,
+	shape: "rsquare",
+	dependencies: [
+		"c7800450"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b2cba72c",
+		type: "kill",
+		entity: "aoa3:ghostly_bugeye",
+		value: 1L
+	},
+	{
+		uid: "47c4cb21",
+		type: "kill",
+		entity: "aoa3:ghostly_cyclops",
+		value: 1L
+	},
+	{
+		uid: "e9b282e3",
+		type: "kill",
+		entity: "aoa3:ghostly_goblin",
+		value: 1L
+	},
+	{
+		uid: "099f525b",
+		type: "kill",
+		entity: "aoa3:ghostly_night_reaper",
+		value: 1L
+	},
+	{
+		uid: "ee587f37",
+		type: "kill",
+		entity: "aoa3:ghostly_sasquatch",
+		value: 1L
+	},
+	{
+		uid: "a19f07ac",
+		type: "kill",
+		entity: "aoa3:ghostly_charger",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "846cc666",
+		type: "item",
+		item: "aoa3:ghostly_powder",
+		count: 3
+	},
+	{
+		uid: "7fe1527e",
+		type: "item",
+		item: "minecraft:iron_ingot",
+		count: 3
+	},
+	{
+		uid: "40dcafdf",
+		type: "item",
+		item: "aoa3:blaster_frame"
+	}]
+}

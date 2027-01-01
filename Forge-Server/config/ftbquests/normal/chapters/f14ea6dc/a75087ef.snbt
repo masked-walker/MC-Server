@@ -1,0 +1,47 @@
+{
+	title: "十万伏特",
+	x: -10.0d,
+	y: 11.5d,
+	shape: "rsquare",
+	description: "获得电动旅行者背包",
+	text: [
+		"皮卡皮，皮卡丘~"
+	],
+	dependencies: [
+		"11b572cb"
+	],
+	tasks: [{
+		uid: "0824b5c3",
+		type: "item",
+		items: [{
+			item: "travelersbackpack:travelers_backpack 1 24"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "72bd1dea",
+		type: "item",
+		item: "minecraft:diamond",
+		count: 12
+	},
+	{
+		uid: "fae5696a",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	},
+	{
+		uid: "240a4b2b",
+		type: "xp",
+		xp: 50
+	}]
+}

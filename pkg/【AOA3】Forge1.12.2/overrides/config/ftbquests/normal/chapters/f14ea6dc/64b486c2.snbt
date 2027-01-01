@@ -1,0 +1,28 @@
+{
+	title: "我这把刀可是很锋利的，呲溜",
+	x: 7.0d,
+	y: -1.0d,
+	description: "制作粗制小刀",
+	text: [
+		"太棒了！不过这把小刀没有想象中那么锋利……但割个草还是没什么问题的。"
+	],
+	dependencies: [
+		"9a4524c2",
+		"09fb6078"
+	],
+	hide: true,
+	tasks: [{
+		uid: "631f1d87",
+		type: "item",
+		items: [{
+			item: "tinkersurvival:crude_knife"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d3531039",
+		type: "xp",
+		xp: 10
+	}]
+}

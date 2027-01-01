@@ -1,0 +1,58 @@
+{
+	title: "抵御者",
+	icon: "aoa3:ornate_proshield_statue",
+	x: -4.5d,
+	y: -2.0d,
+	shape: "octagon",
+	text: [
+		"我将远古套装的四份拆开，分别渲染不同关卡的守护者。",
+		"他们随身携带的令牌能让雕像更加活灵活现。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4cc74885",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_proshield_statue"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "af3b95c2",
+		type: "item",
+		items: [{
+			item: "aoa3:archaic_chestplate"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "aaac7359",
+		type: "item",
+		items: [{
+			item: "aoa3:dungeon_tokens"
+		}],
+		count: 3L,
+		consume_items: true
+	},
+	{
+		uid: "33789d36",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "f9c8236d",
+		type: "item",
+		item: "aoa3:ornate_proshield_statue"
+	}]
+}

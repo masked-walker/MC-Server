@@ -1,0 +1,28 @@
+{
+	title: "择群而栖",
+	x: 3.0d,
+	y: -2.5d,
+	description: "物种的多样性",
+	text: [
+		"你可能注意到这个世界诞生了一些神奇的生物。它们会分别分布在不同的群系中。",
+		"据我所知，沼泽、沙漠、热带草原，海滩、冰原、峭壁、针叶林、丛林、平顶山都是有不同的怪物存在的。",
+		"感兴趣的话，都去拜访一下吧"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"79e7f54a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "7cdba321",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "minecraft:diamond_boots"
+	}],
+	rewards: [{
+		uid: "b32dae4a",
+		type: "item",
+		item: "minecraft:apple",
+		count: 4
+	}]
+}

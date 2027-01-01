@@ -1,0 +1,28 @@
+{
+	title: "斑斓",
+	x: 0.0d,
+	y: 3.0d,
+	description: "获得巨型水晶",
+	text: [
+		"这种水晶会从不同的角度折射出不同颜色的光芒，这是你能观测到的——但你观测不到其中的能量闪动。",
+		"这强大的能量足以将能量构建者从能量祭坛中激发出来。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffcd5761"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f480bd35",
+		type: "item",
+		items: [{
+			item: "aoa3:giant_crystal"
+		}]
+	}],
+	rewards: [{
+		uid: "fd4a140e",
+		type: "item",
+		item: "aoa3:rainbow_druse",
+		count: 2
+	}]
+}

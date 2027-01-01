@@ -1,0 +1,82 @@
+{
+	title: "骷髅首领",
+	icon: "aoa3:ornate_skeletron_statue",
+	x: 0.0d,
+	y: -12.0d,
+	shape: "octagon",
+	text: [
+		"这没什么毛病——骷髅首领本身就是一副体型比较大的骨架嘛……"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "89dbc48d",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_skeletron_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "867482cf",
+		type: "item",
+		items: [{
+			item: "aoa3:skullbone_fragment"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "03110418",
+		type: "item",
+		items: [{
+			item: "aoa3:chestbone_fragment"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "5f12e967",
+		type: "item",
+		items: [{
+			item: "aoa3:legbone_fragment"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "1c05539a",
+		type: "item",
+		items: [{
+			item: "aoa3:footbone_fragment"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "8285bc02",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "78f0f820",
+		type: "item",
+		items: [{
+			item: "minecraft:bone"
+		}],
+		count: 64L
+	}],
+	rewards: [{
+		uid: "f4cd0df2",
+		type: "item",
+		item: "aoa3:ornate_skeletron_statue"
+	}]
+}

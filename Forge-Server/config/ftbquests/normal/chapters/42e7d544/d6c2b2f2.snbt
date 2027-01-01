@@ -1,0 +1,36 @@
+{
+	title: "寒之深层",
+	icon: "aoa3:deeplands_stone",
+	x: 0.0d,
+	y: 6.0d,
+	shape: "hexagon",
+	description: "阴冷，黯淡，簌簌声贯穿地下洞穴。",
+	text: [
+		""
+	],
+	dependencies: [
+		"269d24b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "d6fa7cb1",
+		type: "dimension",
+		dim: 807
+	}],
+	rewards: [{
+		uid: "eedae1b0",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"希望这里的阴暗与寒冷不会将你吓退，旅者。\\n\\n常年不见天日，在洞穴生存的深层生物，最终也褪去了颜色，披上了岩石。\\n\\n这些灰色的爬虫对外来者的存在异常敏感，它们并不欢迎你。\\n\\n岩石的霸主捍卫着深邃的洞穴，这位魁梧的石巨人也讨厌每一位外来者。\"}",
+					"{\"text\":\"\\n将这里翻个底朝天吧。\"}"
+				],
+				author: "Unknown",
+				title: "寒之深层"
+			}
+		}
+	}]
+}

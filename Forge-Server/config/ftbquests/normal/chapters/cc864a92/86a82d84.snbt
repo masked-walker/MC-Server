@@ -1,0 +1,27 @@
+{
+	title: "圣之力",
+	x: -2.0d,
+	y: -5.5d,
+	description: "发现神圣祭坛",
+	text: [
+		"卢克森的守护者曾经到访这里，留下了一座座神坛遗址。",
+		"他的圣辉残留其中，精妙的兵器在此得到升华。",
+		"这个祭坛中的力量经久不散，将其破坏并不会失散他的力量。"
+	],
+	dependencies: [
+		"b2ad2f8e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "4633c1d8",
+		type: "item",
+		items: [{
+			item: "aoa3:divine_station"
+		}]
+	}],
+	rewards: [{
+		uid: "25297d3f",
+		type: "item",
+		item: "aoa3:golden_upgrade_kit"
+	}]
+}

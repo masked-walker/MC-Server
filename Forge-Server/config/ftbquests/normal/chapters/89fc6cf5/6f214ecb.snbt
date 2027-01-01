@@ -1,0 +1,43 @@
+{
+	title: "地脉的遗馈 III",
+	icon: "aoa3:sapphire_pickaxe",
+	x: 3.0d,
+	y: -3.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"40a556a8"
+	],
+	tasks: [{
+		uid: "a08eb820",
+		type: "item",
+		items: [{
+			item: "aoa3:sapphire"
+		}],
+		count: 8L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "79853bee",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 8
+	},
+	{
+		uid: "c80cbcfa",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

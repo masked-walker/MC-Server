@@ -1,0 +1,56 @@
+{
+	title: "老工匠 · 天堂",
+	icon: "aoa3:floating_stone",
+	x: 14.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自天堂的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "e0b6b5e6",
+		type: "item",
+		items: [{
+			id: "aoa3:stormer",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:gravity_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "c463a80b",
+		type: "item",
+		items: [{
+			item: "aoa3:alacrity_helmet"
+		},
+		{
+			item: "aoa3:alacrity_chestplate"
+		},
+		{
+			item: "aoa3:alacrity_legs"
+		},
+		{
+			item: "aoa3:alacrity_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3ad74d20",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

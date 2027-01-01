@@ -1,0 +1,32 @@
+{
+	title: "访问网络",
+	x: -3.0d,
+	y: 10.5d,
+	description: "获得存储合成台",
+	text: [
+		"这相当于一个访问你的存储网络的终端。你可以通过这个方块存取整个网络中的物品。",
+		"其中会自带一个工作台。便于合成。"
+	],
+	dependencies: [
+		"eb9ec8b6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "fbb9d925",
+		type: "item",
+		items: [{
+			item: "storagenetwork:request"
+		}]
+	}],
+	rewards: [{
+		uid: "5280c6d7",
+		type: "item",
+		item: "minecraft:chest",
+		count: 8
+	},
+	{
+		uid: "359b8fba",
+		type: "xp",
+		xp: 50
+	}]
+}

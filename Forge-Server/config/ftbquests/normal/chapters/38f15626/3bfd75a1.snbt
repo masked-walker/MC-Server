@@ -1,0 +1,31 @@
+{
+	title: "终见曙光",
+	icon: "aoa3:white_shyre_bricks",
+	x: 8.0d,
+	y: 4.0d,
+	description: "获得塞尔瑞纯宝石",
+	text: [
+		"下界，深渊，异位，格瑞克……",
+		"从无尽恐惧到极致黑暗，把这一切聚集，依靠魔法修复剂的力量将其导入空白纯宝石。",
+		"黑暗的尽头，是光明。"
+	],
+	dependencies: [
+		"e8725bf4",
+		"07d02d6f"
+	],
+	hide: true,
+	tasks: [{
+		uid: "515195dc",
+		type: "item",
+		items: [{
+			item: "aoa3:shyrelands_realmstone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f89dc9a8",
+		type: "xp",
+		xp: 100
+	}]
+}

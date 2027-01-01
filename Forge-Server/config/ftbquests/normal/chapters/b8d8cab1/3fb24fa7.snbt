@@ -1,0 +1,31 @@
+{
+	title: "高级零件",
+	x: -1.5d,
+	y: 2.5d,
+	description: "获得黄金弹簧",
+	text: [
+		"这种精巧的零件被用于制作一些精细的机甲，高压战士、机甲梅顿身上都有这些精细零件的存在。",
+		"足够精细，但也难以拆卸，你很难从这些家伙身上完整地获得整根弹簧，当然，你也能从研究队在黄金世界遗留的宝箱中找到它的存在。",
+		"在机械祭坛上使用这种零件将解放机甲战士的力量，若你能将其击败，会获得很多不错的战利品。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"960612df",
+		"d05627e9"
+	],
+	hide: true,
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "2c6759e1",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_spring"
+		}]
+	}],
+	rewards: [{
+		uid: "917f022b",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 8
+	}]
+}

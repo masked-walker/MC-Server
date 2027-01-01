@@ -1,0 +1,28 @@
+{
+	title: "神秘之种",
+	x: 1.0d,
+	y: -5.5d,
+	description: "获得神秘菇",
+	text: [
+		"生长着真菌的生物在满是蘑菇的土地穿行，身上偶尔会沾染着神秘菇之种。",
+		"在土壤中播种，收获。",
+		"也许不是十分优质的食物，或许可以用来泡个茶。"
+	],
+	dependencies: [
+		"435cd90a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "021c48f4",
+		type: "item",
+		items: [{
+			item: "aoa3:mystic_shrooms"
+		}]
+	}],
+	rewards: [{
+		uid: "7c1aa223",
+		type: "item",
+		item: "aoa3:fragmented_anima_stone",
+		count: 8
+	}]
+}

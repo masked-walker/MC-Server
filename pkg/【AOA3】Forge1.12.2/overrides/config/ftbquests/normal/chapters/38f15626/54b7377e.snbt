@@ -1,0 +1,28 @@
+{
+	title: "直面恐惧",
+	x: 2.5d,
+	y: -1.5d,
+	description: "获得鬼魅神像",
+	text: [
+		"我想你也发现了，经过浓缩的恐惧血液沾染了幽魂的气息。",
+		"将这种血液制成鬼魅神像并在格瑞克丢出——不要害怕，旅者，这里本来就是闹鬼之地。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"5749a7d4"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2bbf4265",
+		type: "item",
+		items: [{
+			item: "aoa3:haunted_idol"
+		}]
+	}],
+	rewards: [{
+		uid: "14fa2b29",
+		type: "item",
+		item: "aoa3:torn_cloth",
+		count: 4
+	}]
+}

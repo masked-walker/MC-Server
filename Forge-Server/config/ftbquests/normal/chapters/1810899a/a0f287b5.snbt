@@ -1,0 +1,36 @@
+{
+	title: "亡灵使者",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "aoa3:undead_herald"
+			}
+		}
+	},
+	x: -3.0d,
+	y: -0.5d,
+	description: "灵魂的指引",
+	text: [
+		"你可以在任意维度发现在野外流浪的亡灵使者——他们会以所在维度的代币为价售卖对应的旗帜。",
+		"除此之外，任何地方的灵魂使者都会售卖虚空、嗜血、能量、召唤、灵魂五种旗帜。",
+		"这些旗帜有什么用呢——目前为止你只能拿它们当窗帘……或者壁画？"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"5c640ada"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0f1e28a6",
+		type: "checkmark",
+		title: "点击即可完成"
+	}],
+	rewards: [{
+		uid: "28bd6668",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 3
+	}]
+}

@@ -1,0 +1,39 @@
+{
+	title: "幻之符境",
+	icon: "aoa3:runic_construct_bricks",
+	x: 0.0d,
+	y: -6.0d,
+	shape: "hexagon",
+	description: "空灵，奥妙，纯净的魔法滋养着大地。",
+	text: [
+		""
+	],
+	dependencies: [
+		"435cd90a",
+		"743e0821",
+		"bf850f9a",
+		"097f4880"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e9bf9a90",
+		type: "dimension",
+		dim: 819
+	}],
+	rewards: [{
+		uid: "483aab28",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"符境，魔法的摇篮。寂寥，悠远。\\n\\n最纯粹的魔法诞生于此，也生根于此，生长出了多样的魔法生物，点缀着这片魔法大陆。\\n\\n魔法，如此纯粹，纯粹到异变并没有撼动这片大陆，这里还未沉沦。\\n\"}",
+					"{\"text\":\"这里向来都是对外来者这般“客气”地款待。\\n\\n这片大陆向来欢迎魔法的取经者。这些魔法的造物并不畏惧死亡。\"}"
+				],
+				author: "Unknown",
+				title: "幻之符境"
+			}
+		}
+	}]
+}

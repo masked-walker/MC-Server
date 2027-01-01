@@ -1,0 +1,73 @@
+item.artifacts.shock_pendant.name=恐惧吊坠
+item.artifacts.flame_pendant.name=烈焰吊坠
+item.artifacts.thorn_pendant.name=荆棘吊坠
+item.artifacts.panic_necklace.name=恐慌项链
+item.artifacts.whoopie_cushion.name=整蛊坐垫
+item.artifacts.bottled_cloud.name=瓶装云朵
+item.artifacts.bottled_fart.name=瓶装人造氨气
+item.artifacts.magma_stone.name=岩浆之石
+item.artifacts.feral_claws.name=狂野之爪
+item.artifacts.power_glove.name=强力手套 
+item.artifacts.mechanical_glove.name=机械手套
+item.artifacts.fire_gauntlet.name=烈火护手
+item.artifacts.drinking_hat.name=饮水帽
+item.artifacts.star_cloak.name=落星斗篷
+item.artifacts.pocket_piston.name=迷你活塞
+item.artifacts.ultimate_pendant.name=极怒吊坠
+item.artifacts.antidote_vessel.name=解毒瓶
+item.artifacts.bubble_wrap.name=泡泡卷纸
+item.artifacts.sacrificial_amulet.name=献祭护身符
+item.artifacts.lucky_clover.name=幸运四叶草
+
+item.artifacts.shiny_red_balloon.name=闪亮红气球
+item.artifacts.snorkel.name=潜水面具
+item.artifacts.lucky_horseshoe.name=幸运马蹄铁
+item.artifacts.cobalt_shield.name=钴盾牌
+item.artifacts.obsidian_skull.name=黑曜石头颅
+item.artifacts.night_vision_goggles.name=夜视仪
+
+tooltip.artifacts.shiftinfo.name=<按Shift查看更多信息>
+
+tooltip.artifacts.shock_pendant.name=雷劈攻击你的人，或者不是人
+tooltip.artifacts.flame_pendant.name=点燃攻击你的人，或者不是人
+tooltip.artifacts.thorn_pendant.name=扎伤攻击你的人，或者不是人
+tooltip.artifacts.panic_necklace.name=增强你的条件反射，让你被打之后跑得更快
+tooltip.artifacts.whoopie_cushion.name=使你的胃胀气，并且以奇怪的方式放出来
+tooltip.artifacts.bottled_cloud.name=能让穿戴者进行一次左脚踩右脚的二段跳，可爱又实用
+tooltip.artifacts.bottled_fart.name=能让穿戴者进行一次左脚踩右脚的二段跳，散发着有利于反刍的气息
+tooltip.artifacts.magma_stone.name=攻击附加火焰，让火焰净化一切！
+tooltip.artifacts.feral_claws.name=提高你的攻击速度
+tooltip.artifacts.power_glove.name=提高你的攻击伤害
+tooltip.artifacts.mechanical_glove.name=提高你的攻击伤害和攻击速度
+tooltip.artifacts.fire_gauntlet.name=提高近战伤害和攻速并让近战攻击造成火焰伤害
+tooltip.artifacts.drinking_hat.name=降低饮用液体的时间
+tooltip.artifacts.star_cloak.name=在你受伤时，星星会为你而降
+tooltip.artifacts.pocket_piston.name=攻击时把怪物弹得更远
+tooltip.artifacts.ultimate_pendant.name=神明会祝福你！帮你伤害那些欺负你的人，或者不是人
+tooltip.artifacts.antidote_vessel.name=佩戴时，降低负面效果持续时间
+tooltip.artifacts.bubble_wrap.name=保护你免受碰撞伤害，就和保护你的快递一样
+tooltip.artifacts.sacrificial_amulet.name=这个护身符还在渴求更多！
+tooltip.artifacts.lucky_clover.name=让你变得更幸运！
+
+tooltip.artifacts.shiny_red_balloon.name=让你跳得更高
+tooltip.artifacts.snorkel.name=让你在水下呼吸
+tooltip.artifacts.lucky_horseshoe.name=无视摔落伤害
+tooltip.artifacts.cobalt_shield.name=免疫任何形式的击退
+tooltip.artifacts.obsidian_skull.name=在佩戴者被火焰伤害时，给予其火焰抗性
+tooltip.artifacts.night_vision_goggles.name=给予你在黑暗里的视力
+
+tooltip.artifacts.sacrificial_amulet.charge=Amulet Charge
+
+tooltip.artifacts.phantomthread.name=Lined with Phantom Thread
+
+entity.artifacts.mimic.name=Mimic
+entity.artifacts.hallow_star.name=神圣落星
+
+death.attack.artifacts.hallow_star=%s 被流星砸中了
+death.attack.artifacts.hallow_star.player=%1$s 被 %2$s 召唤的流星砸中了
+
+death.attack.artifacts.mimic=%s 被宝箱怪吃掉了
+
+itemGroup.artifacts.creativetab=奇异饰品
+
+dungeon.artifacts.underground_chest=Underground Chest

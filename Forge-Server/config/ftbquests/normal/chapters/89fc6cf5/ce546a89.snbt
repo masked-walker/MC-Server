@@ -1,0 +1,61 @@
+{
+	title: "地脉的遗馈 VIII",
+	icon: "aoa3:ornamyte_pickaxe",
+	x: 8.0d,
+	y: -4.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"81953e4a"
+	],
+	tasks: [{
+		uid: "9ad7fd38",
+		type: "item",
+		items: [{
+			item: "aoa3:ornamyte"
+		}],
+		count: 24L,
+		consume_items: true
+	},
+	{
+		uid: "2ae7846c",
+		type: "item",
+		items: [{
+			item: "aoa3:jewelyte"
+		}],
+		count: 16L,
+		consume_items: true
+	},
+	{
+		uid: "24320a40",
+		type: "item",
+		items: [{
+			item: "aoa3:gemenyte"
+		}],
+		count: 16L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "00f41bef",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 10
+	},
+	{
+		uid: "63aa3053",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

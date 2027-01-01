@@ -1,0 +1,50 @@
+{
+	title: "老工匠 · 暴风",
+	icon: "aoa3:coral_stone",
+	x: 13.0d,
+	y: 4.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自暴风的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "b4153db2",
+		type: "item",
+		items: [{
+			id: "aoa3:bubble_horn",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b96c4103",
+		type: "item",
+		items: [{
+			item: "aoa3:boreic_helmet"
+		},
+		{
+			item: "aoa3:boreic_chestplate"
+		},
+		{
+			item: "aoa3:boreic_legs"
+		},
+		{
+			item: "aoa3:boreic_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "95a359c5",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

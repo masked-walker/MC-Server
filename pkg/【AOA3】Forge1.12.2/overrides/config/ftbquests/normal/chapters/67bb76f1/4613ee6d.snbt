@@ -1,0 +1,15 @@
+{
+	title: "狩猎等级Lv.19 Lv.23",
+	icon: "minecraft:stone_sword",
+	x: 5.0d,
+	y: -4.5d,
+	dependencies: [
+		"d4e4df9b"
+	],
+	tasks: [{
+		uid: "ad71dbc0",
+		type: "kill",
+		entity: "aoa3:zhinx",
+		value: 1L
+	}]
+}

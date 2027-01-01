@@ -1,0 +1,36 @@
+{
+	title: "暗影之力",
+	icon: "aoa3:shadow_altar",
+	x: 6.0d,
+	y: -3.0d,
+	description: "携带空白纯宝石在夜视状态下召唤暗影领主",
+	text: [
+		"明亮的双瞳才能捕捉暗影。远古的神祇知晓这一点，便会赋予明目的旅者通往新世界的钥匙。"
+	],
+	dependencies: [
+		"77dde902"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5f229a8d",
+		type: "interaction",
+		title: "触碰暗影祭坛",
+		icon: "aoa3:shadow_altar",
+		match_type: "block_id",
+		match: "aoa3:shadow_altar"
+	},
+	{
+		uid: "24196368",
+		type: "item",
+		items: [{
+			item: "aoa3:dustopia_realmstone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "19700594",
+		type: "xp",
+		xp: 100
+	}]
+}

@@ -1,0 +1,43 @@
+{
+	title: "清道夫 II",
+	icon: "aoa3:jade_sword",
+	x: 3.0d,
+	y: 3.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"dfcdac88"
+	],
+	tasks: [{
+		uid: "267ecd24",
+		type: "item",
+		items: [{
+			item: "aoa3:ivory"
+		}],
+		count: 16L
+	},
+	{
+		uid: "0d585190",
+		type: "item",
+		items: [{
+			item: "aoa3:sharp_claw"
+		}],
+		count: 6L
+	},
+	{
+		uid: "a4da408c",
+		type: "item",
+		items: [{
+			item: "aoa3:copper_coin"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "0e9be417",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 10
+	}]
+}

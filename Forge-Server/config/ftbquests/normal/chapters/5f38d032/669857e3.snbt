@@ -1,0 +1,16 @@
+{
+	x: -3.0d,
+	y: 10.0d,
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "0df5dff8",
+		type: "item",
+		items: [{
+			item: "aoa3:blissard_slab"
+		}]
+	}]
+}

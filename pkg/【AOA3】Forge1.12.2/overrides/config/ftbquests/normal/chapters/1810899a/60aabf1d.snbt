@@ -1,0 +1,57 @@
+{
+	title: "能量构建者",
+	icon: "aoa3:ornate_crystocore_statue",
+	x: 6.0d,
+	y: -10.0d,
+	shape: "octagon",
+	text: [
+		"用这些五彩的晶簇就能复刻出一个缩小版的能量构建者。",
+		"为什么是浅蓝色？因为其他的颜色都不稳定……"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b4500578",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_crystocore_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "213c1f1f",
+		type: "item",
+		items: [{
+			item: "aoa3:rainbow_druse"
+		}],
+		count: 5L,
+		consume_items: true
+	},
+	{
+		uid: "b7a7bf2b",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "8a518021",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 12"
+		}],
+		count: 4L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "91d6d8bb",
+		type: "item",
+		item: "aoa3:ornate_crystocore_statue"
+	}]
+}

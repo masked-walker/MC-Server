@@ -1,0 +1,22 @@
+{
+	x: 4.5d,
+	y: 9.0d,
+	text: [
+		"一种强大的傀儡。",
+		"这种傀儡附近有受伤的冒险者或者其他召唤物时，治疗傀儡会牺牲自己的血量为他们恢复生命。",
+		"除此之外，很对敌对生物都会优先攻击治疗傀儡而非冒险者本身。",
+		"祝你好运。"
+	],
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "ada0bdc9",
+		type: "item",
+		items: [{
+			item: "aoa3:healing_golem_slab"
+		}]
+	}]
+}

@@ -1,0 +1,37 @@
+{
+	title: "迷失之钥",
+	icon: "aoa3:runic_sapling",
+	x: 0.0d,
+	y: -11.0d,
+	description: "获得符境纯宝石",
+	text: [
+		"是的，旅者，你必须先前往符境才能获得通往符境的钥匙。",
+		"去符境获取至纯之能，听从神祇的指引，获取符境纯宝石吧。"
+	],
+	dependencies: [
+		"097f4880",
+		"377eaa71",
+		"9fe889b3"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a4c617f6",
+		type: "item",
+		items: [{
+			item: "aoa3:runandor_realmstone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "44e756fe",
+		type: "item",
+		item: "aoa3:runic_energy",
+		count: 4
+	},
+	{
+		uid: "1f418cdc",
+		type: "xp",
+		xp: 50
+	}]
+}

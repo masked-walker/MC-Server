@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.30 Lv.31",
+	icon: "minecraft:iron_sword",
+	x: 5.0d,
+	y: 1.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"6cd96c14"
+	],
+	hide: true,
+	tasks: [{
+		uid: "75d310d3",
+		type: "kill",
+		entity: "aoa3:rawbone",
+		value: 1L
+	}]
+}

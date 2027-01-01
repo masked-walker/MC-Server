@@ -1,0 +1,40 @@
+{
+	title: "军训必备",
+	x: 1.5d,
+	y: 10.5d,
+	description: "获得哨子",
+	text: [
+		"有了哨子狗狗可以听从你的一些命令，潜行+右键可以改变口令的种类。",
+		"虽然每种口令你听起来都是一样的。",
+		"§7§m§o这大概就是你不如狗的地方吧§r"
+	],
+	dependencies: [
+		"3ed1ff5b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b969b722",
+		type: "item",
+		items: [{
+			item: "doggytalents:whistle"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "12d3715e",
+		type: "item",
+		item: "doggytalents:training_treat",
+		count: 4
+	},
+	{
+		uid: "ab9278a3",
+		type: "item",
+		item: "doggytalents:throw_bone"
+	},
+	{
+		uid: "b9b6a89f",
+		type: "item",
+		item: "doggytalents:throw_stick"
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	title: "扭曲之铭刻",
+	x: 3.0d,
+	y: -9.5d,
+	description: "找到扭曲符文祭台，并注视其符文宝珠",
+	text: [
+		"遍布秘境的巨蕈，色彩斑斓的真菌，此地的魔法聚集了麻痹的毒素，令人神魂颠倒，意识扭曲。",
+		"放置符文祭坛于此，扭曲符文宝珠将为充能符文铭刻以扭曲。"
+	],
+	dependencies: [
+		"435cd90a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "127c6460",
+		type: "observation",
+		icon: "aoa3:rune_post_distortion",
+		match_type: "block_id",
+		match: "aoa3:rune_post_distortion",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "4f531faf",
+		type: "item",
+		item: "aoa3:charged_runium_chunk",
+		count: 4
+	}]
+}

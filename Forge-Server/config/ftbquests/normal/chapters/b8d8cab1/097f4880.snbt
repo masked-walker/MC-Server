@@ -1,0 +1,28 @@
+{
+	title: "神秘通道",
+	x: -1.0d,
+	y: -7.5d,
+	description: "找到通往符境的传送门",
+	text: [
+		"传送门大师——他永生守护着传送门。",
+		"曾经这里有两扇门。时代久远，其中一面已经被打破，只剩下链接秘境和符境的通道。",
+		"大师也不再向过路的旅者收取费用，任何路过的旅者都可以无偿使用他的传送门。"
+	],
+	dependencies: [
+		"435cd90a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b73f6f27",
+		type: "observation",
+		icon: "aoa3:runandor_portal",
+		match_type: "block_id",
+		match: "aoa3:runandor_portal",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "0a1906a0",
+		type: "xp",
+		xp: 100
+	}]
+}

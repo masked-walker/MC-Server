@@ -1,0 +1,22 @@
+{
+	title: "野营必备",
+	x: 5.0d,
+	y: 4.0d,
+	description: "天冷的话，烤烤火吧",
+	text: [
+		"微凉的深夜，围坐在篝火旁暖着身子，与身边的朋友唠唠嗑，岁月静好。",
+		"当然一个人就有点难过了。希望你不是孤身一人来的。"
+	],
+	dependencies: [
+		"ac6118b8",
+		"f14d36b2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "ae3d80fd",
+		type: "item",
+		items: [{
+			item: "toughasnails:campfire"
+		}]
+	}]
+}

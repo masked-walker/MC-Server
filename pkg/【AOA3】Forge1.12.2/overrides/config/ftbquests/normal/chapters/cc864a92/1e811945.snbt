@@ -1,0 +1,33 @@
+{
+	title: "奇异砖块",
+	x: -5.5d,
+	y: -2.5d,
+	description: "获得粉饰祭坛",
+	text: [
+		"散落在塞尔瑞的古旧祭坛吸收了圣光的能量，拥有了改造黑曜石结构的能力。",
+		"使用这些纯白的粉末——或者来自于暗黑之地的纯黑粉末，将其注入黑曜石，就能获得一些坚固美观的建材。"
+	],
+	dependencies: [
+		"b2ad2f8e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f0bc7a56",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_table"
+		}]
+	}],
+	rewards: [{
+		uid: "c1d1a49f",
+		type: "item",
+		item: "minecraft:obsidian",
+		count: 8
+	},
+	{
+		uid: "adf3130b",
+		type: "item",
+		item: "aoa3:whitewashing_solution",
+		count: 8
+	}]
+}

@@ -1,0 +1,35 @@
+{
+	title: "巨之爵士",
+	icon: "aoa3:baron_ground",
+	x: -5.5d,
+	y: 3.0d,
+	shape: "hexagon",
+	description: "荒凉，广袤，人迹罕至之地，穷山恶水之险。",
+	text: [
+		""
+	],
+	dependencies: [
+		"269d24b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5141020e",
+		type: "dimension",
+		dim: 802
+	}],
+	rewards: [{
+		uid: "3329c379",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"曾经繁盛的风景，富可敌国的爵士统领一方。\\n\\n漫山的蜂群侵略沃土，邪恶的女爵政变夺权。\\n\\n如今只有贫瘠的大地，爵士一代英明也不见了踪影。\\n\\n荒凉，还是荒凉。\\n\\n去吧旅者，去推翻统治，还这里一片宁静。\\n\"}"
+				],
+				author: "Unknown",
+				title: "巨之爵士"
+			}
+		}
+	}]
+}

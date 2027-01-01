@@ -1,0 +1,120 @@
+{
+	title: "地脉的遗馈 XIII",
+	icon: {
+		id: "tconstruct:pickaxe",
+		tag: {
+			TinkerData: {
+				Materials: [
+					"ghastly",
+					"ghoulish",
+					"netherrack"
+				],
+				Modifiers: []
+			},
+			Stats: {
+				FreeModifiers: 3,
+				MiningSpeed: 3.9f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 3.2f,
+				Durability: 998
+			},
+			Special: {
+				Categories: [
+					"tool",
+					"harvest",
+					"aoe"
+				]
+			},
+			Modifiers: [{
+				identifier: "anti_air",
+				anti_air1: 1b,
+				color: -3147361,
+				level: 1
+			},
+			{
+				identifier: "ethereal_miner",
+				color: -3147361,
+				level: 1
+			},
+			{
+				identifier: "soul_harvest",
+				color: -6706948,
+				level: 1
+			},
+			{
+				identifier: "soul_sap",
+				color: -6706948,
+				level: 1
+			},
+			{
+				identifier: "hellish",
+				color: -4698289,
+				level: 1
+			}],
+			StatsOriginal: {
+				FreeModifiers: 3,
+				MiningSpeed: 3.9f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 3.2f,
+				Durability: 998
+			},
+			Traits: [
+				"anti_air1",
+				"ethereal_miner",
+				"soul_harvest",
+				"soul_sap",
+				"hellish"
+			]
+		}
+	},
+	x: 13.0d,
+	y: -3.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"a9bff92b"
+	],
+	tasks: [{
+		uid: "f284bf35",
+		type: "item",
+		items: [{
+			item: "aoa3:ghastly_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	},
+	{
+		uid: "9ac57f35",
+		type: "item",
+		items: [{
+			item: "aoa3:ghoulish_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "39c8a57e",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	},
+	{
+		uid: "7443fc2f",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

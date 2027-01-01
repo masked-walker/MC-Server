@@ -1,0 +1,69 @@
+{
+	title: "观察者",
+	icon: "aoa3:ornate_visualent_statue",
+	x: 2.0d,
+	y: -4.0d,
+	shape: "octagon",
+	text: [
+		"五个眼睛，五个特殊的眼睛——月球宝珠太过空洞的部分由末影之眼来代替吧！"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8647916d",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_visualent_statue"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "5fbd9d17",
+		type: "item",
+		items: [{
+			id: "aoa3:lunar_assault_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "49d1d366",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "72d5d1ba",
+		type: "item",
+		items: [{
+			item: "minecraft:ender_eye"
+		}],
+		count: 5L,
+		consume_items: true
+	},
+	{
+		uid: "614c006d",
+		type: "item",
+		items: [{
+			item: "aoa3:orbulon"
+		}],
+		count: 5L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "d1c30b41",
+		type: "item",
+		item: "aoa3:ornate_visualent_statue"
+	}]
+}

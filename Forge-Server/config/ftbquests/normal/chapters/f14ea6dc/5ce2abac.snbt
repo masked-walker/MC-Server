@@ -1,0 +1,33 @@
+{
+	title: "大大大，小小小",
+	x: 2.0d,
+	y: 12.5d,
+	shape: "rsquare",
+	description: "获得大骨头或者小骨头，用于调整狗狗的尺寸",
+	text: [
+		"你是喜欢充满安全感的大狗狗，还是喜欢治愈感十足的小狗狗呢？",
+		"很高兴你可以随意更改狗狗的尺寸。",
+		"如果你喜欢，你甚至可以让它时大时小。"
+	],
+	dependencies: [
+		"3ed1ff5b"
+	],
+	hide: true,
+	or_tasks: true,
+	tasks: [{
+		uid: "cbbf4c92",
+		type: "item",
+		items: [{
+			item: "doggytalents:tiny_bone"
+		},
+		{
+			item: "doggytalents:big_bone"
+		}]
+	}],
+	rewards: [{
+		uid: "d1b9835e",
+		type: "item",
+		item: "doggytalents:training_treat",
+		count: 6
+	}]
+}

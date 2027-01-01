@@ -1,0 +1,48 @@
+{
+	title: "血夜降临",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "aoa3:anemia"
+			}
+		}
+	},
+	x: -10.0d,
+	y: -5.0d,
+	shape: "octagon",
+	dependencies: [
+		"d313244c"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "da944818",
+		type: "kill",
+		entity: "aoa3:anemia",
+		value: 1L
+	},
+	{
+		uid: "d3429d61",
+		type: "kill",
+		entity: "aoa3:linger",
+		value: 1L
+	},
+	{
+		uid: "533d44a0",
+		type: "kill",
+		entity: "aoa3:bloodmist",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "a8723687",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 6
+	},
+	{
+		uid: "d836e3e4",
+		type: "xp",
+		xp: 64
+	}]
+}

@@ -1,0 +1,37 @@
+{
+	title: "水之暴风",
+	icon: "aoa3:pink_coral",
+	x: -6.0d,
+	y: -1.0d,
+	shape: "hexagon",
+	description: "汹涌，壮阔，奇妙的水生物种向你问好。",
+	text: [
+		""
+	],
+	dependencies: [
+		"ec254e51",
+		"487e0557"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5f0d0ce3",
+		type: "dimension",
+		dim: 814
+	}],
+	rewards: [{
+		uid: "b772fa36",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"一片藏匿于海洋的维度，水是这里永恒的语言。\\n\\n来自深海的奇珍异种在这里生存，漫长的水生环境使得它们产生了奇妙的进化。\\n\\n生于水，热爱水，它们的身体结构也与深海互利共生。\\n\\n游弋的飞龙，庞大的龙蜥，是这片海洋的领主。\"}",
+					"{\"text\":\"\\n旅者，去征服大海，平息海浪，力挽狂澜。\"}"
+				],
+				author: "Unknown",
+				title: "水之暴风"
+			}
+		}
+	}]
+}

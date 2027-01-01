@@ -1,0 +1,24 @@
+{
+  "name": "levelup:spelunker",
+  "bonus": "levelup:mining_bonus",
+  "localized_name": "探洞者",
+  "description": "鱼骨挖矿可太弟弟了",
+  "skills": [
+    {
+      "name": "levelup:furnacebonus",
+      "level": 3
+    },
+    {
+      "name": "levelup:furnacespeed",
+      "level": 1
+    },
+    {
+      "name": "levelup:fallprotect",
+      "level": 3
+    },
+    {
+      "name": "levelup:stonecutting",
+      "level": 1
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+	title: "老工匠 · 花园",
+	icon: "aoa3:rosid_root",
+	x: 8.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自花园的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "bb2672bc",
+		type: "item",
+		items: [{
+			id: "aoa3:miasma",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:flower_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:carrot_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:long_shot",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:ka500",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:chilli_chugger",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:gas_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "9206975e",
+		type: "item",
+		items: [{
+			item: "aoa3:rosidian_helmet"
+		},
+		{
+			item: "aoa3:rosidian_chestplate"
+		},
+		{
+			item: "aoa3:rosidian_legs"
+		},
+		{
+			item: "aoa3:rosidian_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c4ba9cbb",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

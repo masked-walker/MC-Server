@@ -1,0 +1,68 @@
+{
+	title: "老工匠 · 月球",
+	icon: "aoa3:orbulon",
+	x: 11.0d,
+	y: 4.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自月球的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "bd7ca625",
+		type: "item",
+		items: [{
+			id: "aoa3:pulsator",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:orbocron",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:luna_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:lunar_archergun",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "00a3e73c",
+		type: "item",
+		items: [{
+			item: "aoa3:spaceking_helmet"
+		},
+		{
+			item: "aoa3:spaceking_chestplate"
+		},
+		{
+			item: "aoa3:spaceking_legs"
+		},
+		{
+			item: "aoa3:spaceking_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2df9a0b7",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

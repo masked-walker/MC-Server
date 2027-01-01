@@ -1,0 +1,29 @@
+{
+	title: "天堂守卫",
+	x: 1.5d,
+	y: 2.5d,
+	description: "找到监管者祭坛",
+	text: [
+		"天堂存在着四色的守卫，以抵御叨扰天界安宁的入侵者。",
+		"监管者祭坛的东南西北面通以红石信号脉冲，便用天界轰炸者之心唤醒四大监管者。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"f44e0cab"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a0515d49",
+		type: "observation",
+		icon: "aoa3:guardian_altar",
+		match_type: "block_id",
+		match: "aoa3:guardian_altar",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "e0c099e2",
+		type: "item",
+		item: "minecraft:lever",
+		count: 4
+	}]
+}

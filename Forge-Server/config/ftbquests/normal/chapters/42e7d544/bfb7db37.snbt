@@ -1,0 +1,27 @@
+{
+	title: "岩石之心",
+	x: 1.5d,
+	y: 7.5d,
+	description: "获得致密岩石",
+	text: [
+		"这些岩石生物在漫长的演化过程中，维持生命活动的器官逐渐致密。",
+		"若你有幸能拾起一块，去感受它的沉甸，致密，感受若隐若现的跳动，你也会被这来自地下洞穴的奇妙的生命力深深吸引。"
+	],
+	dependencies: [
+		"d6c2b2f2"
+	],
+	hide: true,
+	tasks: [{
+		uid: "21914a51",
+		type: "item",
+		items: [{
+			item: "aoa3:dense_rock"
+		}]
+	}],
+	rewards: [{
+		uid: "0adf761e",
+		type: "item",
+		item: "aoa3:dense_rock",
+		count: 4
+	}]
+}

@@ -1,0 +1,86 @@
+{
+	title: "接入网络",
+	x: -5.0d,
+	y: 12.5d,
+	description: "获得存储连接线缆",
+	text: [
+		"网络的存储空间来源于外部的容器，你需要使用存储连接线缆链接一个箱子或者其他存储容器，这个容器的储存空间就会被征用为网络的存储空间。",
+		"末影箱子（不是末影箱）也是可以作为储存空间。好好利用会让你的冒险省下不少力气。"
+	],
+	dependencies: [
+		"eb9ec8b6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "720bfdad",
+		type: "item",
+		items: [{
+			item: "storagenetwork:storage_kabel"
+		}]
+	}],
+	rewards: [{
+		uid: "8b20b713",
+		type: "item",
+		item: "minecraft:log",
+		count: 64
+	},
+	{
+		uid: "a26c3d5b",
+		type: "item",
+		item: "minecraft:stone",
+		count: 64
+	},
+	{
+		uid: "4cf407ff",
+		type: "item",
+		item: "minecraft:stone 1 1",
+		count: 64
+	},
+	{
+		uid: "601654c6",
+		type: "item",
+		item: "minecraft:stone 1 3",
+		count: 64
+	},
+	{
+		uid: "56eb8f08",
+		type: "item",
+		item: "minecraft:stone 1 5",
+		count: 64
+	},
+	{
+		uid: "cf293fcb",
+		type: "item",
+		item: "minecraft:dirt",
+		count: 64
+	},
+	{
+		uid: "acd3eeb7",
+		type: "item",
+		item: "minecraft:cobblestone",
+		count: 64
+	},
+	{
+		uid: "e0c813fe",
+		type: "item",
+		item: "minecraft:sand",
+		count: 64
+	},
+	{
+		uid: "1cfddc5a",
+		type: "item",
+		item: "minecraft:sapling",
+		count: 64
+	},
+	{
+		uid: "5dd7adcc",
+		type: "item",
+		item: "minecraft:stick",
+		count: 64
+	},
+	{
+		uid: "e12fa7dd",
+		type: "xp",
+		xp: 45
+	}]
+}

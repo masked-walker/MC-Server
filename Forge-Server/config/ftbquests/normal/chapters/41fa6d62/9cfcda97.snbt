@@ -1,0 +1,28 @@
+{
+	title: "行行好，给点儿吧",
+	x: -3.5d,
+	y: 0.0d,
+	description: "获取石碗",
+	text: [
+		"这种石头做成的大碗可不是用来要饭的。",
+		"这种防燃的材质大有用处，用来盛一些高能量的东西在合适不过了。"
+	],
+	dependencies: [
+		"384eb404"
+	],
+	tasks: [{
+		uid: "eea43411",
+		type: "item",
+		items: [{
+			item: "aoa3:stone_bowl"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "63edfce2",
+		type: "item",
+		item: "aoa3:ancient_rock",
+		count: 5
+	}]
+}

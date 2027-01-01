@@ -1,0 +1,45 @@
+{
+	title: "技能大师！",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "aoa3:foraging_master"
+			}
+		}
+	},
+	x: 0.0d,
+	y: 1.5d,
+	description: "驾驭你的能力",
+	text: [
+		"你能在各个维度找到名叫“XX大师”这样的NPC。",
+		"至于他们出没在哪些维度……我就不多说明了，因为现在的你用不到，等你用得到的时候你自然已经见过他们。",
+		"你可以与大师交易对应技能的100级套装——你必须达到这个技能的100级才能穿着这些盔甲。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e",
+		"5c640ada"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6b57559e",
+		type: "checkmark",
+		title: "点击即可完成"
+	}],
+	rewards: [{
+		uid: "8ab3fbff",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

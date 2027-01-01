@@ -1,0 +1,82 @@
+{
+	title: "怪物猎人 Inf.",
+	icon: "minecraft:diamond_sword",
+	x: -1.0d,
+	y: 9.0d,
+	shape: "octagon",
+	text: [
+		""
+	],
+	can_repeat: true,
+	dependencies: [
+		"71a2051a"
+	],
+	tasks: [{
+		uid: "d4c8038f",
+		type: "item",
+		items: [{
+			item: "minecraft:rotten_flesh"
+		}],
+		count: 64L
+	},
+	{
+		uid: "413254aa",
+		type: "item",
+		items: [{
+			item: "minecraft:bone"
+		}],
+		count: 64L
+	},
+	{
+		uid: "96cd194a",
+		type: "item",
+		items: [{
+			item: "minecraft:gunpowder"
+		}],
+		count: 16L
+	},
+	{
+		uid: "6ab82fa4",
+		type: "item",
+		items: [{
+			item: "minecraft:spider_eye"
+		}],
+		count: 16L
+	},
+	{
+		uid: "3bd6c096",
+		type: "item",
+		title: "Any slimeball",
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "slimeball"
+				}
+			}
+		}],
+		count: 64L
+	},
+	{
+		uid: "5da1b13a",
+		type: "item",
+		title: "Any boneWithered",
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "boneWithered"
+				}
+			}
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "2bcff71f",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

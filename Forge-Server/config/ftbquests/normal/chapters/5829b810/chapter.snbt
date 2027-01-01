@@ -1,0 +1,7 @@
+{
+	title: "炉火纯青",
+	icon: "aoa3:large_skill_crystal",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

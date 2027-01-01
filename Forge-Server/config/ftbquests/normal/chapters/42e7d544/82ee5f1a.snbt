@@ -1,0 +1,28 @@
+{
+	title: "蜂巢一角",
+	x: -2.5d,
+	y: 1.5d,
+	description: "获得蜂巢卵",
+	text: [
+		"这种在爵士各处收集到的蜂巢块，如果被变异蝙蝠撞到了，它便会转变为孕育着生命的卵。",
+		"蜂巢块的力量并不足以将蜂王从祭坛中激发出来……但我确定蜂巢卵内蕴含足够的力量。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"2e4b9ea1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b933d997",
+		type: "item",
+		items: [{
+			item: "aoa3:hive_egg"
+		}]
+	}],
+	rewards: [{
+		uid: "a63831c2",
+		type: "item",
+		item: "aoa3:hive_egg",
+		count: 2
+	}]
+}

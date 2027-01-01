@@ -1,0 +1,20 @@
+{
+	x: 15.5d,
+	y: 5.0d,
+	dependencies: [
+		"9b4a9f6c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a9f58270",
+		type: "kill",
+		entity: "aoa3:crusilisk",
+		value: 3L
+	}],
+	rewards: [{
+		uid: "750cf31a",
+		type: "item",
+		item: "aoa3:small_skill_crystal",
+		count: 3
+	}]
+}

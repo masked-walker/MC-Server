@@ -1,0 +1,72 @@
+{
+	title: "炼金术士 Inf.",
+	icon: "minecraft:dragon_breath",
+	x: 8.0d,
+	y: -2.0d,
+	shape: "octagon",
+	can_repeat: true,
+	dependencies: [
+		"311b1422"
+	],
+	tasks: [{
+		uid: "3414d94b",
+		type: "item",
+		items: [{
+			id: "minecraft:lingering_potion",
+			tag: {
+				Potion: "potioncore:long_purity"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d34d94a8",
+		type: "item",
+		items: [{
+			id: "minecraft:lingering_potion",
+			tag: {
+				Potion: "potioncore:strong_magic_shield"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b740e662",
+		type: "item",
+		items: [{
+			id: "minecraft:lingering_potion",
+			tag: {
+				Potion: "potioncore:strong_reach"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "bc721a42",
+		type: "item",
+		items: [{
+			id: "minecraft:lingering_potion",
+			tag: {
+				Potion: "potioncore:long_antidote"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3ffcf114",
+		type: "item",
+		title: "炼金术士 Inf.",
+		icon: "scalinghealth:difficultychanger",
+		item: "scalinghealth:difficultychanger",
+		count: 4
+	},
+	{
+		uid: "4abebdb8",
+		type: "xp_levels",
+		xp_levels: 3
+	}]
+}

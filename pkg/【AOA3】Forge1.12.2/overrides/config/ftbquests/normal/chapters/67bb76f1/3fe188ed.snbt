@@ -1,0 +1,19 @@
+{
+	title: "狩猎等级Lv.78 Lv.79",
+	icon: "aoa3:amethyst_sword",
+	x: 13.0d,
+	y: 7.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"8a6d80d1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3b1e9221",
+		type: "kill",
+		entity: "aoa3:refluct",
+		value: 1L
+	}]
+}

@@ -1,0 +1,48 @@
+{
+	title: "地下的发现",
+	x: -1.0d,
+	y: -2.0d,
+	description: "发现一种奇妙的矿物",
+	text: [
+		"褐铁、紫晶、翡翠、蓝宝石……嗯这些我还认得，除此之外还有些闻所未闻的矿石。",
+		"如果你有幸挖矿挖到过，善加利用吧，都是些好东西。",
+		"又有什么矿不是好东西呢？"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3ce58838",
+		type: "item",
+		title: "奇特的矿物",
+		items: [{
+			item: "aoa3:runium_ore"
+		},
+		{
+			item: "aoa3:limonite_ore"
+		},
+		{
+			item: "aoa3:jade"
+		},
+		{
+			item: "aoa3:rosite_ore"
+		},
+		{
+			item: "aoa3:amethyst"
+		},
+		{
+			item: "aoa3:sapphire"
+		}]
+	}],
+	rewards: [{
+		uid: "9ba39576",
+		type: "item",
+		item: "aoa3:limonite_pickaxe"
+	},
+	{
+		uid: "286d2146",
+		type: "xp",
+		xp: 30
+	}]
+}

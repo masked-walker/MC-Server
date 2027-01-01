@@ -1,0 +1,7 @@
+{
+	title: "另一个收藏者的编年史",
+	icon: "minecraft:writable_book",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

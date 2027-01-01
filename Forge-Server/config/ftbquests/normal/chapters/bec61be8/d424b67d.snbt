@@ -1,0 +1,26 @@
+{
+	title: "疾闪",
+	x: 8.0d,
+	y: 4.0d,
+	description: "击败闪现者",
+	text: [
+		"不朽之地的强者之一。",
+		"不要妄想躲过他——即使你会遍体鳞伤，但躲避只会让你输得更惨。"
+	],
+	dependencies: [
+		"51c90a09"
+	],
+	hide: true,
+	tasks: [{
+		uid: "edfeba19",
+		type: "kill",
+		icon: "aoa3:ornate_flash_statue",
+		entity: "aoa3:flash",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "1126a33a",
+		type: "xp",
+		xp: 40
+	}]
+}

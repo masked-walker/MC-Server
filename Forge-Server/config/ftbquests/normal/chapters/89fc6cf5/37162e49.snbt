@@ -1,0 +1,50 @@
+{
+	title: "老工匠 · 赫尔维蒂",
+	icon: "aoa3:yellow_spores",
+	x: 11.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自赫尔维蒂的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "bff999e1",
+		type: "item",
+		items: [{
+			id: "aoa3:decimator",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0d88b4bb",
+		type: "item",
+		items: [{
+			item: "aoa3:weaken_helmet"
+		},
+		{
+			item: "aoa3:weaken_chestplate"
+		},
+		{
+			item: "aoa3:weaken_legs"
+		},
+		{
+			item: "aoa3:weaken_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ee643af7",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

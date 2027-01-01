@@ -1,0 +1,96 @@
+{
+	title: "陀螺仪",
+	icon: "aoa3:ornate_gyro_statue",
+	x: 2.0d,
+	y: -8.0d,
+	shape: "octagon",
+	text: [
+		"陀螺仪总会使用各种各样的玩具——从他身上抢到这些玩具再重新组装，就能完美复刻它的玩具飞机。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "62a10c4a",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_gyro_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "98759f2e",
+		type: "item",
+		items: [{
+			id: "aoa3:gimmick",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "8c9b6c7b",
+		type: "item",
+		items: [{
+			id: "aoa3:clown_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "c722c96b",
+		type: "item",
+		items: [{
+			id: "aoa3:cyclone",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "6427c163",
+		type: "item",
+		items: [{
+			item: "aoa3:joker_staff"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "497c5b9f",
+		type: "item",
+		items: [{
+			item: "aoa3:hardened_confetti_ball"
+		}],
+		count: 4L,
+		consume_items: true
+	},
+	{
+		uid: "cca96d2f",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "f094a377",
+		type: "item",
+		item: "aoa3:ornate_gyro_statue"
+	}]
+}

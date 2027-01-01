@@ -1,0 +1,14 @@
+{
+	x: 3.0d,
+	y: 0.5d,
+	dependencies: [
+		"d54121e3"
+	],
+	tasks: [{
+		uid: "debc2988",
+		type: "item",
+		items: [{
+			item: "aoa3:waggy_slab"
+		}]
+	}]
+}

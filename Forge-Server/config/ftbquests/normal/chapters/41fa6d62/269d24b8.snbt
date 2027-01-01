@@ -1,0 +1,31 @@
+{
+	title: "敲门砖",
+	x: 0.0d,
+	y: -4.0d,
+	description: "从旧书中滑落出来的奇怪玩意儿。",
+	text: [
+		"这破书大概是这个旅行家的日记之类的吧，我猜，神神叨叨的。里面还夹着个不知道什么东西，我一翻开就掉出来了。",
+		"看起来似乎是什么钥匙之类的，挺神奇，应该是什么重要的东西。上面说可以跟神沟通之类的，这我就不试了。",
+		"这石头别怕丢，如果这东西不在你身上，再翻书还会给你掉出来一个。",
+		"§7§o别问我为什么知道。§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"38773ba1"
+	],
+	hide: true,
+	tasks: [{
+		uid: "01f9fc2b",
+		type: "item",
+		items: [{
+			item: "aoa3:blank_realmstone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "47fc9a5d",
+		type: "item",
+		item: "minecraft:ender_eye"
+	}]
+}

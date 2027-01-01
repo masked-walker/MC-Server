@@ -1,0 +1,42 @@
+{
+	title: "怪物猎人 III",
+	icon: "minecraft:iron_sword",
+	x: -1.0d,
+	y: 5.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"b242043d"
+	],
+	tasks: [{
+		uid: "49af9e35",
+		type: "item",
+		title: "Any slimeball",
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "slimeball"
+				}
+			}
+		}],
+		count: 64L
+	},
+	{
+		uid: "be76b149",
+		type: "item",
+		items: [{
+			item: "minecraft:ender_pearl"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "de42fcb0",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 10
+	}]
+}

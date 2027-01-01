@@ -1,0 +1,30 @@
+{
+	title: "它。。它头呢？",
+	x: -4.0d,
+	y: -5.0d,
+	description: "僵尸的脆弱之处",
+	text: [
+		"僵尸、骷髅和僵尸猪人由于长久的腐烂，身体结构已犹如风中残烛。",
+		"你的攻击可能会使它们的手臂和头部掉落。",
+		"断手的僵尸伤害会降低，断头的僵尸会不那么聪明。",
+		"所以，请不要害怕。",
+		"§7§o真叫人摸不到头脑"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"ffb59b43"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "3d9e66cd",
+		type: "checkmark",
+		title: "点击以完成",
+		icon: "minecraft:skull 1 2"
+	}],
+	rewards: [{
+		uid: "010a820b",
+		type: "item",
+		title: "希望你能喜欢",
+		item: "minecraft:skull 1 2"
+	}]
+}

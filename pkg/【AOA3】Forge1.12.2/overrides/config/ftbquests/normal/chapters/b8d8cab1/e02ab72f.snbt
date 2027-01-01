@@ -1,0 +1,26 @@
+{
+	title: "酸软糖",
+	x: -5.0d,
+	y: -2.0d,
+	description: "获得酸软糖",
+	text: [
+		"每一颗糖果都有一颗糖心，但对于糖果世界的所有糖果，糖心都是酸的。"
+	],
+	dependencies: [
+		"ec254e51"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f177e61f",
+		type: "item",
+		items: [{
+			item: "aoa3:sour_gummy"
+		}]
+	}],
+	rewards: [{
+		uid: "d7c32278",
+		type: "item",
+		item: "aoa3:sour_gummy",
+		count: 4
+	}]
+}

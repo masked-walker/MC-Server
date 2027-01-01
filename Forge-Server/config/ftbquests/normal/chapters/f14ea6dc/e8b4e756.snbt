@@ -1,0 +1,28 @@
+{
+	title: "改头换面",
+	x: -11.0d,
+	y: 4.5d,
+	description: "获得重铸台",
+	text: [
+		"你可能注意到那些特殊的饰品的名字前面会有一个修饰的字眼。不同的修饰词会为你带来不同的增益。",
+		"如果你不喜欢这个饰品给你带来的这些增益，你可以用重铸台给他们换一个修饰词。",
+		"总会遇到你需要的。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "30ff5a7d",
+		type: "item",
+		items: [{
+			item: "bountifulbaubles:reforger"
+		}]
+	}],
+	rewards: [{
+		uid: "0321583d",
+		type: "xp",
+		xp: 100
+	}]
+}

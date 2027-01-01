@@ -1,0 +1,104 @@
+{
+	title: "老工匠 · 符境",
+	icon: "aoa3:runic_energy",
+	x: 15.0d,
+	y: 4.0d,
+	shape: "diamond",
+	description: "利用聚合台制作来自符境的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "b4262ee1",
+		type: "item",
+		items: [{
+			id: "aoa3:purity_rifle",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:energy_cannon",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:mind_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:illusion_revolver",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:atomizer",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:spectral_archergun",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "61795a74",
+		type: "item",
+		items: [{
+			item: "aoa3:elecanyte_helmet"
+		},
+		{
+			item: "aoa3:elecanyte_chestplate"
+		},
+		{
+			item: "aoa3:elecanyte_legs"
+		},
+		{
+			item: "aoa3:elecanyte_boots"
+		},
+		{
+			item: "aoa3:purity_helmet"
+		},
+		{
+			item: "aoa3:purity_chestplate"
+		},
+		{
+			item: "aoa3:purity_legs"
+		},
+		{
+			item: "aoa3:purity_boots"
+		},
+		{
+			item: "aoa3:speed_helmet"
+		},
+		{
+			item: "aoa3:speed_chestplate"
+		},
+		{
+			item: "aoa3:speed_legs"
+		},
+		{
+			item: "aoa3:speed_boots"
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b9f1c2d5",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 3
+	}]
+}

@@ -1,0 +1,38 @@
+{
+	title: "打印机",
+	x: -13.0d,
+	y: 10.5d,
+	description: "获得传送之书复制器",
+	text: [
+		"将一个有书页的传送之书放入，再放入一本空白的传送之书和对应数量的传送书页，不一会儿一本全新的复刻本就出来了。",
+		"哇哦，这个世界怎么会有如此方便的东西。"
+	],
+	dependencies: [
+		"13da8d41"
+	],
+	hide: true,
+	tasks: [{
+		uid: "f9480383",
+		type: "item",
+		items: [{
+			item: "warpbook:bookcloner"
+		}]
+	}],
+	rewards: [{
+		uid: "49a3e532",
+		type: "item",
+		item: "minecraft:paper",
+		count: 32
+	},
+	{
+		uid: "1850d764",
+		type: "item",
+		item: "warpbook:warpcluster",
+		count: 2
+	},
+	{
+		uid: "eefdf739",
+		type: "xp",
+		xp: 100
+	}]
+}

@@ -1,0 +1,55 @@
+{
+	title: "月圆之夜",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "aoa3:dark_beast"
+			}
+		}
+	},
+	x: -7.0d,
+	y: -8.0d,
+	shape: "octagon",
+	dependencies: [
+		"d313244c"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "0ba1c6e4",
+		type: "kill",
+		entity: "aoa3:night_watcher",
+		value: 1L
+	},
+	{
+		uid: "ae04e99f",
+		type: "kill",
+		entity: "aoa3:dark_beast",
+		value: 1L
+	},
+	{
+		uid: "2e3b1b6d",
+		type: "kill",
+		entity: "aoa3:irkling",
+		value: 1L
+	},
+	{
+		uid: "ed71ade6",
+		type: "kill",
+		entity: "aoa3:skellox",
+		value: 1L
+	},
+	{
+		uid: "d669a46e",
+		type: "kill",
+		entity: "aoa3:scrubby",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "dd5e4466",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 15
+	}]
+}

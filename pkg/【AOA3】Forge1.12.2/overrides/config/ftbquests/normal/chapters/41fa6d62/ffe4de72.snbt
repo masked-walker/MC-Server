@@ -1,0 +1,30 @@
+{
+	title: "我会收获什么呢",
+	x: 3.0d,
+	y: 0.5d,
+	description: "获得一种特殊的种子。",
+	text: [
+		"有些怪物会掉落一些没见过的种子，既然是种子那就种下去吧。"
+	],
+	dependencies: [
+		"ac6118b8"
+	],
+	hide: true,
+	tasks: [{
+		uid: "2b40ff9c",
+		type: "item",
+		title: "奇怪的种子",
+		items: [{
+			item: "aoa3:tea_seeds"
+		},
+		{
+			item: "aoa3:holly_top_seeds"
+		}]
+	}],
+	rewards: [{
+		uid: "4bd85f3c",
+		type: "item",
+		item: "minecraft:dye 1 15",
+		count: 24
+	}]
+}

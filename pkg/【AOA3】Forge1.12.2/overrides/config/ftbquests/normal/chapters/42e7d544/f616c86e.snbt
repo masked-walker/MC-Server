@@ -1,0 +1,27 @@
+{
+	title: "蓄火的粉尘",
+	x: 7.5d,
+	y: -3.0d,
+	description: "获得易燃尘",
+	text: [
+		"埃瑞本不满于原始地狱的“祥和”，在地狱催生了诸多奇特的生物。",
+		"这些生物总是携带这些一碰就着的小撮粉末——大概是为了更好地点燃敌人。"
+	],
+	dependencies: [
+		"63185448"
+	],
+	hide: true,
+	tasks: [{
+		uid: "9c685edb",
+		type: "item",
+		items: [{
+			item: "aoa3:flammable_dust"
+		}]
+	}],
+	rewards: [{
+		uid: "72052450",
+		type: "item",
+		item: "aoa3:flammable_dust",
+		count: 4
+	}]
+}

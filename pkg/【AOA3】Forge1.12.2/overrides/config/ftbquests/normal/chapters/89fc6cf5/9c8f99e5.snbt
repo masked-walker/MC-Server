@@ -1,0 +1,93 @@
+{
+	title: "地脉的遗馈 X",
+	icon: {
+		id: "tconstruct:pickaxe",
+		tag: {
+			TinkerData: {
+				Materials: [
+					"lyon",
+					"mystite",
+					"cobalt"
+				],
+				Modifiers: []
+			},
+			Stats: {
+				FreeModifiers: 3,
+				MiningSpeed: 3.65f,
+				AttackSpeedMultiplier: 1.1f,
+				HarvestLevel: 6,
+				Attack: 4.3f,
+				Durability: 1168
+			},
+			Special: {
+				Categories: [
+					"tool",
+					"harvest",
+					"aoe"
+				]
+			},
+			Modifiers: [{
+				identifier: "magnetic",
+				color: -5734144,
+				level: 1,
+				magnetic1: 1b
+			},
+			{
+				identifier: "toxic",
+				color: -9699394,
+				level: 1
+			},
+			{
+				identifier: "lightweight",
+				color: -14122284,
+				level: 1
+			}],
+			StatsOriginal: {
+				FreeModifiers: 3,
+				MiningSpeed: 3.65f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 4.3f,
+				Durability: 1168
+			},
+			Traits: [
+				"magnetic1",
+				"toxic",
+				"lightweight"
+			]
+		}
+	},
+	x: 10.0d,
+	y: -2.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"180b6894"
+	],
+	tasks: [{
+		uid: "bedeb23d",
+		type: "item",
+		items: [{
+			item: "aoa3:mystite_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	},
+	{
+		uid: "ab5992a1",
+		type: "item",
+		items: [{
+			item: "aoa3:lyon_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "a008283e",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	}]
+}

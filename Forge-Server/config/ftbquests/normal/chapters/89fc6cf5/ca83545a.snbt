@@ -1,0 +1,70 @@
+{
+	title: "炼金术士 I",
+	icon: "minecraft:blaze_powder",
+	x: 2.0d,
+	y: 0.0d,
+	shape: "diamond",
+	tasks: [{
+		uid: "c2a0671a",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_strength"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b46b33b1",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_water_breathing"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ae16b5d1",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_fire_resistance"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "af7513fd",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "minecraft:long_swiftness"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "23409510",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 2
+	},
+	{
+		uid: "511aa092",
+		type: "item",
+		item: "minecraft:brewing_stand"
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	title: "黑暗末路",
+	x: 6.0d,
+	y: 6.0d,
+	description: "获得黑暗粉末",
+	text: [
+		"不见天日的异位，映入眼帘的黑暗。",
+		"漫漫夜路，即将走到终点。暗夜猎手，去击破黑暗，粉碎他们的幻想。"
+	],
+	dependencies: [
+		"f04600b0"
+	],
+	hide: true,
+	tasks: [{
+		uid: "406942f8",
+		type: "item",
+		items: [{
+			item: "aoa3:darkly_powder"
+		}]
+	}],
+	rewards: [{
+		uid: "b9e46b21",
+		type: "item",
+		item: "aoa3:darkly_powder",
+		count: 4
+	}]
+}

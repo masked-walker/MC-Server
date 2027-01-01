@@ -1,0 +1,24 @@
+{
+	title: "永恒之梦",
+	icon: "aoa3:scream_shield",
+	x: 2.5d,
+	y: 4.5d,
+	shape: "octagon",
+	text: [
+		""
+	],
+	dependencies: [
+		"fb76696e",
+		"59346d07",
+		"d9d8349e",
+		"fda87547"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "3590e847",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 12
+	}]
+}

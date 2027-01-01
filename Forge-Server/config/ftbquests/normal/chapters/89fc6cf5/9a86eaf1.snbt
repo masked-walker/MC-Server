@@ -1,0 +1,101 @@
+{
+	title: "地脉的遗馈 VI",
+	icon: {
+		id: "tconstruct:pickaxe",
+		tag: {
+			TinkerData: {
+				Materials: [
+					"varsium",
+					"baronyte",
+					"blazium"
+				],
+				Modifiers: []
+			},
+			Stats: {
+				FreeModifiers: 3,
+				MiningSpeed: 5.3f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 4,
+				Attack: 3.75f,
+				Durability: 1270
+			},
+			Special: {
+				Categories: [
+					"tool",
+					"harvest",
+					"aoe"
+				]
+			},
+			Modifiers: [{
+				identifier: "evil_pressure",
+				color: -3765713,
+				level: 1
+			},
+			{
+				identifier: "baron",
+				color: -3276800,
+				level: 1
+			},
+			{
+				identifier: "flaming_fury",
+				color: -41728,
+				level: 1
+			}],
+			StatsOriginal: {
+				FreeModifiers: 3,
+				MiningSpeed: 5.3f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 4,
+				Attack: 3.75f,
+				Durability: 1270
+			},
+			Traits: [
+				"evil_pressure",
+				"baron",
+				"flaming_fury"
+			]
+		}
+	},
+	x: 6.0d,
+	y: -2.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"98b4b5ab"
+	],
+	tasks: [{
+		uid: "3daab315",
+		type: "item",
+		items: [{
+			item: "aoa3:baronyte_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	},
+	{
+		uid: "59cd320c",
+		type: "item",
+		items: [{
+			item: "aoa3:varsium_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	},
+	{
+		uid: "1f97eac5",
+		type: "item",
+		items: [{
+			item: "aoa3:blazium_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "1d835013",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	}]
+}

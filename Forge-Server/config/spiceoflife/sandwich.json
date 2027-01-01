@@ -1,0 +1,11 @@
+{
+	"food": {
+		"items": [
+			"culinaryconstruct:sandwich"
+		]
+	},
+	"name": "\u4e09\u660e\u6cbb",
+	"blacklist": false,
+	"formula": "MAX(0.75, (MAX(0, (1 - count/24))^MIN(6, food_hunger_value))*(MIN(1.5 ,40/(20+cur_hunger))))",
+	"color": "gold"
+}

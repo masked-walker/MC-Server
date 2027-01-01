@@ -1,0 +1,30 @@
+{
+	title: "芳香四溢",
+	x: 0.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "小花是最朴实的褒奖",
+	text: [
+		"在你探索的漫漫长途中，总要有人对你的努力进行鼓励。",
+		"",
+		"前路不易，希望你能勇往直前，旅者。",
+		"",
+		"用于兑换一些常用资源和部分较难获得或者不可获得的资源。"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "4da73fd3",
+		type: "item",
+		items: [{
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}]
+	}]
+}

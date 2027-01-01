@@ -1,0 +1,28 @@
+{
+	title: "不屈之灵",
+	x: -8.0d,
+	y: 0.0d,
+	description: "获得库比兽召唤板",
+	text: [
+		"暴风的生物拥有不屈的灵魂，在他们的生命消散之后，依旧可能将残存的力量封入一块小小的石板。",
+		"这种石板与一般制作的召唤石板结构相同，不同的是其中封存着暴风的力量。",
+		"尽管如此，它依旧要求旅者足够强大才能唤醒其中封存的力量。"
+	],
+	dependencies: [
+		"b1b9bb7c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "e73a27b7",
+		type: "item",
+		items: [{
+			item: "aoa3:corby_slab"
+		}]
+	}],
+	rewards: [{
+		uid: "c841a699",
+		type: "item",
+		item: "aoa3:borean_tokens",
+		count: 32
+	}]
+}

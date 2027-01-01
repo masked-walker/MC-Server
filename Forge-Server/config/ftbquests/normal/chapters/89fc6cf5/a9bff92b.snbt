@@ -1,0 +1,94 @@
+{
+	title: "地脉的遗馈 XII",
+	icon: {
+		id: "tconstruct:pickaxe",
+		tag: {
+			TinkerData: {
+				Materials: [
+					"elecanium",
+					"lunar",
+					"mystite"
+				],
+				Modifiers: []
+			},
+			Stats: {
+				FreeModifiers: 3,
+				MiningSpeed: 3.8f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 2.0f,
+				Durability: 1080
+			},
+			Special: {
+				Categories: [
+					"tool",
+					"harvest",
+					"aoe"
+				]
+			},
+			Modifiers: [{
+				runic1: 1b,
+				identifier: "runic",
+				color: -16713223,
+				level: 1
+			},
+			{
+				counterweight2: 1b,
+				identifier: "counterweight",
+				color: -29505,
+				level: 2
+			},
+			{
+				identifier: "laced",
+				color: -9699394,
+				level: 1
+			}],
+			StatsOriginal: {
+				FreeModifiers: 3,
+				MiningSpeed: 3.8f,
+				AttackSpeedMultiplier: 1.0f,
+				HarvestLevel: 6,
+				Attack: 2.0f,
+				Durability: 1080
+			},
+			Traits: [
+				"runic1",
+				"counterweight2",
+				"laced"
+			]
+		}
+	},
+	x: 12.0d,
+	y: -2.0d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"ee81fdb0"
+	],
+	tasks: [{
+		uid: "fff7359e",
+		type: "item",
+		items: [{
+			item: "aoa3:elecanium_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	},
+	{
+		uid: "8b1627eb",
+		type: "item",
+		items: [{
+			item: "aoa3:lunar_ingot"
+		}],
+		count: 24L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "66b490f6",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	}]
+}

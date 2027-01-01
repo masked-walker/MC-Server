@@ -1,0 +1,50 @@
+{
+	title: "神之祝福",
+	x: -2.0d,
+	y: 6.0d,
+	shape: "rsquare",
+	description: "获得圣剑",
+	text: [
+		"你可能会注意到，你在白天进行的一些操作会为你积攒神明的祝福——",
+		"杀戮会获得埃瑞本的祝福。",
+		"收集光的能量会获得卢克森的祝福。",
+		"进行耕种会获得塞里安的祝福。",
+		"进行采集会获得普洛顿的祝福。",
+		"取悦四神，你会在夜幕降临时得到他们给予的力量，这些力量会在黎明消散。",
+		"当然，你可以尝试在同一天内获得所有神的祝福，这就是这个任务。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"9f2be91e"
+	],
+	tasks: [{
+		uid: "8aa6b111",
+		type: "item",
+		items: [{
+			item: "aoa3:holy_sword"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c06a0615",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 3
+	},
+	{
+		uid: "630588aa",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

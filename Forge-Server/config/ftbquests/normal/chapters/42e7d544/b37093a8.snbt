@@ -1,0 +1,28 @@
+{
+	title: "疯狂",
+	x: -1.5d,
+	y: -6.0d,
+	description: "发现蠕变祭坛",
+	text: [
+		"巨大的高塔顶端，昔日的爆破声仿佛还在耳边回响。",
+		"远古的祭坛像在等待着什么，随时都可能迸发力量。"
+	],
+	dependencies: [
+		"ec876d31"
+	],
+	hide: true,
+	tasks: [{
+		uid: "cfd077e5",
+		type: "observation",
+		icon: "aoa3:creep_altar",
+		match_type: "block_id",
+		match: "aoa3:creep_altar",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "df42a5d7",
+		type: "item",
+		item: "minecraft:brick_block",
+		count: 32
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: -7.0d,
+	y: 1.5d,
+	text: [
+		"符文块结合红石与绿宝石的力量，制作出这种特殊的增强器。",
+		"绿宝石的魔力能显著降低工具的损耗速度。"
+	],
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5e1e3e9c",
+		type: "item",
+		items: [{
+			item: "aoa3:durability_enhancer"
+		}]
+	}],
+	rewards: [{
+		uid: "9cad68d2",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 64
+	}]
+}

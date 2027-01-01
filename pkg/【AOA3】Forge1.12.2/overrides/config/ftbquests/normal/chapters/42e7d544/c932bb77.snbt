@@ -1,0 +1,29 @@
+{
+	title: "黄金之心",
+	x: -8.5d,
+	y: 5.0d,
+	description: "发现矿化祭坛",
+	text: [
+		"矿化祭坛吮吸这来自矿物的精华，并重新赋予矿物新的形态。",
+		"超金，荧银，爵士，烈焰。都能让矿化祭坛饱餐一顿。",
+		"纯宝石似乎也能与其共鸣。不妨带来一试。"
+	],
+	dependencies: [
+		"ae943c9c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0b0b6a9f",
+		type: "observation",
+		icon: "aoa3:mineralization_station",
+		match_type: "block_id",
+		match: "aoa3:mineralization_station",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "905d0403",
+		type: "item",
+		item: "aoa3:baron_tokens",
+		count: 32
+	}]
+}

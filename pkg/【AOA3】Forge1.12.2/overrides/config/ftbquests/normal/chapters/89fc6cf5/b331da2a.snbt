@@ -1,0 +1,49 @@
+{
+	title: "老工匠 · 糖果",
+	icon: "aoa3:sour_gummy",
+	x: 24.0d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "利用聚合台制作来自糖果的装备与武器",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	tasks: [{
+		uid: "46524d05",
+		type: "item",
+		items: [{
+			id: "aoa3:sweet_tooth",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:mint_magnum",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:froster",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:ginger_blaster",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:wrecker",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: false,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

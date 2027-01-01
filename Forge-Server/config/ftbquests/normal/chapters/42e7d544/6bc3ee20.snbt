@@ -1,0 +1,29 @@
+{
+	title: "远古的回响",
+	x: -2.0d,
+	y: -2.5d,
+	description: "获得骨质号角",
+	text: [
+		"将那些化石和那些生物的獠牙，制成一个号角。",
+		"长吸一口气，吹动号角，远古的意志便会伴随着大地的颤抖复苏。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b11df08c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3c5cb9f6",
+		type: "item",
+		items: [{
+			item: "aoa3:bone_horn"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "30b9331f",
+		type: "item",
+		item: "aoa3:bone_horn"
+	}]
+}

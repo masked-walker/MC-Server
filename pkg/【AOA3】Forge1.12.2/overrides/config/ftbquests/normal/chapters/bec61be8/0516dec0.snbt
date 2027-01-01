@@ -1,0 +1,28 @@
+{
+	title: "埃瑞本的守护者",
+	x: -3.0d,
+	y: 2.5d,
+	description: "击败半影",
+	text: [
+		"哦，我真的不想提他——想要接受他的挑战，你必须精通狩猎。",
+		"在此地猎杀那些嗜血的野兽以获取埃瑞本的肯定——达到某一程度后，埃瑞本自然会接受你的挑战。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"b8bdc470"
+	],
+	hide: true,
+	tasks: [{
+		uid: "329d41f3",
+		type: "kill",
+		icon: "aoa3:ornate_penumbra_statue",
+		entity: "aoa3:penumbra",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "32831d89",
+		type: "item",
+		item: "aoa3:lunaver_coin",
+		count: 2
+	}]
+}

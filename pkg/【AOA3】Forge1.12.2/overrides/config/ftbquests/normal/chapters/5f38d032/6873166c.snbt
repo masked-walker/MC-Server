@@ -1,0 +1,16 @@
+{
+	x: -4.5d,
+	y: 1.5d,
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "11799dca",
+		type: "item",
+		items: [{
+			item: "aoa3:spikeback_slab"
+		}]
+	}]
+}

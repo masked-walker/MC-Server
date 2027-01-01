@@ -1,0 +1,28 @@
+{
+	title: "蜂王的传承",
+	x: -4.5d,
+	y: 2.5d,
+	description: "获得蜂巢块",
+	text: [
+		"曾肆虐于此的蜂群如今已不见天日，但并非代表着自此销声匿迹。",
+		"在此活跃的或大或小的生物，身上都隐藏着蜂王的一点小痕迹。",
+		"蜂群是不会灭绝的。终有一日，它们会卷土重来。"
+	],
+	dependencies: [
+		"ae943c9c"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8213e47d",
+		type: "item",
+		items: [{
+			item: "aoa3:hive_chunk"
+		}]
+	}],
+	rewards: [{
+		uid: "e42e302e",
+		type: "item",
+		item: "aoa3:hive_chunk",
+		count: 4
+	}]
+}

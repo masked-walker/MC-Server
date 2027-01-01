@@ -1,0 +1,78 @@
+{
+	title: "巨人沉眠",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "aoa3:sand_giant"
+			}
+		}
+	},
+	x: -3.0d,
+	y: -2.0d,
+	shape: "octagon",
+	dependencies: [
+		"e51e5bd3"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "e2289c34",
+		type: "kill",
+		entity: "aoa3:wood_giant",
+		value: 1L
+	},
+	{
+		uid: "1c025349",
+		type: "kill",
+		entity: "aoa3:stone_giant",
+		value: 1L
+	},
+	{
+		uid: "9bab0e9c",
+		type: "kill",
+		entity: "aoa3:sand_giant",
+		value: 1L
+	},
+	{
+		uid: "205382b2",
+		type: "kill",
+		entity: "aoa3:leafy_giant",
+		value: 1L
+	},
+	{
+		uid: "4f059c82",
+		type: "kill",
+		entity: "aoa3:ice_giant",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "4b024504",
+		type: "item",
+		item: "minecraft:log",
+		count: 64
+	},
+	{
+		uid: "86b0daab",
+		type: "item",
+		item: "minecraft:stone",
+		count: 64
+	},
+	{
+		uid: "4e1d9cf5",
+		type: "item",
+		item: "minecraft:sand",
+		count: 64
+	},
+	{
+		uid: "4a023d06",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 64
+	},
+	{
+		uid: "3e7a7354",
+		type: "xp",
+		xp: 256
+	}]
+}

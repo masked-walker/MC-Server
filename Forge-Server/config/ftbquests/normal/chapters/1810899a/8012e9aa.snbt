@@ -1,0 +1,67 @@
+{
+	title: "剑圣",
+	icon: "aoa3:ornate_silverfoot_statue",
+	x: -6.0d,
+	y: -6.0d,
+	shape: "octagon",
+	text: [
+		"剑圣的手中永远拿着两把巨大的战斧——为什么教授要设计这个？"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0b785e4b",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_silverfoot_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "ffe3a522",
+		type: "item",
+		items: [{
+			item: "aoa3:lyonic_greatblade"
+		}],
+		count: 2L,
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "a155d579",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "9a66ba37",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 8"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "1544e2eb",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 11"
+		}],
+		count: 2L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "d87f69cb",
+		type: "item",
+		item: "aoa3:ornate_silverfoot_statue"
+	}]
+}

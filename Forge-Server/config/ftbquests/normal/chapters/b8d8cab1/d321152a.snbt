@@ -1,0 +1,27 @@
+{
+	title: "这很神秘",
+	x: 2.0d,
+	y: -8.0d,
+	description: "获得神秘矿石",
+	text: [
+		"秘境蕴藏着很多不为人知的秘密。它的过往，它的来历，都变得模糊不清。",
+		"Eeo们的神秘力量沉淀于大地，凝结成矿，浅绿的的矿石似乎诉说着一段过往。"
+	],
+	dependencies: [
+		"435cd90a"
+	],
+	hide: true,
+	tasks: [{
+		uid: "8ef37f15",
+		type: "item",
+		items: [{
+			item: "aoa3:mystite_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "3ea5a278",
+		type: "item",
+		item: "aoa3:mystite_ore",
+		count: 8
+	}]
+}

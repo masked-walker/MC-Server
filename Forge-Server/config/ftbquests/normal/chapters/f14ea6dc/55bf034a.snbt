@@ -1,0 +1,51 @@
+{
+	title: "靓仔",
+	x: -12.0d,
+	y: 5.5d,
+	shape: "rsquare",
+	description: "获得墨镜",
+	text: [
+		"Oh, you can really dance~"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b77123c8",
+		type: "item",
+		items: [{
+			item: "bountifulbaubles:trinketmagiclenses"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ecf2429f",
+		type: "item",
+		title: "太阳镜没有太阳怎么行",
+		item: "minecraft:double_plant",
+		count: 16
+	},
+	{
+		uid: "b107b289",
+		type: "xp",
+		xp: 100
+	},
+	{
+		uid: "7a1bec59",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

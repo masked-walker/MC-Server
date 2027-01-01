@@ -1,0 +1,22 @@
+{
+	title: "可爱  死了",
+	icon: "aoa3:garden_grass",
+	x: 3.0d,
+	y: 11.0d,
+	shape: "octagon",
+	text: [
+		""
+	],
+	dependencies: [
+		"1e33d6ba",
+		"42b137b2"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "e996f5da",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 18
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	title: "重组",
+	x: 0.0d,
+	y: -3.0d,
+	description: "获得超级符文",
+	text: [
+		"打破了超级符文之后，卢克森又建立了另一座符文圣殿，让符文守护者守护着斩首祭坛。",
+		"旅者，倘若你冲破符文守护者的阻碍，你定能发现藏在圣殿高处的斩首祭坛——去尝试挑战它吧。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"d435e885"
+	],
+	hide: true,
+	tasks: [{
+		uid: "9503505a",
+		type: "item",
+		items: [{
+			item: "aoa3:mega_rune_stone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "540b7b68",
+		type: "item",
+		item: "aoa3:rune_box",
+		count: 32
+	}]
+}

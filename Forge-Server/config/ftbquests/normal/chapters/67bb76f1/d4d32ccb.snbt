@@ -1,0 +1,28 @@
+{
+	title: "寂月无人",
+	icon: "aoa3:lunalip",
+	x: 13.0d,
+	y: 11.0d,
+	shape: "octagon",
+	dependencies: [
+		"d1e15702",
+		"0d94e2a7",
+		"efaa30e6",
+		"b5e01ca4",
+		"db20e04c",
+		"7d14e0fa"
+	],
+	hide: true,
+	size: 1.5d,
+	rewards: [{
+		uid: "b143046f",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 6
+	},
+	{
+		uid: "35228377",
+		type: "xp",
+		xp: 698
+	}]
+}

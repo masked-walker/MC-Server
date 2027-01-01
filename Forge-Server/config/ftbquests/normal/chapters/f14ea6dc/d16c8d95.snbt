@@ -1,0 +1,42 @@
+{
+	title: "快捷传送",
+	x: -11.0d,
+	y: 12.5d,
+	description: "获得镜面传送石",
+	text: [
+		"镜面传送石使用绑定的传送药水进行绑定。绑定过后，当你踩在传送石之上后，会自动传送到你绑定过的位置。",
+		"踩上即传送，一切是那样猝不及防。",
+		"§7§m§o你可以以此为你的朋友制作一个陷阱§r"
+	],
+	dependencies: [
+		"13da8d41"
+	],
+	hide: true,
+	tasks: [{
+		uid: "5e0670fa",
+		type: "item",
+		items: [{
+			item: "warpbook:teleporter"
+		}]
+	}],
+	rewards: [{
+		uid: "4df8e983",
+		type: "item",
+		item: "warpbook:unboundwarppotion"
+	},
+	{
+		uid: "c412ccaf",
+		type: "item",
+		item: "warpbook:unboundwarppotion"
+	},
+	{
+		uid: "603232e3",
+		type: "item",
+		item: "warpbook:unboundwarppotion"
+	},
+	{
+		uid: "37e07c0e",
+		type: "xp",
+		xp: 100
+	}]
+}

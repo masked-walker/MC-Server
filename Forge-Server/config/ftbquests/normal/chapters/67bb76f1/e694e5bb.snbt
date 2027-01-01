@@ -1,0 +1,17 @@
+{
+	title: "狩猎等级Lv.12",
+	icon: "minecraft:stone_sword",
+	x: -1.0d,
+	y: -4.5d,
+	shape: "gear",
+	dependencies: [
+		"e51e5bd3"
+	],
+	hide: true,
+	tasks: [{
+		uid: "b07166c1",
+		type: "kill",
+		entity: "aoa3:amphibiyte",
+		value: 1L
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	title: "动能之铭刻",
+	x: -6.0d,
+	y: 2.5d,
+	description: "找到动能符文祭台，并注视其符文宝珠",
+	text: [
+		"花园的一切都吸收了塞里安的力量，就连植物也能动起来。",
+		"这股化静为动的力量同时影响着花园空气中的魔力流动，化静为动的能量被蚀刻到了符文宝珠之中。",
+		"放置符文祭坛于此，动能符文宝珠将为符文铭刻以动能。"
+	],
+	dependencies: [
+		"487e0557"
+	],
+	hide: true,
+	tasks: [{
+		uid: "c8ec9e87",
+		type: "observation",
+		icon: "aoa3:rune_post_kinetic",
+		match_type: "block_id",
+		match: "aoa3:rune_post_kinetic",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "17bc2755",
+		type: "item",
+		item: "aoa3:charged_runium_chunk",
+		count: 4
+	}]
+}

@@ -1,0 +1,35 @@
+{
+	title: "腐肉的妙用",
+	icon: "minecraft:rotten_flesh",
+	x: 2.0d,
+	y: 6.5d,
+	description: "获得皮革",
+	text: [
+		"这个世界未亡之人的一块血肉，经历炙热烘烤，兴许能变成一些实用之物。",
+		"",
+		"当然你大可以通过其他方式获取皮革，我就是告诉你一声。"
+	],
+	dependencies: [
+		"ecff49a2"
+	],
+	hide: true,
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "1f189117",
+		type: "item",
+		items: [{
+			item: "minecraft:leather"
+		}]
+	}],
+	rewards: [{
+		uid: "6ba835c5",
+		type: "item",
+		item: "minecraft:leather",
+		count: 5
+	},
+	{
+		uid: "bf11f039",
+		type: "xp",
+		xp: 45
+	}]
+}

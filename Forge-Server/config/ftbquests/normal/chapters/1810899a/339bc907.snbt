@@ -1,0 +1,60 @@
+{
+	title: "森林守护者",
+	icon: "aoa3:ornate_graw_statue",
+	x: -2.0d,
+	y: -10.0d,
+	shape: "octagon",
+	text: [
+		"真是一只巨大的怪物——啊，我指的是“怪物”。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "a97284f4",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_graw_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "14e9b41d",
+		type: "item",
+		items: [{
+			id: "aoa3:monster",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "c55218eb",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "cbf85b20",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 14"
+		}],
+		count: 4L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "e0301667",
+		type: "item",
+		item: "aoa3:ornate_graw_statue"
+	}]
+}

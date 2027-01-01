@@ -1,0 +1,218 @@
+{
+	title: "征服者 一阶",
+	x: 0.0d,
+	y: 0.0d,
+	shape: "gear",
+	description: "至少获得每个维度的一个BOSS掉落的装备",
+	text: [
+		"恭喜你，旅者。你的虚无之旅已经完成了第一个阶段。",
+		"冒险远未结束，更多的景色和险境在等待着你。"
+	],
+	dependencies: [
+		"2f97a256",
+		"6bc3ee20",
+		"82ee5f1a",
+		"50e3c945",
+		"435dcef6",
+		"0c1ca5d2",
+		"ea3779a9",
+		"078a7fc4",
+		"18678248"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "5a429cdc",
+		type: "item",
+		title: "征服 赫尔维蒂",
+		items: [{
+			item: "aoa3:skydriver_bow"
+		},
+		{
+			id: "aoa3:monster",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "bcca366c",
+		type: "item",
+		title: "征服 传说",
+		items: [{
+			item: "aoa3:skeletal_sword"
+		},
+		{
+			id: "aoa3:skeletal_archergun",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:predatious_boots"
+		},
+		{
+			item: "aoa3:predatious_legs"
+		},
+		{
+			item: "aoa3:predatious_chestplate"
+		},
+		{
+			item: "aoa3:predatious_helmet"
+		},
+		{
+			item: "aoa3:primal_sword"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0bb71fc2",
+		type: "item",
+		title: "征服 下界",
+		items: [{
+			item: "aoa3:nethengeic_sword"
+		},
+		{
+			id: "aoa3:nethengeic_slugger",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			id: "aoa3:withers_wrath",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:explosive_bow"
+		},
+		{
+			item: "aoa3:explosive_boots"
+		},
+		{
+			item: "aoa3:explosive_legs"
+		},
+		{
+			item: "aoa3:explosive_chestplate"
+		},
+		{
+			item: "aoa3:explosive_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "bba09360",
+		type: "item",
+		title: "征服 深层",
+		items: [{
+			item: "aoa3:subterranean_greatblade"
+		},
+		{
+			id: "aoa3:boulder_bomber",
+			tag: {
+				HideFlags: 2b
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "bfa157f9",
+		type: "item",
+		title: "征服 爵士",
+		items: [{
+			id: "aoa3:baron_ssr",
+			tag: {
+				HideFlags: 2b
+			}
+		},
+		{
+			item: "aoa3:baron_greatblade"
+		},
+		{
+			item: "aoa3:warlock_staff"
+		},
+		{
+			item: "aoa3:baron_boots"
+		},
+		{
+			item: "aoa3:baron_legs"
+		},
+		{
+			item: "aoa3:baron_chestplate"
+		},
+		{
+			item: "aoa3:baron_helmet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "4058cc3a",
+		type: "item",
+		title: "征服 蠕变",
+		items: [{
+			item: "aoa3:creepified_sword"
+		},
+		{
+			item: "aoa3:concussion_staff"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8aadd293",
+		type: "item",
+		item: "aoa3:gold_coin",
+		count: 6
+	},
+	{
+		uid: "9a3ea358",
+		type: "item",
+		item: "aoa3:silver_coin",
+		count: 6
+	},
+	{
+		uid: "1ee1a910",
+		type: "item",
+		item: "aoa3:copper_coin",
+		count: 6
+	},
+	{
+		uid: "8943ddd4",
+		type: "item",
+		item: "aoa3:magic_repair_dust",
+		count: 6
+	},
+	{
+		uid: "dec85206",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 6
+	},
+	{
+		uid: "d1a6d37e",
+		type: "xp",
+		xp: 100
+	},
+	{
+		uid: "e1d1fa47",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

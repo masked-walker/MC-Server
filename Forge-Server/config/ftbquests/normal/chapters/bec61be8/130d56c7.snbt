@@ -1,0 +1,67 @@
+{
+	title: "征服 不朽的意志",
+	x: 8.0d,
+	y: 0.0d,
+	shape: "gear",
+	description: "讨伐不朽四人组，获取他们的战利品",
+	text: [
+		""
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"418c98dc",
+		"51c90a09",
+		"d424b67d",
+		"14024f27"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "d67266b7",
+		type: "item",
+		title: "不朽战利品",
+		items: [{
+			item: "aoa3:archaic_helmet"
+		},
+		{
+			item: "aoa3:archaic_chestplate"
+		},
+		{
+			item: "aoa3:archaic_legs"
+		},
+		{
+			item: "aoa3:archaic_boots"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "625d47d2",
+		type: "item",
+		item: "aoa3:dungeon_tokens",
+		count: 12
+	},
+	{
+		uid: "52305faf",
+		type: "item",
+		item: "aoa3:treasure_box",
+		count: 4
+	},
+	{
+		uid: "db34d75c",
+		type: "item",
+		item: "aoa3:gem_bag",
+		count: 4
+	},
+	{
+		uid: "a590bdfa",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 4
+	},
+	{
+		uid: "28046137",
+		type: "xp",
+		xp: 100
+	}]
+}

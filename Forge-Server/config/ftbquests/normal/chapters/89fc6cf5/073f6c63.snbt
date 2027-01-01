@@ -1,0 +1,99 @@
+{
+	title: "炼金术士 III",
+	icon: "minecraft:speckled_melon",
+	x: 4.0d,
+	y: 0.0d,
+	shape: "diamond",
+	dependencies: [
+		"fe44f6b6"
+	],
+	tasks: [{
+		uid: "abbd96e2",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "toughasnails:long_cold_resistance_type"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "dbb2f4c2",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "toughasnails:long_heat_resistance_type"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "a4476529",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:strong_health_boost"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "125501e2",
+		type: "item",
+		items: [{
+			id: "minecraft:splash_potion",
+			tag: {
+				Potion: "potioncore:love"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "54e6df71",
+		type: "item",
+		items: [{
+			id: "minecraft:potion",
+			tag: {
+				Potion: "potioncore:long_recoil"
+			}
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cd90fea7",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 4
+	},
+	{
+		uid: "8b178fe6",
+		type: "item",
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 3s,
+					id: 21
+				}]
+			}
+		}
+	},
+	{
+		uid: "4168ccb1",
+		type: "item",
+		item: "minecraft:shears"
+	}]
+}

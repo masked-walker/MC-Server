@@ -1,0 +1,107 @@
+{
+	title: "获得升级？",
+	icon: "minecraft:stone_pickaxe",
+	x: 2.0d,
+	y: 2.0d,
+	shape: "rsquare",
+	description: "原版工具？我觉得不行",
+	text: [
+		"原版工具和护甲在这个世界显得格外笨拙",
+		"去尝试匠魂的装备和虚无世界的装备吧",
+		"§7§o原版的斧子可以用来给原木削皮§r"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"d04a2c75"
+	],
+	hide: true,
+	hide_text_until_complete: true,
+	tasks: [{
+		uid: "15d5f22e",
+		type: "item",
+		title: "原版工具",
+		icon: "minecraft:stone_pickaxe",
+		items: [{
+			item: "minecraft:stone_pickaxe"
+		},
+		{
+			item: "minecraft:stone_shovel"
+		},
+		{
+			item: "minecraft:stone_axe"
+		},
+		{
+			item: "minecraft:stone_hoe"
+		},
+		{
+			item: "minecraft:wooden_pickaxe"
+		},
+		{
+			item: "minecraft:wooden_shovel"
+		},
+		{
+			item: "minecraft:wooden_axe"
+		},
+		{
+			item: "minecraft:wooden_hoe"
+		},
+		{
+			item: "minecraft:iron_pickaxe"
+		},
+		{
+			item: "minecraft:iron_shovel"
+		},
+		{
+			item: "minecraft:iron_axe"
+		},
+		{
+			item: "minecraft:iron_hoe"
+		},
+		{
+			item: "minecraft:golden_pickaxe"
+		},
+		{
+			item: "minecraft:golden_shovel"
+		},
+		{
+			item: "minecraft:golden_axe"
+		},
+		{
+			item: "minecraft:golden_hoe"
+		},
+		{
+			item: "minecraft:diamond_pickaxe"
+		},
+		{
+			item: "minecraft:diamond_axe"
+		},
+		{
+			item: "minecraft:diamond_shovel"
+		},
+		{
+			item: "minecraft:diamond_hoe"
+		},
+		{
+			item: "minecraft:wooden_sword"
+		},
+		{
+			item: "minecraft:stone_sword"
+		},
+		{
+			item: "minecraft:iron_sword"
+		},
+		{
+			item: "minecraft:golden_sword"
+		},
+		{
+			item: "minecraft:diamond_sword"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "78de8b1d",
+		type: "item",
+		item: "minecraft:diamond_sword"
+	}]
+}

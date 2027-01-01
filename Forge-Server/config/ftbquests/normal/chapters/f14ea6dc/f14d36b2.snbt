@@ -1,0 +1,31 @@
+{
+	title: "化合反应（物理）",
+	x: 4.0d,
+	y: 3.5d,
+	description: "获得圆石",
+	text: [
+		"以一种全新的方式获得你的第一颗圆石，更科学了，不是吗"
+	],
+	dependencies: [
+		"b49d215e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "23b7443f",
+		type: "item",
+		items: [{
+			item: "minecraft:cobblestone"
+		}]
+	}],
+	rewards: [{
+		uid: "4da6efee",
+		type: "item",
+		item: "tinkersurvival:rock_stone",
+		count: 8
+	},
+	{
+		uid: "02237d17",
+		type: "xp",
+		xp: 10
+	}]
+}

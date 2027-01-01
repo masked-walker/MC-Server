@@ -1,0 +1,24 @@
+{
+	x: 5.0d,
+	y: 0.0d,
+	text: [
+		"冒险者至少要有70级的注魔等级，才能在聚合台上使用照耀的注魔石并获取少量注魔经验。",
+		"这个过程有可能会产出少量照耀的能量石。"
+	],
+	dependencies: [
+		"d2007c75"
+	],
+	tasks: [{
+		uid: "eaad3ac7",
+		type: "item",
+		items: [{
+			item: "aoa3:radiant_power_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "fbfe9ac1",
+		type: "item",
+		item: "aoa3:radiant_infusion_stone",
+		count: 15
+	}]
+}

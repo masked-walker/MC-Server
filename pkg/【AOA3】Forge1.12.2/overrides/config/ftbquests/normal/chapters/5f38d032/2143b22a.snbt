@@ -1,0 +1,20 @@
+{
+	x: -3.0d,
+	y: 8.0d,
+	text: [
+		"末影牛凝聚了末影箱的能力，对其右键即可打开冒险者的末影箱。",
+		"但它的战斗能力稍弱一些……"
+	],
+	dependencies: [
+		"72667f04"
+	],
+	hide: true,
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "763e5ea7",
+		type: "item",
+		items: [{
+			item: "aoa3:ender_carrier_slab"
+		}]
+	}]
+}

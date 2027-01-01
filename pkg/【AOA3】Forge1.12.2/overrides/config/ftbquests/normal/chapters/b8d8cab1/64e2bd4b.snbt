@@ -1,0 +1,41 @@
+{
+	title: "反重力",
+	icon: "aoa3:gravitator",
+	x: 6.5d,
+	y: 4.5d,
+	description: "带着重力仪跳入天堂的虚空",
+	text: [
+		"在天堂的越低处持续下落，在天堂与虚空的交汇处，你身上的空白纯宝石会倏忽间升变。",
+		"但你需要一种方式允许你自己缓缓地下落，为空白出宝石的转化提供充足的机会。",
+		"在玩具商人那兑换的重力仪也许能帮到你。"
+	],
+	dependencies: [
+		"436f5b8b",
+		"1cea3ed1"
+	],
+	hide: true,
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "cf3d4293",
+		type: "item",
+		items: [{
+			item: "aoa3:gravitator"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "469dc218",
+		type: "item",
+		items: [{
+			item: "aoa3:lunalus_realmstone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2f3513ca",
+		type: "xp",
+		xp: 100
+	}]
+}

@@ -1,0 +1,51 @@
+{
+	title: "更聪明的狗狗",
+	x: 3.0d,
+	y: 9.0d,
+	shape: "gear",
+	description: "获得训练口粮，去强化你的狗狗吧",
+	text: [
+		"驯服的狼，经过你的训练，变得更加强大且忠诚",
+		"训练为好狗狗以后，用木棍右击它便能进行技能升级，起名，更换材质，调整性格等操作。",
+		"请好好对待它。"
+	],
+	dependencies: [
+		"78189981"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "2bb7eec7",
+		type: "item",
+		items: [{
+			item: "doggytalents:training_treat"
+		}]
+	}],
+	rewards: [{
+		uid: "a7859438",
+		type: "item",
+		item: "minecraft:wheat",
+		count: 16
+	},
+	{
+		uid: "82af33f7",
+		type: "choice",
+		icon: "doggytalents:multicoloured_collar",
+		table: 0
+	},
+	{
+		uid: "201d9080",
+		type: "item",
+		item: {
+			id: "inspirations:flower",
+			tag: {
+				display: {
+					Lore: [
+						"别扔嘛。。"
+					],
+					Name: "小红花"
+				}
+			}
+		}
+	}]
+}

@@ -1,0 +1,37 @@
+{
+	title: "血之深渊",
+	icon: "aoa3:abyss_grass",
+	x: 5.0d,
+	y: -3.5d,
+	shape: "hexagon",
+	description: "猩红，阴暗，来自深渊的喑哑声四面而起。",
+	text: [
+		""
+	],
+	dependencies: [
+		"63185448"
+	],
+	hide: true,
+	size: 1.25d,
+	tasks: [{
+		uid: "f6220d30",
+		type: "dimension",
+		dim: 800
+	}],
+	rewards: [{
+		uid: "cbd6eff5",
+		type: "item",
+		auto: "enabled",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"这里是暗影之神埃瑞本的领土。\\n\\n血与影的华尔兹，虚与死的狐步舞。\\n\\n这里是生命的坟墓，这里是死亡的沃土。\\n\\n掌控着黑暗与血魔法的生物们四处游行，狩猎前来观望的旅者。\"}",
+					"{\"text\":\"暗影和虚幻的领主统治着血色深渊，在无尽的血与影之中欢迎你的到来。\"}"
+				],
+				author: "Unknown",
+				title: "血之深渊"
+			}
+		}
+	}]
+}

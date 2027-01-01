@@ -1,0 +1,44 @@
+{
+	title: "小小的温暖，小小的清凉",
+	x: -7.0d,
+	y: 10.5d,
+	description: "获得小冰块和岩浆碎片",
+	text: [
+		"破坏冰获得小冰块，破坏岩浆块获得岩浆碎片。",
+		"记得不要使用精准采集。"
+	],
+	hide_dependency_lines: true,
+	dependencies: [
+		"e60ea660"
+	],
+	hide: true,
+	tasks: [{
+		uid: "09847c8e",
+		type: "item",
+		items: [{
+			item: "toughasnails:ice_cube"
+		}]
+	},
+	{
+		uid: "2f76dd7c",
+		type: "item",
+		items: [{
+			item: "toughasnails:magma_shard"
+		}]
+	}],
+	rewards: [{
+		uid: "288ef852",
+		type: "item",
+		item: "minecraft:water_bucket"
+	},
+	{
+		uid: "3d53f251",
+		type: "item",
+		item: "minecraft:lava_bucket"
+	},
+	{
+		uid: "cc54fac6",
+		type: "xp",
+		xp: 40
+	}]
+}

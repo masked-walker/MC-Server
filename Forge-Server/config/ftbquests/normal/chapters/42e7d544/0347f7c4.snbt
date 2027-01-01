@@ -1,0 +1,29 @@
+{
+	title: "昔日圣殿",
+	x: -4.5d,
+	y: -4.5d,
+	description: "找到开宇神庙",
+	text: [
+		"昔日塞里安掌管着传说世界的生息万物，创造了这样的奇特圣殿。",
+		"而今圣殿早已废弃埋藏地下，而守护圣殿的开宇依旧存留其中。",
+		"除此之外，圣殿中还有诸多陷阱——塞里安不喜欢被人打扰。",
+		"旅者，拿好这面盾——你会用到它的。"
+	],
+	dependencies: [
+		"7d26857b"
+	],
+	hide: true,
+	tasks: [{
+		uid: "3ad33086",
+		type: "observation",
+		icon: "aoa3:kaiyu_temple_block_plain",
+		match_type: "block_id",
+		match: "aoa3:kaiyu_temple_block_plain",
+		timer: 0L
+	}],
+	rewards: [{
+		uid: "eba62ed4",
+		type: "item",
+		item: "minecraft:shield"
+	}]
+}

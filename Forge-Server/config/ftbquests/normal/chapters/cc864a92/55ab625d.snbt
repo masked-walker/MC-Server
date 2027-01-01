@@ -1,0 +1,40 @@
+{
+	title: "圣之使",
+	x: -2.5d,
+	y: -4.0d,
+	description: "与塞尔瑞弓箭手交谈",
+	text: [
+		"他也曾经是卢克森的手下，奉命守护者这片圣土。",
+		"如今，年迈的弓箭手已不再远行，等待一位年轻的勇者，继承先王的遗志。",
+		"旅者，也许你并没有能力担任这里新的王者，但塞尔瑞的圣殿欢迎每一位勇士的光临。"
+	],
+	dependencies: [
+		"b2ad2f8e"
+	],
+	hide: true,
+	tasks: [{
+		uid: "0f30dbcb",
+		type: "interaction",
+		title: "与塞尔瑞弓箭手交谈",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "aoa3:shyre_archer"
+				}
+			}
+		},
+		match_type: "entity_id",
+		match: "aoa3:shyre_archer"
+	}],
+	rewards: [{
+		uid: "dbfa3efe",
+		type: "item",
+		item: "aoa3:shyrestone_ingot"
+	},
+	{
+		uid: "a02bc14b",
+		type: "item",
+		item: "aoa3:shyregem"
+	}]
+}

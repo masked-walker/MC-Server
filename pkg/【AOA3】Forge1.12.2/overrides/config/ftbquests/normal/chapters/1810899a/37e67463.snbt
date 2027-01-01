@@ -1,0 +1,48 @@
+{
+	title: "远古战神之座",
+	icon: "aoa3:ornate_craexxeus_statue",
+	x: 4.0d,
+	y: -4.0d,
+	shape: "octagon",
+	text: [
+		"远古战神的坐骑——镶嵌着塞尔瑞石的华丽王座。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "6b1fe7eb",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_craexxeus_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "9349d316",
+		type: "item",
+		items: [{
+			item: "aoa3:shyrestone_ingot"
+		}],
+		count: 16L,
+		consume_items: true
+	},
+	{
+		uid: "f07e6ca7",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		count: 8L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "4e2d2eec",
+		type: "item",
+		item: "aoa3:ornate_craexxeus_statue"
+	}]
+}

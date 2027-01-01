@@ -1,0 +1,54 @@
+{
+	title: "月球入侵者的溃败",
+	icon: {
+		id: "minecraft:spawn_egg",
+		tag: {
+			EntityTag: {
+				id: "aoa3:modulo"
+			}
+		}
+	},
+	x: -9.0d,
+	y: -7.0d,
+	shape: "octagon",
+	dependencies: [
+		"d313244c"
+	],
+	hide: true,
+	size: 2.0d,
+	tasks: [{
+		uid: "e6abb827",
+		type: "kill",
+		entity: "aoa3:roloscope",
+		value: 1L
+	},
+	{
+		uid: "85f7bc7d",
+		type: "kill",
+		entity: "aoa3:modulo",
+		value: 1L
+	},
+	{
+		uid: "8c3da6b3",
+		type: "kill",
+		entity: "aoa3:terrestrial",
+		value: 1L
+	},
+	{
+		uid: "e0a24ce8",
+		type: "kill",
+		entity: "aoa3:walker",
+		value: 1L
+	},
+	{
+		uid: "649ad49a",
+		type: "kill",
+		entity: "aoa3:vertebron",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "31afa670",
+		type: "xp",
+		xp: 160
+	}]
+}

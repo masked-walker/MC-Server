@@ -1,0 +1,67 @@
+{
+	title: "女爵",
+	icon: "aoa3:ornate_baroness_statue",
+	x: 4.0d,
+	y: -12.0d,
+	shape: "octagon",
+	text: [
+		"好平……啊呸我在说什么。",
+		"这是女爵曾经使用过的法杖，再把她的斗篷染上一点红色，这样就很接近女爵的原貌了。"
+	],
+	can_repeat: true,
+	hide_dependency_lines: true,
+	dependencies: [
+		"c29a5cd6"
+	],
+	hide: true,
+	tasks: [{
+		uid: "33c342a9",
+		type: "item",
+		items: [{
+			item: "aoa3:gold_baroness_statue"
+		}],
+		count: 8L,
+		consume_items: true
+	},
+	{
+		uid: "c942a4af",
+		type: "item",
+		items: [{
+			item: "aoa3:warlock_staff"
+		}],
+		consume_items: true,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0d38af2e",
+		type: "item",
+		items: [{
+			item: "aoa3:whitewashing_solution"
+		}],
+		consume_items: true
+	},
+	{
+		uid: "4960e63d",
+		type: "item",
+		items: [{
+			item: "aoa3:warlock_gem"
+		}],
+		count: 2L,
+		consume_items: true
+	},
+	{
+		uid: "65a1dcba",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 1"
+		}],
+		count: 4L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "c99164c0",
+		type: "item",
+		item: "aoa3:ornate_baroness_statue"
+	}]
+}

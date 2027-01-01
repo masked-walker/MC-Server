@@ -1,0 +1,27 @@
+{
+	title: "粘稠的紫色凝胶",
+	x: 5.5d,
+	y: -3.5d,
+	description: "在鬼影祭坛上使用恐惧血液，获得浓缩恐惧血液",
+	text: [
+		"这些魂魄的力量可以助你进一步对收集来的蓝紫色血液进行提纯，获得更纯净的浓缩血液。",
+		"但这些血液的量并没有发生太大的变化——这些血液之中被掺杂了某种力量。。"
+	],
+	dependencies: [
+		"5c0e75fb"
+	],
+	hide: true,
+	tasks: [{
+		uid: "77091c4d",
+		type: "item",
+		items: [{
+			item: "aoa3:primed_ghoulasm"
+		}]
+	}],
+	rewards: [{
+		uid: "919ec441",
+		type: "item",
+		item: "aoa3:primed_ghoulasm",
+		count: 4
+	}]
+}

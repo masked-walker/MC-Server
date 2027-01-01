@@ -1,0 +1,81 @@
+{
+	title: "清道夫 Inf.",
+	icon: "futureminecraf:netheritesword",
+	x: 3.0d,
+	y: 9.0d,
+	shape: "octagon",
+	text: [
+		""
+	],
+	can_repeat: true,
+	dependencies: [
+		"fe1a8199"
+	],
+	tasks: [{
+		uid: "20094764",
+		type: "item",
+		items: [{
+			item: "aoa3:void_scales"
+		}],
+		count: 12L
+	},
+	{
+		uid: "d1b9c8b5",
+		type: "item",
+		items: [{
+			item: "aoa3:chitin"
+		}],
+		count: 12L
+	},
+	{
+		uid: "d615e66a",
+		type: "item",
+		items: [{
+			item: "aoa3:ivory"
+		}],
+		count: 32L
+	},
+	{
+		uid: "f314dbab",
+		type: "item",
+		items: [{
+			item: "aoa3:sharp_claw"
+		}],
+		count: 12L
+	},
+	{
+		uid: "704209e4",
+		type: "item",
+		items: [{
+			item: "aoa3:ice_crystal"
+		}],
+		count: 10L
+	},
+	{
+		uid: "b5b7ae3a",
+		type: "item",
+		items: [{
+			item: "aoa3:torn_cloth"
+		}],
+		count: 16L
+	},
+	{
+		uid: "86974783",
+		type: "item",
+		items: [{
+			item: "aoa3:sticky_slime"
+		}],
+		count: 12L
+	}],
+	rewards: [{
+		uid: "1caae3fa",
+		type: "item",
+		item: "scalinghealth:difficultychanger",
+		count: 12
+	},
+	{
+		uid: "540e43e6",
+		type: "xp",
+		xp: 100
+	}]
+}

@@ -1,0 +1,16 @@
+{
+	title: "带着曙光的金属",
+	x: 0.5d,
+	y: 5.5d,
+	description: "在如此阴暗的维度里，竟蕴藏了如此闪耀的金属。看来，黑暗才是光明之母。   ——Lost_Professor",
+	dependencies: [
+		"ebc894d7"
+	],
+	tasks: [{
+		uid: "fda938d1",
+		type: "item",
+		items: [{
+			item: "contenttweaker:sparklite_ingot"
+		}]
+	}]
+}
