@@ -17,6 +17,7 @@ import zipfile
 
 import packzip
 import workspace as ws
+import worldzip
 from workspace import Instance, child, component, require, write
 
 LOCK = threading.RLock()
@@ -248,8 +249,7 @@ def require_stopped(instance):
     require(not job or not job.active(), "该服务器正在运行，请先关服。")
 
 
-def start(instance, agreed):
-    config = settings(instance)
+def prepare_start(instance, config, agreed):
     require(config["runtime"] in config["entries"], "找不到服务端入口，请检查启动设置。")
     check_port(config["port"])
     major = config["java"]
@@ -258,7 +258,29 @@ def start(instance, agreed):
     if not config["eula"]:
         require(agreed is True, "需先阅读并接受 Minecraft EULA。")
         write(child(instance.path, "eula.txt"), b"eula=true\n")
-    JOBS[instance.key] = Job(instance, config, exe)
+    return exe
+
+
+def reset_world(instance, data):
+    require(data.get("confirmed") is True, "请先确认清档范围并确认已停服。")
+    plan = ws.world_plan(instance)
+    require(data.get("revision") == plan["revision"], "存档或配置已变化，请重新确认清档。")
+    config = settings(instance)
+    launch = data.get("launch") is True
+    if launch:
+        exe = prepare_start(instance, config, False)
+    else:
+        check_port(config["port"])
+    backup = ws.archive_world(instance, plan)
+    result = dict(backup=backup, launched=False)
+    if launch:
+        try:
+            JOBS[instance.key] = Job(instance, config, exe)
+            result["launched"] = True
+        except (OSError, ValueError) as exc:
+            # The archive already succeeded; don't invite a second reset on a launch error.
+            result["launchError"] = str(exc)
+    return result
 
 
 def status(key):
@@ -318,8 +340,25 @@ def dispatch(action, data, upload=None):
     require(not instance.pack, "客户端整合包不能作为服务端启动。")
     if action == "configure":
         configure(instance, data)
+    elif action == "preview-reset":
+        return dict(**ws.world_plan(instance), eula=settings(instance)["eula"])
+    elif action == "reset-world":
+        return reset_world(instance, data)
+    elif action in ("export-world", "preview-world", "import-world"):
+        require(upload is not None, "需要存档 ZIP。")
+        port = settings(instance)["port"]
+        check_port(port)
+        if action == "export-world":
+            return worldzip.export_world(instance, upload)
+        if action == "preview-world":
+            plan = ws.world_plan(instance, allow_missing=True)
+            with zipfile.ZipFile(upload) as archive:
+                return worldzip.inspect(archive, instance, plan)[1]
+        return worldzip.import_world(instance, upload, data, lambda: check_port(port))
     elif action == "start":
-        start(instance, data.get("agreed"))
+        config = settings(instance)
+        exe = prepare_start(instance, config, data.get("agreed"))
+        JOBS[key] = Job(instance, config, exe)
     else:
         raise ValueError("未知操作。")
     return status(key)

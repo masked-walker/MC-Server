@@ -4,11 +4,13 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import os
 from pathlib import Path
 import secrets
+import shutil
 import signal
 import sys
 import tempfile
 import threading
 import time
+from typing import BinaryIO, NamedTuple, Optional
 import urllib.parse
 import webbrowser
 import zipfile
@@ -24,6 +26,23 @@ TOKEN = secrets.token_urlsafe(32)
 WEB = Path(__file__).parent / "web"
 ASSETS = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"),
           "/style.css": ("style.css", "text/css"), "/scene.js": ("scene.js", "text/javascript")}
+
+
+class Preview(NamedTuple):
+    ticket: str
+    stream: BinaryIO
+    expires: float
+    action: str
+    key: Optional[str]
+    revision: Optional[str]
+
+
+class Download(NamedTuple):
+    url: str
+    stream: BinaryIO
+    expires: float
+    filename: str
+    size: int
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -44,7 +63,26 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(content)
 
     def do_GET(self):
-        if self.headers.get("Host") != f"{HOST}:{PORT}" or self.path not in ASSETS:
+        if self.headers.get("Host") != f"{HOST}:{PORT}":
+            return self.respond(404, {})
+        if self.path.startswith("/download/"):
+            with manager.LOCK:
+                item = self.server.download
+                if not item or item.url != self.path or time.monotonic() >= item.expires:
+                    return self.respond(404, {})
+                self.server.download = None
+            with item.stream as stream:
+                filename = urllib.parse.quote(item.filename, safe="")
+                self.send_response(200)
+                self.send_header("Content-Type", "application/zip")
+                self.send_header("Content-Disposition", f"attachment; filename=world.zip; filename*=UTF-8''{filename}")
+                self.send_header("Content-Length", str(item.size))
+                self.send_header("Cache-Control", "no-store")
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.end_headers()
+                shutil.copyfileobj(stream, self.wfile, 1024 * 1024)
+            return
+        if self.path not in ASSETS:
             return self.respond(404, {})
         name, mime = ASSETS[self.path]
         content = (WEB / name).read_bytes()
@@ -61,9 +99,11 @@ class Handler(BaseHTTPRequestHandler):
             length = int(self.headers.get("Content-Length", "-1"))
             binary = self.headers.get("Content-Type") == "application/octet-stream"
             self.connection.settimeout(120)
-            if action == "preview-zip":
-                require(binary and 0 < length <= MAX_ZIP, "请选择 4 GiB 以内的整合包 ZIP。")
-                result = self.server.preview(self.rfile, length)
+            if action in ("preview-zip", "preview-world"):
+                require(binary and 0 < length <= MAX_ZIP, "请选择 4 GiB 以内的 ZIP。")
+                details = json.loads(urllib.parse.unquote(self.headers.get("X-Details", "{}")))
+                require(isinstance(details, dict), "请求格式错误。")
+                result = self.server.preview(self.rfile, length, action, details)
                 return self.respond(200, result)
             require(0 < length <= (MAX_JAR if binary else 4 * MAX_TEXT), "文件为空或超出大小限制。")
             raw = self.rfile.read(length)
@@ -83,8 +123,10 @@ class Handler(BaseHTTPRequestHandler):
                     result = {}
                 else:
                     require(not self.server.closing, "面板正在退出。")
-                    if action in ("create-zip", "discard-zip"):
+                    if action in ("create-zip", "import-world", "discard-zip"):
                         result = self.server.finish_preview(action, data)
+                    elif action == "export-world":
+                        result = self.server.export(data)
                     else:
                         result = manager.dispatch(action, data, raw if binary else None)
         except zipfile.BadZipFile:
@@ -98,9 +140,23 @@ class Panel(ThreadingHTTPServer):
     allow_reuse_address = os.name != "nt"
     closing = False
     pending = None
+    download = None
     uploading = threading.Lock()
 
-    def preview(self, reader, length):
+    def export(self, data):
+        stream = tempfile.TemporaryFile()
+        try:
+            result = manager.dispatch("export-world", data, stream)
+            url = "/download/" + secrets.token_hex(24)
+            if self.download:
+                self.download.stream.close()
+            self.download = Download(url, stream, time.monotonic() + 900, **result)
+            return dict(result, url=url)
+        except Exception:
+            stream.close()
+            raise
+
+    def preview(self, reader, length, action, data):
         # Stream once to a temporary file, never buffer the whole pack in RAM.
         require(self.uploading.acquire(False), "另一个 ZIP 正在上传，请稍后再试。")
         try:
@@ -113,10 +169,11 @@ class Panel(ThreadingHTTPServer):
                     length -= len(chunk)
                 with manager.LOCK:
                     require(not self.closing, "面板正在退出。")
-                    result = manager.dispatch("preview-zip", {}, stream)
+                    result = manager.dispatch(action, data, stream)
                     self.clear_preview()
                     ticket = secrets.token_hex(16)
-                    self.pending = (ticket, stream, time.monotonic() + 900)
+                    self.pending = Preview(ticket, stream, time.monotonic() + 900, action,
+                                           data.get("key"), result.get("revision"))
                     return dict(result, ticket=ticket)
             except Exception:
                 stream.close()
@@ -125,25 +182,37 @@ class Panel(ThreadingHTTPServer):
             self.uploading.release()
 
     def finish_preview(self, action, data):
-        if self.pending and time.monotonic() >= self.pending[2]:
+        if self.pending and time.monotonic() >= self.pending.expires:
             self.clear_preview()
-        if not self.pending or data.get("ticket") != self.pending[0]:
+        if not self.pending or data.get("ticket") != self.pending.ticket:
             require(action == "discard-zip", "预览已过期或被替换，请重新选择 ZIP。")
             return {}
         result = {}
-        if action == "create-zip":
-            result = manager.dispatch(action, data, self.pending[1])
+        if action != "discard-zip":
+            if action == "import-world":
+                require(self.pending.action == "preview-world" and data.get("key") == self.pending.key,
+                        "存档预览与目标服务器不匹配。")
+                data["revision"] = self.pending.revision
+            else:
+                require(self.pending.action == "preview-zip", "请选择整合包 ZIP。")
+            result = manager.dispatch(action, data, self.pending.stream)
         self.clear_preview()
         return result
 
     def clear_preview(self):
         if self.pending:
-            self.pending[1].close()
+            self.pending.stream.close()
             self.pending = None
 
     def service_actions(self):
+        download = self.download
+        if download and time.monotonic() >= download.expires:
+            with manager.LOCK:
+                if self.download is download:
+                    self.download = None
+                    download.stream.close()
         pending = self.pending
-        if pending and time.monotonic() >= pending[2]:
+        if pending and time.monotonic() >= pending.expires:
             with manager.LOCK:
                 if self.pending is pending:
                     self.clear_preview()
@@ -152,6 +221,9 @@ class Panel(ThreadingHTTPServer):
         with manager.LOCK:
             self.closing = True
             self.clear_preview()
+            if self.download:
+                self.download.stream.close()
+                self.download = None
         super().server_close()
 
 

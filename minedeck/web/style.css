@@ -98,6 +98,13 @@ h1 { font-size:clamp(32px,2.75vw,48px); line-height:1.2; margin:10px 0 11px; let
 .sprite.block { background:#302945 }
 .sprite.head { background:#3b2b2b }
 .grid { grid-template-columns:minmax(0,1.9fr) minmax(310px,1fr) }
+.world-reset { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; padding:16px 20px; margin-top:var(--gap) }
+.world-reset>div:first-child { flex:1 1 260px; overflow-wrap:anywhere }
+.world-actions { flex-wrap:wrap }
+#worldPreview { white-space:pre-line; overflow-wrap:anywhere; background:#12161b; padding:12px 14px; border-radius:8px }
+.reset-btn,.reset-target { color:#ff9898; background:#fe83830a; border:1px solid #fe83834d }
+.reset-btn:hover:enabled { background:#fe838321; color:#ffb4b4 }
+.reset-target { padding:12px 14px; border-radius:8px; overflow-wrap:anywhere; font:14px/1.6 Consolas,Menlo,monospace }
 .panel-title { min-height:57px; padding:0 20px; border-bottom:1px solid var(--border); gap:10px }
 h3 { font-size:16px; font-weight:600 }
 .panel-title>.icon { color:#b9c5d0 }
@@ -222,6 +229,9 @@ dialog #toast { position:static; transform:none; margin-top:12px }
   dialog #toast { width:auto }
 }
 @media(max-width:490px){
+  .world-actions { gap:6px }
+  .world-actions button { padding:8px; font-size:13px }
+  .world-actions .icon { display:none }
   header { flex-wrap:wrap; height:auto; padding:6px 8px 0; gap:0 }
   nav { order:3; width:100%; height:40px; justify-content:space-between; gap:2px }
   nav button { font-size:12px; padding:0 }

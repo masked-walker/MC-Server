@@ -101,6 +101,76 @@ def backup(path):
     return dest.relative_to(ROOT).as_posix()
 
 
+def world_plan(instance, allow_missing=False):
+    """Derive the targets from the server, never from a submitted directory list."""
+    require(not instance.pack, "客户端整合包不支持管理服务器存档。")
+    props = child(instance.path, "server.properties")
+    raw = props.read_bytes() if props.is_file() else b""
+    text = raw.decode("utf-8-sig")
+    values = parse_properties(text)
+    name = values.get("level-name", "world").rstrip("\r")
+    require("level-name" in values or not re.search(r"(?m)^\s*level-name\b", text),
+            "无法识别 level-name，请检查 server.properties。")
+    # Java Properties.store escapes non-ASCII characters in older Minecraft versions.
+    name = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m[1], 16)), name)
+    component(name)
+    reserved = {"mods", "mods-disabled", "config", "defaultconfigs", "libraries", "versions",
+                "plugins", "logs", "backups", "crash-reports", "cache", *CODE_DIRS}
+    require(not name.startswith(".") and name.casefold() not in reserved,
+            "存档目录与受保护的服务器目录冲突。")
+    folders = [] if allow_missing and not child(instance.path, name).exists() else [name]
+    bukkit = child(instance.path, "bukkit.yml").is_file()
+    # Bukkit-style servers store these dimensions alongside the main world.
+    for suffix, dimension in (("_nether", "DIM-1"), ("_the_end", "DIM1")):
+        sibling = child(instance.path, name + suffix)
+        if sibling.exists():
+            require(folders and bukkit and child(sibling, dimension).is_dir(),
+                    f"无法确认 {sibling.name} 是否为独立维度，已取消操作。")
+            folders.append(sibling.name)
+
+    revision = hashlib.sha256(raw)
+    revision.update(repr((instance.key, name, bukkit)).encode())
+    for folder in folders:
+        path = child(instance.path, folder)
+        level = child(path, "level.dat")
+        require(path.is_dir() and level.is_file(), f"未找到 {folder}/level.dat，请确认该服已生成世界。")
+        for item in (path, level, child(path, "session.lock")):
+            if item.exists():
+                info = item.stat()
+                revision.update(repr((str(item), info.st_ino, info.st_mtime_ns, info.st_size)).encode())
+    return dict(name=name, bukkit=bukkit, folders=folders, revision=revision.hexdigest(),
+                fixedSeed=bool(values.get("level-seed", "").strip()))
+
+
+def archive_world(instance, plan, staged=None):
+    # Rename on the same volume: large saves need no second copy. Never recursively delete.
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S") + "-" + uuid.uuid4().hex[:6]
+    dest = child(ROOT, f".minedeck/world-backups/{stamp}/{instance.key}")
+    if plan["folders"]:
+        dest.mkdir(parents=True)
+    moved = []
+
+    def move(source, target):
+        require(not target.exists() and not linked(target), f"目录已存在，请检查：{target.name}")
+        source.rename(target)
+        moved.append((source, target))
+
+    try:
+        for folder in plan["folders"]:
+            move(child(instance.path, folder), dest / folder)
+        if staged:
+            for source in sorted(staged.iterdir()):
+                move(source, child(instance.path, source.name))
+    except (OSError, ValueError):
+        # Undo publication before moving the original folders back.
+        for source, target in reversed(moved):
+            if source.exists() or linked(source):
+                raise ValueError(f"存档目录已被重新创建，请停服并检查备份：{dest}")
+            target.rename(source)
+        raise
+    return dest.relative_to(ROOT).as_posix() if plan["folders"] else None
+
+
 def runtimes(folder):
     jars = [p.name for p in entries(folder) if p.is_file() and p.suffix.lower() == ".jar"
             and not re.search(r"-(installer|sources|javadoc|client)\b", p.name, re.I)]

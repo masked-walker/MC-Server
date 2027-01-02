@@ -22,7 +22,7 @@ FORGE_ARGS = re.compile(r"libraries/net/minecraftforge/forge/([\d.]+)-([\d.]+)/(
 NEO_ARGS = re.compile(r"libraries/net/neoforged/neoforge/([^/]+)/(?:win|unix)_args.txt")
 
 
-def index_zip(archive):
+def index_zip(archive, *, strip_wrappers=True):
     files = {}
     seen = set()
     total = 0
@@ -58,7 +58,7 @@ def index_zip(archive):
         files[name] = entry
     require(files, "ZIP 为空。")
     # Strip enclosing directories, but never strip a game directory itself.
-    while len({p.split("/")[0] for p in files}) == 1:
+    while strip_wrappers and len({p.split("/")[0] for p in files}) == 1:
         first = next(iter(files))
         if "/" not in first or first.split("/")[0] in (*PACK_DIRS, *CORE_DIRS, "overrides"):
             break

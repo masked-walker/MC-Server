@@ -16,6 +16,7 @@ const shapes = {
   java:'M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z M17 10h2a3 3 0 0 1 0 6h-2 M7 2v3m4-3v3m4-3v3',
   play:'M6 4v16l14-8z',stop:'M5 5h14v14H5z', search:'M19 19l-4-4 M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0',
   upload:'M12 16V3m-5 5 5-5 5 5M4 14v6h16v-6',
+  download:'M12 3v13m-5-5 5 5 5-5M4 14v6h16v-6',
   trash:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7',
   close:'M6 6l12 12M6 18 18 6', copy:'M8 8h12v13H8z M4 15H3V3h12v1',
   check:'M4 13l5 5L20 6', send:'M3 3l19 9-19 9 3-9zM6 12h16'
@@ -50,8 +51,9 @@ async function api(action, args={}, file) {
   const headers = {'X-MineDeck': $('meta[name=session]').content,
     'Content-Type':file?'application/octet-stream':'application/json'}
   if(file) {
-    if(action==='preview-zip'){
-      if(file.size>4*1024**3) throw Error('整合包 ZIP 不得超过 4 GiB。')
+    if(action==='preview-zip'||action==='preview-world'){
+      if(file.size>4*1024**3) throw Error('ZIP 不得超过 4 GiB。')
+      if(action==='preview-world')headers['X-Details']=encodeURIComponent(JSON.stringify(data))
     }else{
       if(file.size>512*1024*1024) throw Error('单个文件不得超过 512 MiB。')
       headers['X-Details'] = encodeURIComponent(JSON.stringify(data))
@@ -172,7 +174,15 @@ function home(){
           `${modArt(i)}<span>${esc(nice(mod))}</span><small>${size(mod.size)}</small>`,'','quick-item',
           `data-index="${current.mods.indexOf(mod)}" title="查看 ${esc(mod.name)}"`)).join('') || empty('暂无启用模组')}</div>
       </section>
-    </div>`
+    </div>
+    <section class="panel world-reset">
+      <div><h3>世界存档</h3><p id="worldNote">停服后可导入或导出 ZIP。导入和清档前会自动备份现有世界。</p></div>
+      <div class="row world-actions">
+        ${btn('export-world','导出存档','download','',active()?'disabled':'')}
+        ${btn('import-world','导入存档','upload','',active()?'disabled':'')}
+        ${btn('reset-world','一键清档','trash','reset-btn',active()?'disabled':'')}
+      </div>
+    </section>`
   paintScene($('#scene'))
 }
 
@@ -343,6 +353,7 @@ async function poll(){
       current.state=result.state
       $('#start').innerHTML=startBtn()
       if($('#badge'))$('#badge').innerHTML=statusBadge()
+      document.querySelectorAll('.world-actions button').forEach(button=>button.disabled=active())
     }
     if($('#origin'))$('#origin').textContent=active()?'实时输出':'最近输出'
     if($('#command')){
@@ -379,6 +390,98 @@ function field(text,name,value,attrs=''){
   return `<label>${text}<input required name="${name}" value="${esc(value)}" ${attrs}></label>`
 }
 const portField = port => field('服务端口','port',port,'type="number" min="1" max="65535"')
+async function exportWorld(){
+  const note=$('#worldNote'), previous=note.textContent
+  note.textContent='正在打包世界存档，请勿从其他窗口开服…'
+  try{
+    const result=await api('export-world')
+    const link=document.createElement('a')
+    link.download=result.filename
+    link.href=result.url
+    document.body.append(link)
+    link.click()
+    link.remove()
+    note.textContent=`已请求下载 ${result.filename}（${size(result.size)}），请查看浏览器下载记录。`
+    note.className=''
+  }catch(err){
+    note.textContent=previous
+    throw err
+  }
+}
+function importWorld(){
+  const key=current.key
+  let preview
+  form('导入存档',`
+    <p>目标服务器：${esc(key)}</p>
+    <label>Java 版世界 ZIP<input required type="file" id="worldZip" accept=".zip,application/zip"></label>
+    <p id="worldPreview" role="status">支持含 level.dat 的世界目录或其内容。ZIP 最大 4 GiB，请先停服。</p>
+    <label class="row"><input type="checkbox" name="confirmed" required disabled>我信任此存档，已确认版本和模组匹配，并同意替换目标存档</label>`,
+    '确认导入',async data=>{
+      if(!preview)throw Error('请先选择存档 ZIP。')
+      input.disabled=confirmBox.disabled=true
+      submit.textContent='正在导入…'
+      try{
+        const result=await api('import-world',{key,ticket:preview.ticket,confirmed:data.confirmed==='on'})
+        preview=null
+        $('#worldNote').className=''
+        $('#worldNote').textContent='已导入存档，下次启动生效。'+(result.backup?' 旧存档备份：'+result.backup:'')
+        toast('存档导入完成，可启动服务器')
+      }finally{
+        input.disabled=confirmBox.disabled=false
+        submit.textContent='确认导入'
+      }
+    },true)
+  const input=$('#worldZip'), message=$('#worldPreview')
+  const submit=$('#dialogForm footer button:last-child'), confirmBox=$('#dialogForm [name=confirmed]')
+  submit.disabled=true
+  function discard(){
+    if(preview)api('discard-zip',{ticket:preview.ticket}).catch(()=>{})
+    preview=null
+  }
+  modal.addEventListener('close',discard,{once:true})
+  input.onchange=async()=>{
+    discard()
+    confirmBox.checked=false
+    submit.disabled=confirmBox.disabled=true
+    const file=input.files[0]
+    message.className=''
+    message.textContent=file?'正在上传并检查存档…':'请选择存档 ZIP。'
+    if(!file)return
+    input.disabled=true
+    try{
+      preview=await api('preview-world',{key},file)
+      if(!modal.open||!input.isConnected)return discard()
+      const previous=preview.previous.length?`将备份并替换：${preview.previous.join('、')}。`:'目标尚无存档，将创建新世界目录。'
+      message.textContent=`导入至：${preview.folders.join('、')}（${preview.files} 个文件，${size(preview.size)}）\n${previous}不会合并新旧存档。`
+      submit.disabled=confirmBox.disabled=false
+    }catch(err){
+      message.className='failed'
+      message.textContent=err.message
+      input.value=''
+    }finally{input.disabled=false}
+  }
+}
+async function resetWorld(){
+  const key=current.key
+  const plan=await api('preview-reset',{key})
+  form('确认清档',`
+    <div class="reset-target">${plan.folders.map(name=>`<div>存档：${esc(key)}/${esc(name)}</div>`).join('')}</div>
+    <p>重置以上存档中的所有维度、建筑、玩家背包、经验、成就和模组进度。保留服务端模组、配置、脚本、白名单和管理员。</p>
+    <p>旧存档将移至本机 .minedeck/world-backups。${plan.fixedSeed?'当前设置了固定种子，新世界可能生成相同地形。':'当前未指定种子，新世界将使用随机种子。'}</p>
+    <label class="row"><input type="checkbox" name="launch" ${plan.eula?'checked':'disabled'}>清档后立即启动，生成新世界</label>
+    ${plan.eula?'':'<p>首次启动需单独确认 EULA，清档后请手动启动。</p>'}
+    <label class="row failed"><input type="checkbox" required name="confirmed">我已确认清档范围，并已停止所有运行此存档的进程</label>`,
+    '确认清档',async data=>{
+      const result=await api('reset-world',{key,revision:plan.revision,
+        confirmed:data.confirmed==='on',launch:data.launch==='on'})
+      const message=result.launched?'已清档，正在启动服务器。请等待日志出现 Done。':
+        result.launchError?`已清档，但启动失败：${result.launchError}`:'已清档，下次启动时会生成新世界。'
+      $('#worldNote').textContent=`${result.launchError?message:'清档完成。'} 旧存档备份：${result.backup}`
+      $('#worldNote').className=result.launchError?'failed':''
+      toast(message,!!result.launchError)
+      poll().catch(showError)
+    },true)
+}
 function settings(){
   const c=current.config
   form('启动设置',`
@@ -587,6 +690,9 @@ document.addEventListener('click', e=>{
         break
       case 'close':modal.close();break
       case 'start':await start();break
+      case 'export-world':await exportWorld();break
+      case 'import-world':importWorld();break
+      case 'reset-world':await resetWorld();break
       case 'stop':
         if(confirm(`停止 ${current.name} 并保存世界？`)){
           await api('command',{command:'stop'})
