@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="session" content="SESSION_TOKEN">
+  <title>MineDeck · 我的服务器</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="scene.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="brand">
+      <svg width="36" height="38" viewBox="0 0 36 38" fill="none" aria-hidden="true">
+        <path fill="#94f6bc" d="M18 1 35 10 18 19 1 10Z"/>
+        <path fill="#5fdba1" d="m1 13 16 8.5V37L1 28.5Z"/>
+        <path fill="#27976e" d="m35 13-16 8.5V37l16-8.5Z"/>
+        <path fill="#15201f" d="m6 21 6 3v5l-6-3zm24 0-6 3v5l6-3z"/>
+      </svg>
+      MineDeck
+    </div>
+    <div class="side-body">
+      <label class="caption" for="version">游戏版本</label>
+      <div class="version"><span data-icon="layers"></span><select id="version"></select></div>
+      <div class="side-label"><span class="caption">服务器</span><button data-action="new" class="icon-btn" title="新建服务器" data-icon="plus"></button></div>
+      <div id="servers"></div>
+      <div class="side-label"><span class="caption">客户端整合包</span></div>
+      <div id="packs"></div>
+    </div>
+    <div class="side-bottom">
+      <button data-action="new" class="wide"><span data-icon="plus"></span>新建服务器</button>
+      <div class="local"><span class="dot"></span><span>本地面板</span><button data-action="quit" title="退出管理面板" class="icon-btn" data-icon="power"></button></div>
+    </div>
+  </aside>
+  <main>
+    <header>
+      <button class="icon-btn menu" data-action="menu" data-icon="menu" title="实例列表"></button>
+      <nav id="nav"></nav>
+      <div class="tools">
+        <button class="icon-btn" data-action="refresh" data-icon="refresh" title="刷新文件和实例"></button>
+        <button class="icon-btn" data-action="settings" data-icon="settings" id="settings" title="启动设置"></button>
+      </div>
+    </header>
+    <div id="view" aria-live="polite"></div>
+  </main>
+  <dialog id="modal"><div id="body"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+  <input type="file" accept=".jar" id="upload" hidden>
+</body>
+</html>

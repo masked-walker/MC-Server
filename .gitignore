@@ -5,3 +5,8 @@ crash-reports/
 *.log.gz
 *.log.zip
 *.hprof
+
+# MineDeck local settings and previous file versions
+/.minedeck/
+/minedeck/__pycache__/
+/*/.creating-*/
